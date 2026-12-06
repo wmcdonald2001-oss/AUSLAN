@@ -1,0 +1,905 @@
+{
+ "code": "cns",
+ "region": "Brain & spinal cord",
+ "questions": [
+  {
+   "t": "Circle of Willis",
+   "y": 1,
+   "s": "Concerning the cerebral arteries (Anki deck, Last's):",
+   "o": [
+    [
+     "An artery that has entered the brain surface is always an end artery",
+     1,
+     "So softening follows its obstruction. (Last's p. 599)"
+    ],
+    [
+     "The circle of Willis encircles the optic chiasma, pituitary stalk and mamillary bodies",
+     0,
+     "It encircles only the optic chiasma and the pituitary stalk. (Last's p. 599)"
+    ],
+    [
+     "Congenital aneurysms are commoner on the carotid part of the circle than the basilar part",
+     1,
+     "Most often at branch points where the media is weakest. (Last's p. 600)"
+    ],
+    [
+     "The anterior communicating artery lies in the interpeduncular cistern",
+     0,
+     "It lies in the chiasmatic cistern below the rostrum; the posterior communicating crosses the interpeduncular cistern. (Last's p. 599)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cerebral arteries",
+   "y": 1,
+   "s": "Concerning the cerebral arteries (Anki deck, Last's):",
+   "o": [
+    [
+     "The anterior choroidal artery does not supply the cerebral cortex",
+     1,
+     "Unlike the three cerebral arteries. (Last's p. 600)"
+    ],
+    [
+     "Intracortical arteries carry a sympathetic innervation",
+     0,
+     "Only the larger surface vessels are innervated. (Last's p. 600)"
+    ],
+    [
+     "Cortical branches of the three cerebral arteries anastomose only by arterioles",
+     1,
+     "Sparsely, on the pia. (Last's p. 600)"
+    ],
+    [
+     "Brain capillaries are fenestrated with few tight junctions",
+     0,
+     "They lack fenestrations and have abundant tight junctions. (Last's p. 600)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Blood–brain barrier",
+   "y": 1,
+   "s": "Concerning the blood–brain barrier (Anki deck, Last's):",
+   "o": [
+    [
+     "The area postrema has no blood–brain barrier",
+     1,
+     "Nor the posterior pituitary, pineal and median eminence. (Last's p. 600)"
+    ],
+    [
+     "The anterior pituitary is listed by Last's as lacking a blood–brain barrier",
+     0,
+     "Last's lists the posterior pituitary. (Last's p. 600)"
+    ],
+    [
+     "Endogenous opioid peptides cannot be given intravenously for pain",
+     1,
+     "They do not pass the barrier. (Last's p. 624)"
+    ],
+    [
+     "After giving off the ophthalmic artery the ICA lies on the back half of the cavernous sinus roof",
+     0,
+     "It curls back onto the front half. (Last's p. 600)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Middle cerebral artery",
+   "y": 1,
+   "s": "Concerning the middle cerebral artery (Anki deck, Last's):",
+   "o": [
+    [
+     "The MCA is the branch of the ICA most subject to embolism",
+     1,
+     "It is the largest and most direct. (Last's p. 600)"
+    ],
+    [
+     "The MCA supplies the superior frontal gyrus",
+     0,
+     "It falls short of the borders by about one gyrus; the ACA supplies the superior frontal gyrus. (Last's p. 600)"
+    ],
+    [
+     "The MCA does not reach the inferior temporal gyrus",
+     1,
+     "The PCA supplies it. (Last's p. 600-1)"
+    ],
+    [
+     "MCA territory contains the motor area for the opposite leg",
+     0,
+     "Leg and perineum are in ACA territory. (Last's p. 600)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Anterior cerebral artery",
+   "y": 1,
+   "s": "Concerning the anterior cerebral artery (Anki deck, Last's):",
+   "o": [
+    [
+     "The ACA passes forwards above the optic nerve",
+     1,
+     "(Last's p. 600)"
+    ],
+    [
+     "The ACA territory on the medial surface ends at the calcarine sulcus",
+     0,
+     "It extends back to the parieto-occipital sulcus. (Last's p. 600)"
+    ],
+    [
+     "Both anterior cerebrals occasionally arise from one carotid by a common stem",
+     1,
+     "(Last's p. 600)"
+    ],
+    [
+     "ICA occlusion classically causes blindness in the contralateral eye with contralateral hemiplegia",
+     0,
+     "Blindness is in the same-side eye (ophthalmic artery) with contralateral hemiplegia. (Last's p. 600)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Posterior cerebral artery",
+   "y": 1,
+   "s": "Concerning the posterior cerebral artery (Anki deck, Last's):",
+   "o": [
+    [
+     "The PCA supplies the cerebral peduncle and optic tract as it curls round the peduncle",
+     1,
+     "(Last's p. 601)"
+    ],
+    [
+     "Macular sparing in PCA occlusion is due to collateral flow from the anterior choroidal",
+     0,
+     "MCA branches may reach the macular part of the visual area. (Last's p. 601)"
+    ],
+    [
+     "A PCA arising from the internal carotid persists the embryonic pattern",
+     1,
+     "The proximal original PCA usually becomes the posterior communicating. (Last's p. 601)"
+    ],
+    [
+     "PCA branches enter the anterior perforated substance",
+     0,
+     "They enter the posterior perforated substance to thalamus and caudate. (Last's p. 601)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Striate arteries",
+   "y": 1,
+   "s": "Concerning the striate and choroidal arteries (Anki deck, Last's):",
+   "o": [
+    [
+     "Lateral striate branches arise from the middle cerebral and anterior choroidal arteries",
+     1,
+     "One from the MCA is \"the artery of cerebral haemorrhage\". (Last's p. 601)"
+    ],
+    [
+     "Medial striate branches arise only from the middle cerebral artery",
+     0,
+     "They arise from both the anterior and middle cerebral arteries. (Last's p. 601)"
+    ],
+    [
+     "The anterior choroidal artery enters the choroid fissure just above the uncus",
+     1,
+     "At the tip of the inferior horn, after passing below the optic tract. (Last's p. 601)"
+    ],
+    [
+     "The anterior choroidal artery passes above the optic tract",
+     0,
+     "It passes below it. (Last's p. 601)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Arterial occlusion",
+   "y": 1,
+   "s": "Concerning cerebral artery occlusion (Anki deck, Last's):",
+   "o": [
+    [
+     "ACA occlusion distal to Heubner's artery affects only the opposite leg",
+     1,
+     "Proximal occlusion gives full hemiplegia. (Last's p. 601)"
+    ],
+    [
+     "Posterior cerebral occlusion classically causes contralateral hemiplegia",
+     0,
+     "It causes contralateral hemianopia and hemianaesthesia. (Last's p. 601)"
+    ],
+    [
+     "Anterior choroidal occlusion gives hemiplegia, hemianaesthesia and hemianopia",
+     1,
+     "All contralateral. (Last's p. 601)"
+    ],
+    [
+     "MCA occlusion cannot cause hemianopia",
+     0,
+     "Oedema may compress the optic radiation. (Last's p. 601)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cerebral veins",
+   "y": 1,
+   "s": "Concerning the cerebral veins (Anki deck, Last's):",
+   "o": [
+    [
+     "Cortical veins run superficially, adherent to the deep surface of the arachnoid",
+     1,
+     "Unlike cortical arteries, which lie deep in sulci. (Last's p. 602)"
+    ],
+    [
+     "Superior cerebral veins meeting a blood lake pass through it",
+     0,
+     "They pass on its cerebral surface beneath the arachnoid. (Last's p. 602)"
+    ],
+    [
+     "The anterior cerebral vein is the only large cerebral vein named and running like its artery",
+     1,
+     "(Last's p. 602)"
+    ],
+    [
+     "The deep middle cerebral vein drains into the cavernous sinus",
+     0,
+     "The superficial middle cerebral does; the deep joins the basal vein. (Last's p. 602)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Deep veins",
+   "y": 1,
+   "s": "Concerning the deep cerebral veins (Anki deck, Last's):",
+   "o": [
+    [
+     "The basal vein is formed by striate, deep middle cerebral and anterior cerebral veins",
+     1,
+     "(Last's p. 603)"
+    ],
+    [
+     "The basal vein passes round the peduncle above the optic tract",
+     0,
+     "It passes below the optic tract and anterior choroidal artery, with IV and the PCA. (Last's p. 603)"
+    ],
+    [
+     "The upper parts of the basal ganglia drain to the internal cerebral vein",
+     1,
+     "The lower parts drain through the perforated substances to the basal vein. (Last's p. 603)"
+    ],
+    [
+     "The internal cerebral vein runs in the roof of the lateral ventricle",
+     0,
+     "It runs back in the tela choroidea. (Last's p. 603)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinal cord grey matter",
+   "y": 1,
+   "s": "Concerning the spinal grey matter (Anki deck, Last's):",
+   "o": [
+    [
+     "The posterior horn reaches the surface of the cord but the anterior horn does not",
+     1,
+     "(Last's p. 621)"
+    ],
+    [
+     "Dorsally placed lateral anterior horn cells supply proximal limb muscles",
+     0,
+     "Ventral cells supply proximal, dorsal cells distal muscles. (Last's p. 621)"
+    ],
+    [
+     "Sacral parasympathetic cells occupy the same position as thoracolumbar sympathetic cells",
+     1,
+     "The lateral horn, lamina VII. (Last's p. 622)"
+    ],
+    [
+     "The trigeminal proprioceptive first neurons lie in the trigeminal ganglion",
+     0,
+     "Last's odd exception: they lie in the mesencephalic nucleus. (Last's p. 623)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Posterior columns",
+   "y": 1,
+   "s": "Concerning the posterior columns (Anki deck, Last's):",
+   "o": [
+    [
+     "Posterior column fibres enter from the medial side of the posterior roots",
+     1,
+     "(Last's p. 623)"
+    ],
+    [
+     "In the posterior columns the cervical fibres lie nearest the midline",
+     0,
+     "The lowest segments lie nearest the midline; fibres are added laterally. (Last's p. 623)"
+    ],
+    [
+     "In labyrinthine or cerebellar ataxia there is little difference with the eyes shut",
+     1,
+     "Unlike sensory ataxia (Romberg's sign). (Last's p. 623)"
+    ],
+    [
+     "Last's tests vibration with a 256 Hz tuning fork",
+     0,
+     "A 128 Hz fork. (Last's p. 623)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Anterolateral tract",
+   "y": 1,
+   "s": "Concerning the anterolateral tract (Anki deck, Last's):",
+   "o": [
+    [
+     "The anterolateral tract lies in front of the denticulate ligament attachment",
+     1,
+     "And is penetrated by anterior horn efferents. (Last's p. 624)"
+    ],
+    [
+     "In the anterolateral tract cervical fibres lie most superficially",
+     0,
+     "Sacral fibres lie most laterally; cervical most deeply. (Last's p. 624)"
+    ],
+    [
+     "In the cervical cord the decussation may take four or five segments",
+     1,
+     "It is transverse in the lowest cord. (Last's p. 624)"
+    ],
+    [
+     "About 90% of anterolateral fibres pass directly to the thalamus",
+     0,
+     "Only about 10% do; 90% synapse in the reticular formation. (Last's p. 624)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Pain",
+   "y": 1,
+   "s": "Concerning pain pathways (Anki deck, Last's):",
+   "o": [
+    [
+     "Pinching the Achilles tendon tests the spinoreticulothalamic pathway",
+     1,
+     "Pinprick tests superficial (spinothalamic) pain. (Last's p. 624)"
+    ],
+    [
+     "Large Ia mechanoreceptor branches facilitate anterolateral tract cells",
+     0,
+     "They inhibit them, \"closing the gate\". (Last's p. 624)"
+    ],
+    [
+     "In cordotomy the cut is made several segments above the desired level",
+     1,
+     "Because the fibres cross obliquely. (Last's p. 625)"
+    ],
+    [
+     "Cordotomy usually relieves pain permanently",
+     0,
+     "It rarely lasts more than a few months (2 years at most). (Last's p. 625)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Descending tracts",
+   "y": 1,
+   "s": "Concerning the corticospinal tracts (Anki deck, Last's):",
+   "o": [
+    [
+     "\"Arm\" fibres decussate slightly higher than \"leg\" fibres",
+     1,
+     "(Last's p. 625)"
+    ],
+    [
+     "About 25% of corticospinal fibres end in cervical and T1 segments",
+     0,
+     "About 55% do; 20% trunk, 25% lower limb. (Last's p. 625)"
+    ],
+    [
+     "The anterior corticospinal tract goes no lower than the upper thoracic cord",
+     1,
+     "(Last's p. 625)"
+    ],
+    [
+     "The lateral corticospinal tract lies in front of the denticulate ligament attachment",
+     0,
+     "It lies behind it. (Last's p. 625)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Extrapyramidal tracts",
+   "y": 1,
+   "s": "Concerning the descending tracts (Anki deck, Last's):",
+   "o": [
+    [
+     "The lateral vestibulospinal tract runs down near the anterior nerve root region",
+     1,
+     "It mainly affects trunk and girdle muscles. (Last's p. 625)"
+    ],
+    [
+     "The medial reticulospinal tract arises in the medulla and is facilitatory",
+     0,
+     "It arises in the pons and is inhibitory; the lateral is medullary and facilitatory. (Last's p. 625)"
+    ],
+    [
+     "A pure lesion of the medullary pyramid produces flaccid paralysis",
+     1,
+     "Spasticity needs extrapyramidal involvement. (Last's p. 626)"
+    ],
+    [
+     "The descending sympathetic tract lies beside the anterior median fissure",
+     0,
+     "It lies adjacent to the lateral horn. (Last's p. 625)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinal blood supply",
+   "y": 1,
+   "s": "Concerning the spinal arteries (Anki deck, Last's):",
+   "o": [
+    [
+     "The anterior spinal artery supplies the cord in front of the posterior grey columns",
+     1,
+     "Of both sides. (Last's p. 626)"
+    ],
+    [
+     "The anterior spinal artery is formed below the foramen magnum by radicular arteries",
+     0,
+     "It forms at the foramen magnum from the anterior spinal branch of each vertebral. (Last's p. 626)"
+    ],
+    [
+     "The posterior spinal artery is usually double on each side",
+     1,
+     "Running through and behind the posterior rootlets. (Last's p. 626)"
+    ],
+    [
+     "Anastomosis between anterior and posterior spinal systems is best in the cervical cord",
+     0,
+     "It is often good at the lower end of the cord. (Last's p. 626)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinal blood supply",
+   "y": 1,
+   "s": "Concerning radicular supply (Anki deck, Last's):",
+   "o": [
+    [
+     "The artery of Adamkiewicz is slightly commoner on the left",
+     1,
+     "At T10 or T11, but anywhere T7–L4. (Last's p. 626)"
+    ],
+    [
+     "The artery of Adamkiewicz reliably accompanies a low thoracic root",
+     0,
+     "Last's says it cannot be relied upon to do so. (Last's p. 626)"
+    ],
+    [
+     "Sacral sparing reflects pial supply to the superficial sacral fibres",
+     1,
+     "After anterior spinal artery occlusion. (Last's p. 627)"
+    ],
+    [
+     "The posterior spinal veins are single on each side",
+     0,
+     "They are double, straddling the posterior roots. (Last's p. 627)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cord injury",
+   "y": 1,
+   "s": "Concerning spinal cord injury (Anki deck, Last's):",
+   "o": [
+    [
+     "After transection above T10 there is no effective cough",
+     1,
+     "Abdominal and lower intercostal paralysis. (Last's p. 627)"
+    ],
+    [
+     "Perianal sensation is useless in assessing suspected transection",
+     0,
+     "It shows whether conduction runs the whole length of the cord. (Last's p. 627)"
+    ],
+    [
+     "Central cord syndrome follows a sudden cervical hyperextension",
+     1,
+     "Crush without transection. (Last's p. 627)"
+    ],
+    [
+     "In anterior spinal artery syndrome touch is lost below the lesion",
+     0,
+     "The posterior columns, and so touch, remain intact. (Last's p. 627)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cerebral arteries",
+   "y": 2,
+   "s": "Concerning the arterial supply of the brain (Anki deck, Last's):",
+   "o": [
+    [
+     "The posterior communicating artery joins the ICA at the anterior perforated substance",
+     1,
+     "Running forward through the interpeduncular cistern. (Last's p. 599)"
+    ],
+    [
+     "The middle cerebral artery runs above the optic nerve",
+     0,
+     "The anterior cerebral does. (Last's p. 600)"
+    ],
+    [
+     "Leg and perineal areas lie in middle cerebral territory",
+     0,
+     "They lie in ACA territory, including micturition. (Last's p. 600)"
+    ],
+    [
+     "The anterior choroidal artery always arises from the posterior communicating",
+     0,
+     "From the ICA termination, the MCA or the PComm. (Last's p. 600)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cerebral arteries",
+   "y": 2,
+   "s": "Concerning the posterior circulation (Anki deck, Last's):",
+   "o": [
+    [
+     "The basilar artery divides at the lower border of the pons",
+     0,
+     "At the upper border. (Last's p. 599)"
+    ],
+    [
+     "The PCA meets ACA territory at the parieto-occipital sulcus",
+     1,
+     "(Last's p. 601)"
+    ],
+    [
+     "The visual area lies partly in ACA territory",
+     0,
+     "It lies wholly in PCA territory, though MCA may reach the macular area. (Last's p. 601)"
+    ],
+    [
+     "The basilar system is a later embryonic development than the carotid supply to the PCA",
+     1,
+     "(Last's p. 601)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Internal capsule supply",
+   "y": 2,
+   "s": "Concerning the striate arteries (Anki deck, Last's):",
+   "o": [
+    [
+     "Striate branches enter through the anterior perforated substance",
+     1,
+     "(Last's p. 601)"
+    ],
+    [
+     "Heubner's artery supplies the more posterior part of the capsule including the leg area",
+     1,
+     "(Last's p. 601)"
+    ],
+    [
+     "The anterior choroidal artery supplies the lateral geniculate body",
+     1,
+     "And the chiasma, optic tract and posterior capsule. (Last's p. 601)"
+    ],
+    [
+     "Posterior cerebral branches to the thalamus avoid the internal capsule",
+     0,
+     "They penetrate the posterior part of the capsule. (Last's p. 601)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cerebral veins",
+   "y": 2,
+   "s": "Concerning cerebral venous drainage (Anki deck, Last's):",
+   "o": [
+    [
+     "Cerebral veins enter the sinuses in the direction of blood flow",
+     0,
+     "They enter obliquely against the flow. (Last's p. 602)"
+    ],
+    [
+     "The superior and inferior anastomotic veins arise from the anterior end of the superficial middle cerebral vein",
+     0,
+     "From its posterior end. (Last's p. 602)"
+    ],
+    [
+     "The insula drains to the superficial middle cerebral vein",
+     0,
+     "The deep lateral sulcus and insula drain to the deep middle cerebral vein. (Last's p. 602)"
+    ],
+    [
+     "The anterior cerebral vein drains the orbital surface of the frontal lobe",
+     1,
+     "(Last's p. 602)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Deep veins",
+   "y": 2,
+   "s": "Concerning the great cerebral vein (Anki deck, Last's):",
+   "o": [
+    [
+     "The internal cerebral vein forms at the interventricular foramen",
+     1,
+     "From choroidal and thalamostriate veins. (Last's p. 603)"
+    ],
+    [
+     "The septal veins usually join the thalamostriate vein",
+     1,
+     "(Last's p. 603)"
+    ],
+    [
+     "The two basal veins join the great cerebral vein just below the splenium",
+     1,
+     "(Last's p. 603)"
+    ],
+    [
+     "The great cerebral vein and inferior sagittal sinus enter the straight sinus",
+     1,
+     "(Last's p. 603)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinal grey matter",
+   "y": 2,
+   "s": "Concerning the cord laminae (Anki deck, Last's):",
+   "o": [
+    [
+     "Lamina V is a main source of anterolateral tract fibres",
+     1,
+     "(Last's p. 622)"
+    ],
+    [
+     "Lamina IX contains only alpha motor neurons",
+     0,
+     "It contains alpha and gamma motor neurons. (Last's p. 622)"
+    ],
+    [
+     "Rexed laminae were first defined in primates",
+     0,
+     "In the cat, confirmed in primates. (Last's p. 622)"
+    ],
+    [
+     "Lateral horn sympathetic cells lie in lamina IX",
+     0,
+     "In lamina VII, laterally. (Last's p. 622)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Ascending tracts",
+   "y": 2,
+   "s": "Concerning ascending tracts (Anki deck, Last's):",
+   "o": [
+    [
+     "Two points 10 mm apart are normally distinguishable on the finger pads",
+     0,
+     "3 mm. (Last's p. 624)"
+    ],
+    [
+     "Itch, tickle and orgasm travel in the anterolateral tract",
+     1,
+     "(Last's p. 623)"
+    ],
+    [
+     "The sense of bladder fullness travels in the anterolateral tract",
+     0,
+     "It uses the posterior columns. (Last's p. 623)"
+    ],
+    [
+     "The posterior columns end in the gracile and cuneate nuclei of the lower medulla",
+     1,
+     "(Last's p. 623)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinocerebellar tracts",
+   "y": 2,
+   "s": "Concerning spinocerebellar pathways (Anki deck, Last's):",
+   "o": [
+    [
+     "Clarke's column lies in lamina VII at the base of the posterior horn",
+     1,
+     "From T1 to L2. (Last's p. 625)"
+    ],
+    [
+     "The anterior spinocerebellar tract lies behind the anterior nerve roots",
+     1,
+     "At the cord margin. (Last's p. 625)"
+    ],
+    [
+     "The anterior spinocerebellar tract reaches the cerebellum by the superior peduncle",
+     1,
+     "After running up to the midbrain. (Last's p. 625)"
+    ],
+    [
+     "Cervical unconscious proprioception uses the posterior spinocerebellar tract",
+     0,
+     "Via the accessory cuneate nucleus and cuneocerebellar tract. (Last's p. 625)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Motor lesions",
+   "y": 2,
+   "s": "Concerning upper motor neuron lesions (Anki deck, Last's):",
+   "o": [
+    [
+     "About 98% of corticospinal fibres end directly on motor neurons",
+     0,
+     "98% end on interneurons; only Betz-cell fibres (2%) end directly. (Last's p. 625)"
+    ],
+    [
+     "A single hemisphere lesion commonly paralyses both legs",
+     0,
+     "Motor tracts are far apart in the hemispheres. (Last's p. 626)"
+    ],
+    [
+     "A brainstem lesion is unlikely to affect both sides",
+     0,
+     "The tracts lie close together there. (Last's p. 626)"
+    ],
+    [
+     "A parasagittal meningioma may affect both legs",
+     1,
+     "Pressing on both leg areas. (Last's p. 626)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Spinal blood supply",
+   "y": 2,
+   "s": "Concerning the spinal arteries and veins (Anki deck, Last's):",
+   "o": [
+    [
+     "The posterior spinal artery arises from the anterior spinal artery",
+     0,
+     "From PICA or the vertebral at the foramen magnum. (Last's p. 626)"
+    ],
+    [
+     "The anterior spinal artery is reliably large in the thoracic region",
+     0,
+     "It may be so small there as to be considered absent. (Last's p. 626)"
+    ],
+    [
+     "Radicular feeder arteries are constant in number and position",
+     0,
+     "They vary from one or two to a dozen or more. (Last's p. 626)"
+    ],
+    [
+     "Spinal veins in the thorax drain to the azygos system",
+     1,
+     "Vertebral in the neck, lumbar and lateral sacral lower. (Last's p. 627)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Cord syndromes",
+   "y": 2,
+   "s": "Concerning cord syndromes (Anki deck, Last's):",
+   "o": [
+    [
+     "In hemisection pain and temperature are lost on the opposite side",
+     1,
+     "(Last's p. 627)"
+    ],
+    [
+     "Central cord syndrome gives flaccid upper limb paralysis",
+     1,
+     "From anterior horn damage. (Last's p. 627)"
+    ],
+    [
+     "Central cord syndrome loses upper limb pain because cervical anterolateral fibres lie deepest",
+     1,
+     "(Last's p. 627)"
+    ],
+    [
+     "After complete transection the paralysis is spastic from the outset",
+     0,
+     "It is first flaccid, becoming spastic after a few weeks. (Last's p. 627)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  },
+  {
+   "t": "Medulla",
+   "y": 2,
+   "s": "Concerning the medullary blood supply (Anki deck, Last's):",
+   "o": [
+    [
+     "Penetrating anterior spinal branches supply the pyramid, medial lemniscus and XII nucleus",
+     1,
+     "(Last's p. 611)"
+    ],
+    [
+     "Medial medullary syndrome paralyses the tongue on the same side",
+     1,
+     "With opposite hemiplegia and touch loss. (Last's p. 611)"
+    ],
+    [
+     "Lateral medullary syndrome causes ipsilateral Horner's syndrome",
+     1,
+     "Descending sympathetic pathway. (Last's p. 612)"
+    ],
+    [
+     "Medullary veins communicate with the spinal veins",
+     1,
+     "(Last's p. 612)"
+    ]
+   ],
+   "d": 3,
+   "src": "Your Anki deck (Last's)"
+  }
+ ]
+}

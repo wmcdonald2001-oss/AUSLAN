@@ -613,7 +613,10 @@ function practiceMatches() {
     if (practice.regions.size && !practice.regions.has(q.r)) return false;
     if (practice.type !== 'all' && String(q.y) !== practice.type) return false;
     if (practice.diff !== 'all' && String(q.d) !== practice.diff) return false;
-    if (practice.source !== 'all' && (q.src === "Last's text") !== (practice.source === 'lasts')) return false;
+    if (practice.source !== 'all') {
+      const src = q.src === "Last's text" ? 'lasts' : (q.src || '').startsWith('Your Anki deck') ? 'anki' : 'bank';
+      if (src !== practice.source) return false;
+    }
     const rec = state.q[q.id];
     if (practice.status === 'unseen' && rec && rec.a) return false;
     if (practice.status === 'wrong' && !(rec && rec.a && (rec.rl != null ? rec.rl : rec.l) < 1)) return false;
@@ -641,7 +644,7 @@ function renderPracticeFilters() {
   chipGroup($('#practice-diff'), [{ value: 'all', label: 'All' }, { value: '1', label: 'Standard (NSA level)' }, { value: '2', label: 'Harder (ABNS level)' }, { value: '3', label: "Hardest (from Last's text)" }], practice.diff, {
     multi: false, onChange: (v) => { practice.diff = v; renderPracticeFilters(); },
   });
-  chipGroup($('#practice-source'), [{ value: 'all', label: 'All' }, { value: 'bank', label: 'Mixed-topic bank' }, { value: 'lasts', label: "Sentence by sentence from Last's" }], practice.source, {
+  chipGroup($('#practice-source'), [{ value: 'all', label: 'All' }, { value: 'bank', label: 'Mixed-topic bank' }, { value: 'lasts', label: "Sentence by sentence from Last's" }, { value: 'anki', label: 'From your Anki deck' }], practice.source, {
     multi: false, onChange: (v) => { practice.source = v; renderPracticeFilters(); },
   });
   chipGroup($('#practice-size'), ['20', '30', '40', 'all'].map((v) => ({ value: v, label: v === 'all' ? 'All matching' : `${v} questions` })), practice.size, {
@@ -1603,7 +1606,9 @@ listeners.add(() => {
 });
 function renderMeta() {
   const days = Math.ceil((EXAM_DATE - Date.now()) / 86400000);
-  $('#meta').textContent = `Last's 9th ed · exam 19 Feb 2027${days > 0 ? ` · ${days} days to go` : ''}`;
+  const wk = Math.floor(days / 7), rd = days % 7;
+  const weeks = wk ? `${wk} week${wk === 1 ? '' : 's'}${rd ? ` ${rd} day${rd === 1 ? '' : 's'}` : ''}` : `${rd} day${rd === 1 ? '' : 's'}`;
+  $('#meta').textContent = `Last's 9th ed · exam 19 Feb 2027${days > 0 ? ` · ${days} days to go (${weeks})` : ''}`;
 }
 loadLocal();
 renderMeta();
