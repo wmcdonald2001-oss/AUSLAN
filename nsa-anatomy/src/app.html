@@ -436,6 +436,11 @@ async function startSync() {
     sync.db = db;
     sync.ref = db.doc(`data/users/${uid}/progress`);
     sync.reports = db.collection(`data/users/${uid}`);
+    // Weekly cloze deck written by Claude's scheduled task (doc: anki-weekly).
+    sync.reports.doc('anki-weekly').onSnapshot((snap) => {
+      weekly.doc = snap && snap.exists ? snap.data() : null;
+      if (currentView === 'progress') renderProgress();
+    }, () => {});
     setSync(true);
     sync.ref.onSnapshot((snap) => {
       if (!snap.exists) { scheduleRemote(); return; }
@@ -1183,6 +1188,17 @@ function flaggedPanel() {
       h('span', { text: `${QBYID[id].s} (${QBYID[id].t})` }), r.bn ? h('span', { class: 'count', text: ` — "${r.bn}"` }) : null, ' ',
       h('button', { class: 'btn small ghost', text: 'Unflag', onclick: () => setQField(id, { bad: 0 }) })))));
 }
+const weekly = { doc: null };
+function weeklyDeckPanel() {
+  const d = weekly.doc;
+  if (!d || !d.text) return null;
+  const status = h('p', { class: 'count', style: 'margin:8px 0 0', 'aria-live': 'polite' });
+  return h('div', { class: 'panel' },
+    h('p', { class: 'label', text: 'Weekly mistakes deck' }),
+    h('p', { style: 'margin:0 0 10px', text: `${d.count || 0} cloze cards made on ${d.made || d.through || ''}${d.from ? ` from your mistakes since ${d.from}` : ''}, plus any questions you marked "+ Anki card". A new deck arrives every week. Import it with File → Import; cards keep the same IDs, so re-importing updates rather than duplicates.` }),
+    h('div', { class: 'row' }, h('button', { class: 'btn small primary', text: 'Download this week\'s deck', onclick: () => saveText(`nsa-cloze-week-${d.made || 'latest'}.txt`, d.text, status, `Saved nsa-cloze-week-${d.made || 'latest'}.txt.`) })),
+    status);
+}
 function ankiPanel(day) {
   const status = h('p', { class: 'count', style: 'margin:8px 0 0', 'aria-live': 'polite' });
   const allDays = Object.keys(state.h || {});
@@ -1465,6 +1481,7 @@ function renderProgress() {
       h('p', { class: 'count', style: 'margin:6px 0 0', text: `${seen} of ${DATA.questions.length} questions tried · ${flagged} flagged. First attempts counts only your first try at each question; all attempts also counts later repeats, but not the immediate redo of a block's mistakes. Retries of first-time wrong is your score on later tries at questions you got wrong the first time${rs.qs ? `: ${rs.fixed} of ${rs.qs} of those were fully right on your latest try` : ''}.` }),
       DATA.cards.length ? h('p', { class: 'count', style: 'margin:8px 0 0', text: `Flashcards: ${reviewed} of ${DATA.cards.length} studied, ${learned} well known (box 3 or higher)` }) : null),
     trendPanel(),
+    weeklyDeckPanel(),
     ankiPanel(null),
     flaggedPanel(),
     h('div', { class: 'panel' },
