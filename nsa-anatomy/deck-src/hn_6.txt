@@ -1,0 +1,138 @@
+## hn
+# Larynx | Concerning laryngeal development (Anki deck): | 1
+T | It develops from the tracheobronchial groove | (Anki)
+F | Laryngeal cartilages derive from arches 2 and 3 | From the 4th and 6th arches. (Anki)
+T | Orbital fat is an accessory orbital structure | (Anki)
+F | The orbit's apex lies at the front | At the back; the base is the aditus. (Anki)
+
+# Orbit | Concerning orbital walls (Anki deck): | 1
+T | The lateral margin is frontal and zygomatic processes | (Anki)
+F | The lacrimal fossa lies on the orbital floor | Between the two lacrimal crests medially. (Anki)
+T | Ethmoidal foramina lie at the medial wall–roof junction | (Anki)
+F | The SOF lies between floor and lateral wall | Between lateral wall and roof (greater and lesser wings). (Anki)
+
+# Extraocular | Concerning muscle origins (Anki deck): | 1
+T | Levator palpebrae arises from the lesser wing | (Anki)
+F | Superior rectus inserts behind the equator | In front of the coronal equator. (Anki)
+T | Lateral rectus has a C-shaped origin across the SOF | (Anki)
+F | Superior oblique arises from the tendinous ring | From the sphenoid body above and medial to the ring. (Anki)
+
+# Extraocular | Concerning inferior oblique and nerves (Anki deck): | 1
+T | Inferior oblique arises from the floor beneath the trochlea | (Anki)
+F | The obliques insert anterior to the equator | Posterior to it. (Anki)
+T | Nerves enter the recti one-third along the orbit | (Anki)
+F | Medial rectus nerve is from the superior division | From the inferior division. (Anki)
+
+# Orbit nerves | Concerning zygomatic nerve (Anki deck): | 1
+T | The zygomatic nerve runs above V2 in the IOF | (Anki)
+F | The infraorbital nerve supplies orbital structures | It gives no orbital branches. (Anki)
+T | Zygomaticofacial supplies skin over the zygoma | (Anki)
+F | MSA and ASA arise in the PPF | Within the infraorbital groove/canal. (Anki)
+
+# Optic nerve | Concerning optic nerve (Anki deck): | 1
+T | The ophthalmic artery crosses it lateral to medial | (Anki)
+F | The ophthalmic artery passes below the optic nerve | It spirals laterally to pass above. (Anki)
+T | The optic chiasm is supplied by the ACA | (Anki)
+F | The optic tract is supplied by the ACA | By anterior choroidal and PCom. (Anki)
+
+# Orbit nerves | Concerning frontal and trochlear (Anki deck): | 1
+T | Frontal nerve runs above levator palpebrae | (Anki)
+F | The trochlear lies lateral to the frontal nerve | Medial to it. (Anki)
+T | Sympathetic fibres reach the smooth part of levator via III | (Anki)
+F | Lacrimal, frontal and trochlear lie inside the cone | Outside the cone. (Anki)
+
+# Orbit nerves | Concerning nasociliary and ciliary ganglion (Anki deck): | 1
+T | Two long ciliary nerves pierce sclera medial to short ciliaries | (Anki)
+F | Parasympathetic root comes from nerve to medial rectus | From nerve to inferior oblique. (Anki)
+T | The ciliary ganglion lies lateral to the optic nerve | (Anki)
+F | Anterior ethmoidal lies above the ethmoidal roof | Under it. (Anki)
+
+# Ophthalmic | Concerning ophthalmic vessels (Anki deck): | 1
+T | Central retinal artery is an end artery | (Anki)
+F | Posterior ciliary and central arteries anastomose | No anastomosis. (Anki)
+T | Inferior ophthalmic vein runs inside the cone | (Anki)
+F | Superior ophthalmic vein begins below the medial palpebral ligament | Above it. (Anki)
+
+# Eye movements | Concerning eye movements (Anki deck): | 1
+T | Lateral rectus and obliques turn the eye out | (Anki)
+F | Nystagmus is named for the slow phase | For the quick phase. (Anki)
+T | Conjugate gaze left uses right medial rectus | (Anki)
+F | Corneal reflex tests conjunctival sensation | Cornea, not conjunctiva. (Anki)
+
+# Eyeball | Concerning coats (Anki deck): | 1
+T | Pectinate ligament is at the iridocorneal angle | (Anki)
+F | Choroid is part of the fibrous coat | Vascular coat. (Anki)
+T | Optic cup outer layer forms pigment cells | (Anki)
+F | The optic vesicle grows from the diencephalon floor plate | From the cerebral vesicle (forebrain). (Anki)
+
+# Light reflex | Concerning reflex pathways (Anki deck): | 1
+T | Light fibres bypass LGB via superior brachium | (Anki)
+F | Accommodation passes through the pretectal nucleus | It bypasses it (Argyll Robertson). (Anki)
+T | FEF fibres run in the anterior limb of capsule | (Anki)
+F | Consensual reflex constricts only the lit pupil | The opposite pupil also constricts. (Anki)
+
+# Sympathetic eye | Concerning ocular sympathetics (Anki deck): | 1
+T | Central fibres start in posterolateral hypothalamus | (Anki)
+F | Preganglionics synapse in the stellate ganglion | In the superior cervical ganglion. (Anki)
+T | Postganglionics reach the eye as long ciliary nerves | (Anki)
+F | Horner's causes mydriasis | Miosis, ptosis. (Anki)
+
+# External ear | Concerning external ear (Anki deck): | 1
+T | EAM is about 3 cm long | (Anki)
+F | Auricle cartilage is hyaline | Yellow elastic. (Anki)
+T | Deep auricular artery supplies the deep meatus | (Anki)
+F | Great auricular is C3 | C2 with lesser occipital overlap. (Anki)
+
+# Middle ear | Concerning middle ear (Anki deck): | 1
+T | It derives from the first pharyngeal pouch | With second pouch contribution. (Anki)
+F | Tympanic membrane lies vertical | At 55°. (Anki)
+T | Tegmen tympani also roofs the tensor canal | (Anki)
+F | The tympanic membrane is 2 cm across | 1 cm. (Anki)
+
+# Middle ear | Concerning ossicles (Anki deck): | 1
+T | Stapes is from the second arch | (Anki)
+F | Tensor tympani inserts into the stapes | Into the handle of malleus. (Anki)
+T | Stapedius arises inside the pyramid | (Anki)
+F | Stapedius is supplied by V3 | By VII. (Anki)
+
+# Tympanic nerve | Concerning Jacobson's nerve (Anki deck): | 1
+T | It enters through tympanic canaliculus | (Anki)
+F | Lesser petrosal reaches otic ganglion via rotundum | Via foramen ovale (or innominatus). (Anki)
+T | Lesser petrosal emerges lateral to greater petrosal | (Anki)
+F | VII lies within the middle ear cavity | It passes in bone, not the cavity. (Anki)
+
+# Facial canal | Concerning facial canal (Anki deck): | 1
+T | Nervus intermedius joins at the geniculate ganglion | (Anki)
+F | Chorda tympani leaves the horizontal part | From the descending part. (Anki)
+T | Chorda tympani crosses the malleus neck | (Anki)
+F | Chorda tympani leaves at the posterior notch margin | Anterior margin. (Anki)
+
+# Auditory tube | Concerning auditory tube (Anki deck): | 1
+T | It slopes 45° anteromedially | (Anki)
+F | Its bony part is longer | Cartilaginous over 2 cm; total over 3 cm. (Anki)
+T | It forms the tubal elevation | (Anki)
+F | Mastoid antrum lies 5 mm deep to suprameatal triangle | 15 mm. (Anki)
+
+# Inner ear | Concerning labyrinth (Anki deck): | 1
+T | Endolymph and perilymph don't communicate | (Anki)
+F | Scala tympani lies apically | Scala vestibuli is apical. (Anki)
+T | They communicate at the helicotrema | (Anki)
+F | There are six canal openings into the vestibule | Five. (Anki)
+
+# Inner ear | Concerning canals (Anki deck): | 1
+T | Posterior canal parallels the petrous axis | (Anki)
+F | Lateral canal lies horizontal when upright | 30° off; horizontal with head forward 30°. (Anki)
+T | Anterior and posterior canals share a crus | (Anki)
+F | The utricle lies anteroinferiorly | The saccule; utricle posterosuperior. (Anki)
+
+# Inner ear | Concerning membranous labyrinth (Anki deck): | 1
+T | Endolymphatic sac lies beneath posterior fossa dura | (Anki)
+F | Otoliths are calcium phosphate | Calcium carbonate. (Anki)
+T | Labyrinthine artery is usually from AICA | (Anki)
+F | Lower vestibular division supplies the utricle | Saccule and posterior ampulla. (Anki)
+
+# Spinal canal | Concerning spinal canal (Anki deck): | 1
+T | Epidural fat extends into IV foramina | (Anki)
+F | Internal plexus veins have valves | Valveless. (Anki)
+T | Abdominal blood squirts via plexus on coughing | (Anki)
+T | Spinal dura extends to S2 | (Anki)

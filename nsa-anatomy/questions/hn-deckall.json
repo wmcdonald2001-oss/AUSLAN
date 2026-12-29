@@ -3945,6 +3945,963 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Larynx",
+   "y": 1,
+   "s": "Concerning laryngeal development (Anki deck):",
+   "o": [
+    [
+     "It develops from the tracheobronchial groove",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Laryngeal cartilages derive from arches 2 and 3",
+     0,
+     "From the 4th and 6th arches. (Anki)"
+    ],
+    [
+     "Orbital fat is an accessory orbital structure",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The orbit's apex lies at the front",
+     0,
+     "At the back; the base is the aditus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit",
+   "y": 1,
+   "s": "Concerning orbital walls (Anki deck):",
+   "o": [
+    [
+     "The lateral margin is frontal and zygomatic processes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lacrimal fossa lies on the orbital floor",
+     0,
+     "Between the two lacrimal crests medially. (Anki)"
+    ],
+    [
+     "Ethmoidal foramina lie at the medial wall–roof junction",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The SOF lies between floor and lateral wall",
+     0,
+     "Between lateral wall and roof (greater and lesser wings). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Extraocular",
+   "y": 1,
+   "s": "Concerning muscle origins (Anki deck):",
+   "o": [
+    [
+     "Levator palpebrae arises from the lesser wing",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior rectus inserts behind the equator",
+     0,
+     "In front of the coronal equator. (Anki)"
+    ],
+    [
+     "Lateral rectus has a C-shaped origin across the SOF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior oblique arises from the tendinous ring",
+     0,
+     "From the sphenoid body above and medial to the ring. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Extraocular",
+   "y": 1,
+   "s": "Concerning inferior oblique and nerves (Anki deck):",
+   "o": [
+    [
+     "Inferior oblique arises from the floor beneath the trochlea",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The obliques insert anterior to the equator",
+     0,
+     "Posterior to it. (Anki)"
+    ],
+    [
+     "Nerves enter the recti one-third along the orbit",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial rectus nerve is from the superior division",
+     0,
+     "From the inferior division. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit nerves",
+   "y": 1,
+   "s": "Concerning zygomatic nerve (Anki deck):",
+   "o": [
+    [
+     "The zygomatic nerve runs above V2 in the IOF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The infraorbital nerve supplies orbital structures",
+     0,
+     "It gives no orbital branches. (Anki)"
+    ],
+    [
+     "Zygomaticofacial supplies skin over the zygoma",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MSA and ASA arise in the PPF",
+     0,
+     "Within the infraorbital groove/canal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Optic nerve",
+   "y": 1,
+   "s": "Concerning optic nerve (Anki deck):",
+   "o": [
+    [
+     "The ophthalmic artery crosses it lateral to medial",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ophthalmic artery passes below the optic nerve",
+     0,
+     "It spirals laterally to pass above. (Anki)"
+    ],
+    [
+     "The optic chiasm is supplied by the ACA",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The optic tract is supplied by the ACA",
+     0,
+     "By anterior choroidal and PCom. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit nerves",
+   "y": 1,
+   "s": "Concerning frontal and trochlear (Anki deck):",
+   "o": [
+    [
+     "Frontal nerve runs above levator palpebrae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The trochlear lies lateral to the frontal nerve",
+     0,
+     "Medial to it. (Anki)"
+    ],
+    [
+     "Sympathetic fibres reach the smooth part of levator via III",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lacrimal, frontal and trochlear lie inside the cone",
+     0,
+     "Outside the cone. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit nerves",
+   "y": 1,
+   "s": "Concerning nasociliary and ciliary ganglion (Anki deck):",
+   "o": [
+    [
+     "Two long ciliary nerves pierce sclera medial to short ciliaries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetic root comes from nerve to medial rectus",
+     0,
+     "From nerve to inferior oblique. (Anki)"
+    ],
+    [
+     "The ciliary ganglion lies lateral to the optic nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior ethmoidal lies above the ethmoidal roof",
+     0,
+     "Under it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ophthalmic",
+   "y": 1,
+   "s": "Concerning ophthalmic vessels (Anki deck):",
+   "o": [
+    [
+     "Central retinal artery is an end artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior ciliary and central arteries anastomose",
+     0,
+     "No anastomosis. (Anki)"
+    ],
+    [
+     "Inferior ophthalmic vein runs inside the cone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior ophthalmic vein begins below the medial palpebral ligament",
+     0,
+     "Above it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Eye movements",
+   "y": 1,
+   "s": "Concerning eye movements (Anki deck):",
+   "o": [
+    [
+     "Lateral rectus and obliques turn the eye out",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nystagmus is named for the slow phase",
+     0,
+     "For the quick phase. (Anki)"
+    ],
+    [
+     "Conjugate gaze left uses right medial rectus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Corneal reflex tests conjunctival sensation",
+     0,
+     "Cornea, not conjunctiva. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Eyeball",
+   "y": 1,
+   "s": "Concerning coats (Anki deck):",
+   "o": [
+    [
+     "Pectinate ligament is at the iridocorneal angle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Choroid is part of the fibrous coat",
+     0,
+     "Vascular coat. (Anki)"
+    ],
+    [
+     "Optic cup outer layer forms pigment cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The optic vesicle grows from the diencephalon floor plate",
+     0,
+     "From the cerebral vesicle (forebrain). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Light reflex",
+   "y": 1,
+   "s": "Concerning reflex pathways (Anki deck):",
+   "o": [
+    [
+     "Light fibres bypass LGB via superior brachium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Accommodation passes through the pretectal nucleus",
+     0,
+     "It bypasses it (Argyll Robertson). (Anki)"
+    ],
+    [
+     "FEF fibres run in the anterior limb of capsule",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Consensual reflex constricts only the lit pupil",
+     0,
+     "The opposite pupil also constricts. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sympathetic eye",
+   "y": 1,
+   "s": "Concerning ocular sympathetics (Anki deck):",
+   "o": [
+    [
+     "Central fibres start in posterolateral hypothalamus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Preganglionics synapse in the stellate ganglion",
+     0,
+     "In the superior cervical ganglion. (Anki)"
+    ],
+    [
+     "Postganglionics reach the eye as long ciliary nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Horner's causes mydriasis",
+     0,
+     "Miosis, ptosis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "External ear",
+   "y": 1,
+   "s": "Concerning external ear (Anki deck):",
+   "o": [
+    [
+     "EAM is about 3 cm long",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Auricle cartilage is hyaline",
+     0,
+     "Yellow elastic. (Anki)"
+    ],
+    [
+     "Deep auricular artery supplies the deep meatus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Great auricular is C3",
+     0,
+     "C2 with lesser occipital overlap. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Middle ear",
+   "y": 1,
+   "s": "Concerning middle ear (Anki deck):",
+   "o": [
+    [
+     "It derives from the first pharyngeal pouch",
+     1,
+     "With second pouch contribution. (Anki)"
+    ],
+    [
+     "Tympanic membrane lies vertical",
+     0,
+     "At 55°. (Anki)"
+    ],
+    [
+     "Tegmen tympani also roofs the tensor canal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The tympanic membrane is 2 cm across",
+     0,
+     "1 cm. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Middle ear",
+   "y": 1,
+   "s": "Concerning ossicles (Anki deck):",
+   "o": [
+    [
+     "Stapes is from the second arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tensor tympani inserts into the stapes",
+     0,
+     "Into the handle of malleus. (Anki)"
+    ],
+    [
+     "Stapedius arises inside the pyramid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stapedius is supplied by V3",
+     0,
+     "By VII. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tympanic nerve",
+   "y": 1,
+   "s": "Concerning Jacobson's nerve (Anki deck):",
+   "o": [
+    [
+     "It enters through tympanic canaliculus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lesser petrosal reaches otic ganglion via rotundum",
+     0,
+     "Via foramen ovale (or innominatus). (Anki)"
+    ],
+    [
+     "Lesser petrosal emerges lateral to greater petrosal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VII lies within the middle ear cavity",
+     0,
+     "It passes in bone, not the cavity. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial canal",
+   "y": 1,
+   "s": "Concerning facial canal (Anki deck):",
+   "o": [
+    [
+     "Nervus intermedius joins at the geniculate ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Chorda tympani leaves the horizontal part",
+     0,
+     "From the descending part. (Anki)"
+    ],
+    [
+     "Chorda tympani crosses the malleus neck",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Chorda tympani leaves at the posterior notch margin",
+     0,
+     "Anterior margin. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Auditory tube",
+   "y": 1,
+   "s": "Concerning auditory tube (Anki deck):",
+   "o": [
+    [
+     "It slopes 45° anteromedially",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its bony part is longer",
+     0,
+     "Cartilaginous over 2 cm; total over 3 cm. (Anki)"
+    ],
+    [
+     "It forms the tubal elevation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Mastoid antrum lies 5 mm deep to suprameatal triangle",
+     0,
+     "15 mm. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Inner ear",
+   "y": 1,
+   "s": "Concerning labyrinth (Anki deck):",
+   "o": [
+    [
+     "Endolymph and perilymph don't communicate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scala tympani lies apically",
+     0,
+     "Scala vestibuli is apical. (Anki)"
+    ],
+    [
+     "They communicate at the helicotrema",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are six canal openings into the vestibule",
+     0,
+     "Five. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Inner ear",
+   "y": 1,
+   "s": "Concerning canals (Anki deck):",
+   "o": [
+    [
+     "Posterior canal parallels the petrous axis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral canal lies horizontal when upright",
+     0,
+     "30° off; horizontal with head forward 30°. (Anki)"
+    ],
+    [
+     "Anterior and posterior canals share a crus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The utricle lies anteroinferiorly",
+     0,
+     "The saccule; utricle posterosuperior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Inner ear",
+   "y": 1,
+   "s": "Concerning membranous labyrinth (Anki deck):",
+   "o": [
+    [
+     "Endolymphatic sac lies beneath posterior fossa dura",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Otoliths are calcium phosphate",
+     0,
+     "Calcium carbonate. (Anki)"
+    ],
+    [
+     "Labyrinthine artery is usually from AICA",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower vestibular division supplies the utricle",
+     0,
+     "Saccule and posterior ampulla. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal canal",
+   "y": 1,
+   "s": "Concerning spinal canal (Anki deck):",
+   "o": [
+    [
+     "Epidural fat extends into IV foramina",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Internal plexus veins have valves",
+     0,
+     "Valveless. (Anki)"
+    ],
+    [
+     "Abdominal blood squirts via plexus on coughing",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal dura extends to S2",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal meninges",
+   "y": 1,
+   "s": "Concerning spinal pia (Anki deck):",
+   "o": [
+    [
+     "Pia lines the anterior median sulcus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The filum terminale is part of the cauda equina",
+     0,
+     "Cauda is nerve roots only. (Anki)"
+    ],
+    [
+     "Denticulate ligament attaches continuously from foramen magnum to conus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Denticulate teeth attach to the pia",
+     0,
+     "They attach laterally to the dura. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal meninges",
+   "y": 1,
+   "s": "Concerning spinal CSF (Anki deck):",
+   "o": [
+    [
+     "The spinal subarachnoid space holds about 75 of 150 mL CSF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "No CSF leaves along spinal nerve sheaths",
+     0,
+     "Some percolates away along them. (Anki)"
+    ],
+    [
+     "The arachnoid over the cauda is a delicate membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The spinal subarachnoid space ends at L2",
+     0,
+     "At S2. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "LP",
+   "y": 1,
+   "s": "Concerning lumbar puncture and anaesthesia (Anki deck):",
+   "o": [
+    [
+     "LP needle goes between L3/4 or L4/5 spines",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The cord ends at L3 so LP is safe below it",
+     0,
+     "It ends at L1. (Anki)"
+    ],
+    [
+     "Epidural injection does not penetrate the dura",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Epidural was never given via the sacral hiatus",
+     0,
+     "It was formerly given through it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Internal capsule",
+   "y": 1,
+   "s": "Concerning posterior capsule (Anki deck):",
+   "o": [
+    [
+     "Retrolentiform part carries parieto-, occipito- and temporopontine fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Optic radiation runs in the sublentiform part",
+     0,
+     "Retrolentiform; auditory in sublentiform. (Anki)"
+    ],
+    [
+     "Sensory fibres reach cortex via corona radiata",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Auditory radiation passes above the lentiform",
+     0,
+     "Below its posterior end. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Third ventricle",
+   "y": 1,
+   "s": "Concerning third ventricle floor (Anki deck):",
+   "o": [
+    [
+     "The infundibulum is hollow, the stalk solid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The median eminence lies at the mamillary bodies",
+     0,
+     "At the infundibulum base of the tuber cinereum. (Anki)"
+    ],
+    [
+     "The anterior commissure joins piriform cortices",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The interventricular foramen lies in front of the fornix column",
+     0,
+     "Behind each anterior column. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ICA",
+   "y": 1,
+   "s": "Concerning carotid body and sinus (Anki deck):",
+   "o": [
+    [
+     "The carotid body gets 2–3 glomic arteries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sinus baroreceptors are supplied by X alone",
+     0,
+     "By IX's carotid sinus branch. (Anki)"
+    ],
+    [
+     "Carotid body tumours show transmitted pulsation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ICA has two neck branches",
+     0,
+     "No branches in the neck. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ICA",
+   "y": 1,
+   "s": "Concerning ICA neck relations (Anki deck):",
+   "o": [
+    [
+     "ICA surface marking runs to the head of the mandible",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The IJV is medial to the ICA",
+     0,
+     "Lateral. (Anki)"
+    ],
+    [
+     "Lingual, facial veins and occipital artery cross it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior ansa root runs on the IJV",
+     0,
+     "It runs down on the ICA/CCA. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "IJV",
+   "y": 1,
+   "s": "Concerning the IJV (Anki deck):",
+   "o": [
+    [
+     "Inferior petrosal sinus is its first tributary",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Omohyoid tendon crosses IJV high",
+     0,
+     "Low down, a guide to its position. (Anki)"
+    ],
+    [
+     "It ends behind the SCM heads interval",
+     1,
+     "(Anki)"
+    ],
+    [
+     "JVP reflects left atrial pressure",
+     0,
+     "Right atrial/central venous. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fascia",
+   "y": 1,
+   "s": "Concerning misc deck facts (Anki deck):",
+   "o": [
+    [
+     "The stylomandibular ligament separates parotid and submandibular",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tegmen tympani lies in front of the petrosquamous fissure",
+     0,
+     "It splits it: petrosquamous in front, petrotympanic behind. (Anki)"
+    ],
+    [
+     "Greater petrosal carries palatal taste",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Prevertebral fascia covers the axillary artery from behind",
+     0,
+     "The axillary artery is a posterior relation. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ossification",
+   "y": 1,
+   "s": "Concerning ossification timings (Anki deck):",
+   "o": [
+    [
+     "Neural arch halves unite by 2 years",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Neurocentral junctions complete at 2",
+     0,
+     "At 7. (Anki)"
+    ],
+    [
+     "Sacral costal elements appear at 6 months fetal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dens tip appears at 3, fuses at 12",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

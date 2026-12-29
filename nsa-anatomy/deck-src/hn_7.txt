@@ -1,0 +1,60 @@
+## hn
+# Spinal meninges | Concerning spinal pia (Anki deck): | 1
+T | Pia lines the anterior median sulcus | (Anki)
+F | The filum terminale is part of the cauda equina | Cauda is nerve roots only. (Anki)
+T | Denticulate ligament attaches continuously from foramen magnum to conus | (Anki)
+F | Denticulate teeth attach to the pia | They attach laterally to the dura. (Anki)
+
+# Spinal meninges | Concerning spinal CSF (Anki deck): | 1
+T | The spinal subarachnoid space holds about 75 of 150 mL CSF | (Anki)
+F | No CSF leaves along spinal nerve sheaths | Some percolates away along them. (Anki)
+T | The arachnoid over the cauda is a delicate membrane | (Anki)
+F | The spinal subarachnoid space ends at L2 | At S2. (Anki)
+
+# LP | Concerning lumbar puncture and anaesthesia (Anki deck): | 1
+T | LP needle goes between L3/4 or L4/5 spines | (Anki)
+F | The cord ends at L3 so LP is safe below it | It ends at L1. (Anki)
+T | Epidural injection does not penetrate the dura | (Anki)
+F | Epidural was never given via the sacral hiatus | It was formerly given through it. (Anki)
+
+# Internal capsule | Concerning posterior capsule (Anki deck): | 1
+T | Retrolentiform part carries parieto-, occipito- and temporopontine fibres | (Anki)
+F | Optic radiation runs in the sublentiform part | Retrolentiform; auditory in sublentiform. (Anki)
+T | Sensory fibres reach cortex via corona radiata | (Anki)
+F | Auditory radiation passes above the lentiform | Below its posterior end. (Anki)
+
+# Third ventricle | Concerning third ventricle floor (Anki deck): | 1
+T | The infundibulum is hollow, the stalk solid | (Anki)
+F | The median eminence lies at the mamillary bodies | At the infundibulum base of the tuber cinereum. (Anki)
+T | The anterior commissure joins piriform cortices | (Anki)
+F | The interventricular foramen lies in front of the fornix column | Behind each anterior column. (Anki)
+
+# ICA | Concerning carotid body and sinus (Anki deck): | 1
+T | The carotid body gets 2–3 glomic arteries | (Anki)
+F | Sinus baroreceptors are supplied by X alone | By IX's carotid sinus branch. (Anki)
+T | Carotid body tumours show transmitted pulsation | (Anki)
+F | The ICA has two neck branches | No branches in the neck. (Anki)
+
+# ICA | Concerning ICA neck relations (Anki deck): | 1
+T | ICA surface marking runs to the head of the mandible | (Anki)
+F | The IJV is medial to the ICA | Lateral. (Anki)
+T | Lingual, facial veins and occipital artery cross it | (Anki)
+F | The superior ansa root runs on the IJV | It runs down on the ICA/CCA. (Anki)
+
+# IJV | Concerning the IJV (Anki deck): | 1
+T | Inferior petrosal sinus is its first tributary | (Anki)
+F | Omohyoid tendon crosses IJV high | Low down, a guide to its position. (Anki)
+T | It ends behind the SCM heads interval | (Anki)
+F | JVP reflects left atrial pressure | Right atrial/central venous. (Anki)
+
+# Fascia | Concerning misc deck facts (Anki deck): | 1
+T | The stylomandibular ligament separates parotid and submandibular | (Anki)
+F | Tegmen tympani lies in front of the petrosquamous fissure | It splits it: petrosquamous in front, petrotympanic behind. (Anki)
+T | Greater petrosal carries palatal taste | (Anki)
+F | Prevertebral fascia covers the axillary artery from behind | The axillary artery is a posterior relation. (Anki)
+
+# Ossification | Concerning ossification timings (Anki deck): | 1
+T | Neural arch halves unite by 2 years | (Anki)
+F | Neurocentral junctions complete at 2 | At 7. (Anki)
+T | Sacral costal elements appear at 6 months fetal | (Anki)
+T | Dens tip appears at 3, fuses at 12 | (Anki)
