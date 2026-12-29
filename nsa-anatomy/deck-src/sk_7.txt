@@ -1,0 +1,138 @@
+## sk
+# Falx | Concerning falx cerebri (Anki deck): | 1
+T | It pegs into the foramen caecum like a Sharpey's fibre | (Anki)
+F | Its free lower border contains the straight sinus | The inferior sagittal sinus. (Anki)
+T | Its upper border runs from foramen caecum to internal occipital protuberance | (Anki)
+F | Falx cerebelli extends from the dorsum sellae | From the internal occipital protuberance. (Anki)
+
+# Diaphragma | Concerning diaphragma sellae (Anki deck): | 1
+T | It is perforated centrally for the stalk | (Anki)
+F | It is from the outer dural layer | Inner layer. (Anki)
+T | PCF dura gets vertebral meningeal branches | (Anki)
+F | Middle meningeal veins lie between artery and dura | Between artery and bone, grooving it. (Anki)
+
+# MMA | Concerning middle meningeal (Anki deck): | 1
+T | It enters with its own sympathetic plexus | (Anki)
+F | The frontal branch lies over the postcentral gyrus | Over the precentral (motor) gyrus. (Anki)
+T | The parietal branch runs back on the temporal squama | (Anki)
+F | Foramen spinosum marking is below the articular eminence | Just above it. (Anki)
+
+# Skull bone | Concerning vault supply (Anki deck): | 1
+T | Diploic veins drain mostly to the SSS among sinuses | (Anki)
+F | Vault bone gets its main supply from scalp arteries | From meningeal arteries, except muscle attachment areas. (Anki)
+T | Posterior MMA branch is exposed above the mastoid | (Anki)
+F | Most supratentorial dura is supplied by V3 | By V1. (Anki)
+
+# Dural nerves | Concerning dura supply (Anki deck): | 1
+T | ACF dura gets anterior ethmoidal twigs | (Anki)
+F | Foramen magnum dura is supplied by X only | By the upper three cervical nerves. (Anki)
+T | Cervical spondylosis may cause headache | (Anki)
+F | Straight sinus lies between the outer and inner layers | It is between inner folds, like inferior sagittal. (Anki)
+
+# Sinuses | Concerning SSS (Anki deck): | 1
+T | 3–4 blood lakes project from the SSS | (Anki)
+F | The SSS drains the frontal pole | It does not. (Anki)
+T | The SSS usually turns right | (Anki)
+F | Sinuses rely on valves for drainage | On siphonage when head above heart. (Anki)
+
+# Straight and transverse | Concerning sinuses (Anki deck): | 1
+T | The straight sinus receives the basal veins | (Anki)
+F | Transverse sinus grooves frontal bone | Occipital and mastoid angle of parietal. (Anki)
+T | Transverse and sigmoid are called the lateral sinus | (Anki)
+F | Superior petrosal joins at the transverse midpoint | At its sigmoid end. (Anki)
+
+# Sigmoid | Concerning sigmoid sinus (Anki deck): | 1
+T | Mastoid emissary joins the posterior auricular vein | (Anki)
+F | Sigmoid ends at the anterior jugular foramen | At its posterior margin. (Anki)
+T | Occipital sinuses are often fused | (Anki)
+F | Basilar sinus lies on the dorsum sellae | On the clivus. (Anki)
+
+# Cavernous sinus | Concerning walls (Anki deck): | 1
+T | It has three sources and three drains | (Anki)
+F | III and IV invaginate the roof lateral to the ridge | Medial to it. (Anki)
+T | Lateral wall fuses at the lateral margin of foramen rotundum | (Anki)
+F | Cavernous sinus lacks septa | It is uniquely septated. (Anki)
+
+# Cavernous sinus | Concerning relations (Anki deck): | 1
+T | It extends from orbit apex to petrous apex | (Anki)
+F | Sphenoid sinus lies above and behind the fossa | Below and in front. (Anki)
+T | Trigeminal cave lies posteroinferior | (Anki)
+F | The sphenoid sinus shrinks with age | Tends to enlarge. (Anki)
+
+# Cavernous contents | Concerning ICA and VI (Anki deck): | 1
+T | ICA enters the back of the sinus | (Anki)
+F | VI lies above the upturning ICA | Below it. (Anki)
+T | III picks up sympathetics for levator | (Anki)
+F | No nerve lies medial to III | Correct: none does. (Anki)
+
+# Cavernous contents | Concerning V branches (Anki deck): | 1
+T | V2 runs on the medial side of the lateral wall | (Anki)
+F | V1 divides at the back of the sinus | Toward the anterior limit. (Anki)
+T | IV runs parallel above V | (Anki)
+F | Sphenoparietal sinus drains the orbit | Temporal vault bone. (Anki)
+
+# Petrosphenoid | Concerning Gruber's ligament (Anki deck): | 1
+T | It joins petrous apex and dorsum sellae | (Anki)
+F | VI lies above it | Beneath it. (Anki)
+T | Intercavernous sinuses lie in the pituitary fossa dura | (Anki)
+F | Subdural blood is usually arterial | Venous: superior cerebral vein. (Anki)
+
+# Haemorrhage | Concerning extradural (Anki deck): | 1
+T | Uncal herniation may compress the PCA | (Anki)
+F | Subdural symptoms develop faster | Slower than extradural. (Anki)
+T | Hemiparesis from motor pressure is contralateral | (Anki)
+F | A patent foramen caecum vein exists in 50% | In 1%. (Anki)
+
+# ACF | Concerning ACF (Anki deck): | 1
+T | Floor roofs orbit, ethmoid sinus and nose | (Anki)
+F | The anterior ethmoidal enters near front of cribriform plate | Near the back. (Anki)
+T | Up to 20 olfactory filaments each side | (Anki)
+F | Lateral MCF contains IX | III–VI. (Anki)
+
+# Pituitary | Concerning pituitary relations (Anki deck): | 1
+T | Pituitary tumour causes bitemporal hemianopia | (Anki)
+F | The stalk slopes backwards to diaphragm | Downwards and forwards. (Anki)
+T | Pia and arachnoid fuse on its surface | (Anki)
+F | Adenohypophysis comes from neuroectoderm | From Rathke's pouch. (Anki)
+
+# Pituitary | Concerning lobes (Anki deck): | 1
+T | Pars distalis is 75% | (Anki)
+F | Pars tuberalis function is well known | Unknown. (Anki)
+T | Pars nervosa has 100000 fibres | (Anki)
+F | Vasopressin mainly from paraventricular | Supraoptic; oxytocin paraventricular. (Anki)
+
+# Pituitary | Concerning hormones (Anki deck): | 1
+T | Neurophysin carries hormones | (Anki)
+F | Pituicytes resemble oligodendrocytes | Astrocytes. (Anki)
+T | Posterior hormones stored in axons | (Anki)
+F | Hypophyseal arteries come from the basilar | From ICA, ACA, PCA. (Anki)
+
+# Pituitary approach | Concerning surgical approach (Anki deck): | 1
+T | Subfrontal approach elevates the frontal lobe | (Anki)
+F | Transsphenoidal entry avoids the septum | Via septal mucosa or ethmoid. (Anki)
+T | The ICA curves backward on the sinus roof | (Anki)
+F | AComm lies below the prechiasmatic groove | Vertically above. (Anki)
+
+# MCF nerves | Concerning III in MCF (Anki deck): | 1
+T | III leaves the medial crus | (Anki)
+F | Pupillary fibres are central in III | Outer part. (Anki)
+T | IV emerges behind inferior colliculus | (Anki)
+F | VI passes over the petrous apex medial to ICA | It goes around lateral side. (Anki)
+
+# Trigeminal | Concerning trigeminal groove (Anki deck): | 1
+T | Groove on petrous is 5 mm wide | (Anki)
+F | Cave is fused with ganglion | Not fused; bathes in CSF. (Anki)
+T | Nervus spinosus supplies ganglion epineurium | (Anki)
+F | Accessory meningeal supplies negligible ganglion blood | Very appreciable. (Anki)
+
+# Trigeminal | Concerning surgery (Anki deck): | 1
+T | Extradural MCF approach avoids subarachnoid space | (Anki)
+F | Facial palsy after MCF stripping is permanent | Temporary oedema. (Anki)
+T | Greater petrosal tension causes it | (Anki)
+F | V2 leaves via foramen ovale | Rotundum. (Anki)
+
+# PCF | Concerning PCF nerves (Anki deck): | 1
+T | VI evaginates clival dura above origin | (Anki)
+F | VI has a short intracranial course | Long: vulnerable to raised ICP. (Anki)
+T | Lesser petrosal runs below MCF fibrous floor | (Anki)
+T | The IAM faces laterally | (Anki)

@@ -1,0 +1,84 @@
+## sk
+# Condyle | Concerning occipital condyles (Anki deck): | 1
+T | The basiocciput–exocciput epiphysis crosses the condyle | (Anki)
+F | Condylar fusion occurs at 2 | At 6; may be incomplete giving two facets. (Anki)
+T | The condylar fossa is floored by thin bone | (Anki)
+F | XII leaves the anterior canal aperture as two roots | As a single trunk. (Anki)
+
+# Temporal base | Concerning temporal parts (Anki deck): | 1
+T | Rectus capitis lateralis attaches to the jugular process | (Anki)
+F | The tympanic part lies above the petrous part | Below petrous and squamous. (Anki)
+T | 'Petromastoid' reflects that the mastoid is mostly petrous | (Anki)
+F | The styloid projects in front of the tympanic plate | Behind it, like a carpenter's nail. (Anki)
+
+# Auditory tube | Concerning tube orientation (Anki deck): | 1
+T | The bony tube's first 2.5 cm points to the opposite third molar | (Anki)
+F | The tube runs parallel to the skull base | It slopes down at about 20°. (Anki)
+T | The petrous apex forms no sutures with neighbours | (Anki)
+F | The tympanic canaliculus carries caroticotympanic nerves | IX's tympanic branch; others carry caroticotympanics. (Anki)
+
+# Middle ear view | Concerning the dry meatus (Anki deck): | 1
+T | The promontory is visible through the dry meatus | (Anki)
+F | Chorda tympani grooves the lateral sphenoid spine | Its medial surface. (Anki)
+T | TMJ capsule attaches at the squamotympanic fissure | (Anki)
+F | The mandibular fossa lies exactly transversely | Slightly oblique, lateral end forward. (Anki)
+
+# Sphenoid base | Concerning greater wing (Anki deck): | 1
+T | Sphenomandibular ligament attaches to the spine tip | (Anki)
+F | Infratemporal surface is the size of a palm | Of a thumbprint. (Anki)
+T | Emissary and lesser petrosal may use foramen ovale | When their foramina are absent. (Anki)
+F | The zygomatic process is part of the petrous bone | Squamous. (Anki)
+
+# Pterygoid | Concerning pterygoid plates (Anki deck): | 1
+T | Pterygomaxillary ligament gives origin to buccinator | (Anki)
+F | Tensor palati hooks around the lateral plate | Around the hamulus of the medial plate. (Anki)
+T | The pterygoid canal is in line with the medial plate | (Anki)
+F | Lateral plate exists to support the pharynx | For pterygoid muscle attachments. (Anki)
+
+# Palate | Concerning palatine bone (Anki deck): | 1
+T | The pyramidal process lies behind the maxillary tuberosity | (Anki)
+F | Palatovaginal canal carries greater palatine nerve | The ganglion's pharyngeal branch. (Anki)
+T | Posterior nasal spine is the palatine midline projection | (Anki)
+F | The pterygoid notch is between maxilla and palatine | Between the two pterygoid plates. (Anki)
+
+# Cranial cavity | Concerning MCF (Anki deck): | 1
+T | The fossae are like staircase steps | (Anki)
+F | Tuberculum sellae is behind the fossa | In front; dorsum behind. (Anki)
+T | The carotid groove runs from lacerum to anterior clinoid | (Anki)
+F | Lingula lies medial to the carotid groove | Its lateral ridge. (Anki)
+
+# MCF | Concerning petrous features (Anki deck): | 1
+T | The petroclinoid ligament reaches halfway up the dorsum | (Anki)
+F | Arcuate eminence lies lateral to the inferior temporal gyrus groove | Medial. (Anki)
+T | Greater petrosal grooves pass into foramen lacerum | (Anki)
+F | Foramen ovale lies behind the trigeminal impression | In front of it. (Anki)
+
+# MCF | Concerning MCF dura and wing (Anki deck): | 1
+T | Cavernous lateral wall peels up medial to foramen ovale | (Anki)
+F | Nervus spinosus goes to the frontal sinus | To mastoid antrum. (Anki)
+T | Lesser wing roofs the anterior MCF | (Anki)
+F | Greater and lesser wings meet completely | SOF slit between them. (Anki)
+
+# PCF | Concerning occipital interior (Anki deck): | 1
+T | Sagittal groove usually turns right | (Anki)
+F | The left jugular foramen is usually larger | The one receiving SSS, usually right. (Anki)
+T | Mastoid foramen runs back from sigmoid groove | (Anki)
+F | Jugular tubercles lie between pons and midbrain | Between pons and medulla. (Anki)
+
+# Frontal | Concerning frontal bone (Anki deck): | 1
+T | Frontal develops in two halves | (Anki)
+F | Foramen caecum perforates in 50% | 1%. (Anki)
+T | Frontal lid fits over ethmoid lateral mass | (Anki)
+F | Posterior ethmoidal groove is oblique | Transverse; anterior oblique. (Anki)
+
+# Sphenoid | Concerning sphenoid (Anki deck): | 1
+T | Sphenoidal conchae form the anterior sinus wall | (Anki)
+F | Greater wing meets temporal squama by butt joint | Bevelled suture. (Anki)
+T | The musculotubular canal is roofed by tegmen | (Anki)
+F | Palatine covers the lateral pterygoid groove | Vaginal process groove. (Anki)
+
+# Occipital and parietal | Concerning occipital development (Anki deck): | 1
+T | The occipital is four parts at birth | (Anki)
+F | Squamous fuses with jugulars at 6 | At end of 2nd year. (Anki)
+T | Parietal posteroinferior angle has a transverse sinus groove | (Anki)
+T | MMA grooves best distinguish parietal side | (Anki)

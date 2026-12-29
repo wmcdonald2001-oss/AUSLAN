@@ -1,0 +1,72 @@
+## sk
+# IAM | Concerning the meatal fundus (Anki deck): | 1
+T | VII pierces the front of the upper part of the fundus | (Anki)
+F | The vestibular nerve pierces the fundus anteriorly | Posteriorly, behind the facial and cochlear foramina. (Anki)
+T | Each vestibular division has a ganglion deep in the meatus | (Anki)
+F | The subarcuate fossa is small in the neonate | It is as large as the IAM and lodges the flocculus. (Anki)
+
+# Jugular foramen | Concerning lower cranial nerves (Anki deck): | 1
+T | The vestibular aqueduct is a slit under a bony scale | (Anki)
+F | IX, X, XI pass in front of the jugular tubercle | Behind it. (Anki)
+T | Spinal XI rootlets emerge behind the denticulate ligament | (Anki)
+F | The inferior petrosal sinus uses the posterior compartment | Anterior, with IX. (Anki)
+
+# Jugular foramen | Concerning cochlear canaliculus (Anki deck): | 1
+T | IX indents the cochlear canaliculus | (Anki)
+F | XI unites with cranial root lateral to the foramen | Medial to the foramen. (Anki)
+T | The cochlear aqueduct opens into the notch | (Anki)
+F | XII enters its canal as a single root | Two roots separated by a dural septum. (Anki)
+
+# Vertebral artery | Concerning intracranial VA (Anki deck): | 1
+T | VA gives two posterior spinal arteries after piercing dura | (Anki)
+F | Vertebrals unite at the upper border of the pons | At the lower border. (Anki)
+T | PICA is perhaps the most tortuous artery | (Anki)
+F | Labyrinthine always arises from the basilar | Usually AICA, sometimes basilar. (Anki)
+
+# Vault | Concerning superior view (Anki deck): | 1
+T | The vault is asymmetric | (Anki)
+F | Parietal foramina transmit a diploic artery | An emissary vein from the SSS. (Anki)
+T | The parietal eminence is on the profile in superior view | (Anki)
+F | Interparietal bone is a sutural bone | It must be distinguished from them. (Anki)
+
+# Vault | Concerning posterior view (Anki deck): | 1
+T | The EOP lies 6 cm below lambda | (Anki)
+F | Superior nuchal line marks the falx | Marks the tentorium attachment internally. (Anki)
+T | Digastric notch lies on the mastoid's deep surface | (Anki)
+F | Pterion is a single point | It is an H-shaped area. (Anki)
+
+# Lateral skull | Concerning temporal lines (Anki deck): | 1
+T | Superior temporal line curves toward the mastoid | (Anki)
+F | Temporalis arises only from the lower fossa | The whole temporal fossa. (Anki)
+T | The posterior zygomatic pillar is grooved for temporalis | (Anki)
+F | 'Zygoma' is the preferred term | It is ambiguous: avoid it. (Anki)
+
+# Zygomatic | Concerning the arch (Anki deck): | 1
+T | Temporomandibular ligament attaches to the articular tubercle | (Anki)
+F | Cutting zygomatic VII branches spares the cornea | It endangers vision via lid closure. (Anki)
+T | Zygomaticofacial foramen may be double | (Anki)
+F | Sphenopalatine foramen opens into the orbit | Into the nasal lateral wall. (Anki)
+
+# Maxilla | Concerning maxilla (Anki deck): | 1
+T | Above the buccinator line lie the soft tissues of the face | (Anki)
+F | PSA foramina lie on the anterior maxilla | On the posterior convexity. (Anki)
+T | The canine root forms a ridge | (Anki)
+F | The metopic suture is in the occipital bone | Frontal. (Anki)
+
+# Face bones | Concerning nasal bones (Anki deck): | 1
+T | Nasal bones meet in a midline suture | (Anki)
+F | Piriform aperture is bounded above by the nasal spine | Below. (Anki)
+T | Orbicularis oris incisive slips arise from maxilla | (Anki)
+F | The infraorbital foramen lies below the canine root | It perforates the anterior maxilla below the orbit. (Anki)
+
+# Skull base | Concerning inferior view (Anki deck): | 1
+T | Back of nose width equals foramen magnum diameter | (Anki)
+F | Foramen ovale lies posterolateral to spinosum | Anteromedial. (Anki)
+T | The 45° slant follows the petrous bone | (Anki)
+F | The prevertebral ridge marks the pharyngeal tubercle only | Prevertebral and pharyngobasilar fascia attachment. (Anki)
+
+# Foramen magnum | Concerning foramen magnum (Anki deck): | 1
+T | Vertebral meningeal branches lie outside fibrous dura | (Anki)
+F | Apical ligament lies behind the tectorial membrane | In front. (Anki)
+T | Condyles lie beside the front half | (Anki)
+T | Atlanto-occipital joint is egg-shaped, allowing nodding | (Anki)

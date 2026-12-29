@@ -1,0 +1,126 @@
+## sk
+# Skull base | Concerning jugular foramen and maxilla (Anki deck): | 1
+T | The maxillary tuberosity lies above the last molar | (Anki)
+F | IX lies in the middle compartment of the jugular foramen | Anterior compartment; X and XI middle. (Anki)
+T | The jugular bulb lies in the posterior compartment | (Anki)
+F | IX and XI lie medial to the vagus in the foramen | They lie more lateral. (Anki)
+
+# Temporal bone | Concerning tympanic part (Anki deck): | 1
+T | Foramen lacerum is covered by fibrous tissue from adjacent periosteum | (Anki)
+F | The tympanic plate opens inferiorly | C-shaped with the opening superiorly. (Anki)
+T | The stylomandibular ligament attaches to the vaginal process | (Anki)
+F | The suprameatal triangle lies in front of the meatus | Posterosuperior, behind the suprameatal spine. (Anki)
+
+# Skull base | Concerning vomer and palatine (Anki deck): | 1
+T | The vomerovaginal canal opens posteriorly | (Anki)
+F | The medial pterygoid plate articulates with the cribriform plate | With the vomer. (Anki)
+T | The palatine vertical plate meets the medial pterygoid plate | (Anki)
+F | The palatine crest forms the anterior border of the greater palatine notch | Posterior border. (Anki)
+
+# Cranial fossae | Concerning ACF (Anki deck): | 1
+T | ACF posterior border reaches the pterion | (Anki)
+F | The prechiasmatic groove lies in the ACF | In the MCF. (Anki)
+T | The jugum joins the two lesser wings | (Anki)
+F | The foramen caecum lies in front of the falx crest | Behind its lower end. (Anki)
+
+# Sella | Concerning clinoid dura (Anki deck): | 1
+T | Sella turcica is the pituitary fossa | (Anki)
+F | The spheno-occipital synchondrosis fuses at 12 | At about 25. (Anki)
+T | A dural flange descends between sinus and fossa from middle/posterior clinoids | (Anki)
+F | The tentorial surface marking runs along the inferior nuchal line | Superior nuchal line. (Anki)
+
+# Occipital and ethmoid | Concerning ossification and ethmoid (Anki deck): | 1
+T | Jugular parts fuse with squamous at 2 | (Anki)
+F | The basiocciput fuses with jugular parts at 2 | At 6. (Anki)
+T | The frontonasal duct leads to the middle meatus | (Anki)
+F | The superior concha is larger than the middle | The middle is larger. (Anki)
+
+# Carotid sheath | Concerning sheath contents (Anki deck): | 1
+T | IX curves between ICA and ECA | (Anki)
+F | Arteries lie superficial to the veins in the sheath region | Arteries deep, veins superficial. (Anki)
+T | Sheath contains CN IX–XII in its upper part | (Anki)
+F | The parotid lies medial to the sheath | Laterally; pharynx medially. (Anki)
+
+# Infratemporal | Concerning ITF (Anki deck): | 1
+T | The otic ganglion lies in the ITF | (Anki)
+F | Lateral pterygoid closes the mouth | It opens it. (Anki)
+T | Medial pterygoid deep head arises from lateral plate's medial surface | (Anki)
+F | Medial pterygoid retracts the mandible | Protrudes, elevates, moves medially. (Anki)
+
+# Maxillary artery | Concerning branches (Anki deck): | 1
+T | Accessory meningeal is the chief trigeminal ganglion supply | (Anki)
+F | The middle meningeal passes below the auriculotemporal roots | It is embraced by them. (Anki)
+T | Deep auricular enters via the squamotympanic fissure | (Anki)
+F | The pterygoid plexus lacks valves | It is a valved 'peripheral heart'. (Anki)
+
+# Sphenomandibular | Concerning the ligament (Anki deck): | 1
+T | It attaches to the lingula | (Anki)
+F | It arises from Reichert's cartilage | From Meckel's (first arch). (Anki)
+T | Pterygoid plexus drains to the maxillary vein | (Anki)
+F | V3 sensory and motor roots unite above foramen ovale | They join in the foramen. (Anki)
+
+# V3 | Concerning V3 trunk (Anki deck): | 1
+T | The otic ganglion lies on the deep surface of V3 | (Anki)
+F | V3 lies superficial to the lower head of lateral pterygoid | Deep to the upper head, on tensor palati. (Anki)
+T | Masseteric nerve passes through mandibular notch | (Anki)
+F | Buccal nerve passes above lateral pterygoid | Between its heads. (Anki)
+
+# Inferior alveolar | Concerning IAN (Anki deck): | 1
+T | IAN lies in front of its vessels | (Anki)
+F | Lingual nerve enters the mouth between middle and inferior constrictors | Between superior and middle. (Anki)
+T | Lingual nerve may groove bone near third molar | (Anki)
+F | The incisive branch supplies the molars | Canines and incisors. (Anki)
+
+# Styloid | Concerning styloid relations (Anki deck): | 1
+T | Stylohyoid ligament passes between ECA and ICA | (Anki)
+F | XII passes deep between the carotids | XII is superficial. (Anki)
+T | IX curves around the lateral side of stylopharyngeus | (Anki)
+F | Styloid muscles lie medial to the carotid sheath | Lateral; posterior ITF border. (Anki)
+
+# IX | Concerning IX branches (Anki deck): | 1
+T | IX motor to stylopharyngeus comes from nucleus ambiguus | (Anki)
+F | Lesser petrosal carries superior salivary fibres | Inferior salivary. (Anki)
+T | Lingual branch supplies posterior third taste | (Anki)
+F | Carotid sinus nerve joins the vagal nucleus | It reaches the tractus solitarius. (Anki)
+
+# X | Concerning vagal branches (Anki deck): | 1
+T | X's superior ganglion gives meningeal and auricular branches | (Anki)
+F | Vagal auricular supplies anterosuperior tympanic membrane | Posteroinferior quadrant. (Anki)
+T | Internal laryngeal pierces thyrohyoid membrane | (Anki)
+F | Superior laryngeal divides at cricoid level | At hyoid level or higher. (Anki)
+
+# XI XII | Concerning XI and XII (Anki deck): | 1
+T | All cranial XI fibres leave for X | (Anki)
+F | XII lies superficial to the posterior digastric | Deep to it and the styloid muscles. (Anki)
+T | XII curls forward just beneath the digastric tendon | (Anki)
+F | XII has no companion vein | A companion vein drains the tongue. (Anki)
+
+# Pia | Concerning pia (Anki deck): | 1
+T | Nothing lies between pia and nervous tissue | (Anki)
+F | Pia is avascular | Vascular fibrous tissue. (Anki)
+T | Pia is invaginated by entering cerebral arteries | (Anki)
+F | Pia cannot be stripped from brain | It can fairly easily. (Anki)
+
+# Arachnoid | Concerning arachnoid (Anki deck): | 1
+T | The spinal posterior septum is incomplete | (Anki)
+F | Arachnoid is permeable | Impermeable. (Anki)
+T | Granulations indent the inner table by the SSS | (Anki)
+F | Villi in children are aggregated | Discrete in children; aggregated with age. (Anki)
+
+# Cisterns | Concerning cisterns (Anki deck): | 1
+T | Magna cistern gets CSF from Magendie | (Anki)
+F | Interpeduncular floor lies on the clivus | On the dorsum sellae. (Anki)
+T | Chiasmatic cistern contains the AComm | (Anki)
+F | Pontine cistern gets Magendie CSF | Luschka. (Anki)
+
+# Dura | Concerning dural layers (Anki deck): | 1
+T | Outer layer is continuous with pericranium at foramina | (Anki)
+F | Outer layer continues into spinal dura | It does not. (Anki)
+T | Fused layers strip easily from the vault | (Anki)
+F | Middle meningeal vessels bulge inward | Outward, impressing bone. (Anki)
+
+# Tentorium | Concerning tentorium (Anki deck): | 1
+T | Tentorial notch transmits the midbrain | (Anki)
+F | Falx cerebelli is from the outer layer | Inner layer. (Anki)
+T | Tentorium attaches to posterior clinoids | (Anki)
+T | Tentorium slopes concavely upward | (Anki)
