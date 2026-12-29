@@ -1,0 +1,120 @@
+## sp
+# Vertebral column | Concerning curvatures (Anki deck): | 1
+T | Secondary curvatures develop in the cervical and lumbar parts after birth | (Anki)
+F | The primary curvature is concave posteriorly | It is a C-shaped anterior flexion. (Anki)
+T | Lumbar vertebrae have neither foramen transversarium nor costal facets | (Anki)
+F | The centrum is the same as the vertebral body | The centrum is not the same as the body. (Anki)
+
+# Disc | Concerning the disc (Anki deck): | 1
+T | Annulus laminae run in alternating directions | (Anki)
+F | Disc proteoglycans repel water | They imbibe it; people gain ~1 cm overnight. (Anki)
+T | The notochord extended as far as the sella turcica | (Anki)
+F | A C6 disc herniation usually irritates C6 | It irritates the root below, C7. (Anki)
+
+# Ligaments | Concerning longitudinal ligaments (Anki deck): | 1
+T | The PLL runs from the axis body to the sacral canal | (Anki)
+F | The ALL narrows as it descends | It broadens; the PLL narrows. (Anki)
+T | The PLL has serrated margins | (Anki)
+F | Facet joint capsules blend medially with the PLL | Laterally with the ligamentum flavum. (Anki)
+
+# Joints | Concerning thoracic movement and atlas facets (Anki deck): | 1
+T | The superior facet of the atlas is kidney-shaped | (Anki)
+F | The dens is the atlas centrum, bearing weight | It bears no weight; superior articular processes do. (Anki)
+T | A bursa lies behind the dens | (Anki)
+F | Atlanto-occipital joint is supplied by C2 | By C1. (Anki)
+
+# Craniovertebral | Concerning atlanto-axial joints (Anki deck): | 1
+T | Lateral atlantoaxial joints are synovial | (Anki)
+F | The anterior atlanto-occipital membrane is supplied by C2 | By C1. (Anki)
+T | The tectorial membrane attaches to the anterior half of the foramen magnum | (Anki)
+F | The tectorial membrane lies behind the dura | In front of it, firmly attached. (Anki)
+
+# Blood supply | Concerning vertebral blood supply (Anki deck): | 1
+T | The neural arch drains to the external vertebral plexus | (Anki)
+F | Lumbar extensors are supplied by the deep cervical artery | By posterior lumbar branches. (Anki)
+T | The ascending cervical artery supplies cervical vertebrae | (Anki)
+F | Rectus abdominis cannot flex the spine | It flexes it via pelvis and thoracic cage. (Anki)
+
+# Back muscles | Concerning back of neck (Anki deck): | 1
+T | Splenius separates deep extensors from superficial ones | (Anki)
+F | The deep extensor mass is supplied by XI | By posterior rami; superficial by XI. (Anki)
+T | Erector spinae begins deep to lumbar fascia on the sacrum | (Anki)
+F | The deep cervical artery passes behind semispinalis capitis | In front of it. (Anki)
+
+# Suboccipital | Concerning suboccipital muscles (Anki deck): | 1
+T | Rectus capitis posterior major rotates the head ipsilaterally | (Anki)
+F | Inferior oblique inserts into the occipital bone | Into the axis spine; superior into the occiput. (Anki)
+T | Rectus minor is the only muscle on the atlas posterior arch | (Anki)
+F | Superior oblique mainly rotates the atlas | Lateral flexion; inferior rotates the atlas. (Anki)
+
+# Vertebral vessels | Concerning vertebral vessels (Anki deck): | 1
+T | The vertebral artery lies in front of emerging spinal nerves | (Anki)
+F | Two vertebral veins both use the C6 foramen | One uses C6, the other C7 alone. (Anki)
+T | C1 runs between vertebral artery and posterior arch | (Anki)
+F | The C1 posterior ramus supplies semispinalis capitis | Recti, obliques and spinalis capitis. (Anki)
+
+# Thoracic vertebra | Concerning thoracic bodies (Anki deck): | 1
+T | From T4 the body is heart-shaped with a left aortic excavation | (Anki)
+F | Thoracic bodies form the IV foramen boundary | Pedicle at upper half keeps the body out. (Anki)
+T | The IV foramen carries the nerve of the same number | (Anki)
+F | Ligamenta flava attach to the posterior lower lamina | To the anterior surface below; posterior surface above. (Anki)
+
+# Thoracic vertebra | Concerning T1, T11, T12 (Anki deck): | 1
+T | T1 has a whole facet for the first rib | (Anki)
+F | T1 body is heart-shaped | It is broad. (Anki)
+T | T12 inferior facets are lumbar in type | (Anki)
+F | T12 costal facet is near the upper pedicle margin | Near its lower margin. (Anki)
+
+# Lumbar vertebra | Concerning lumbar processes (Anki deck): | 1
+T | Lumbar bodies widen going down | (Anki)
+F | L5 transverse process is spatulate like L1–4 | L5 is short, massive and pyramidal; L1–4 are spatulate. (Anki)
+T | Upper lumbar articular facets face medially | (Anki)
+F | Mamillary process and accessory tubercle are costal elements | They represent the true transverse process. (Anki)
+
+# L5 | Concerning L5 (Anki deck): | 1
+T | L5 inferior facets face well forwards | (Anki)
+F | L5 never fuses with S1 | It may (sacralisation). (Anki)
+T | QL arises from the L5 TP and iliolumbar ligament | (Anki)
+F | Lumbar 'true' TP groove carries the lateral branch | The medial branch of the posterior ramus. (Anki)
+
+# Sacrum | Concerning the sacrum (Anki deck): | 1
+T | The sacroiliac joint itself isn't weight-bearing | Ligaments bear the weight. (Anki)
+F | Peritoneum drapes S3–5 | S1–2; rectum lies on S3–5. (Anki)
+T | Waldeyer's fascia attaches below the promontory | (Anki)
+F | The lateral mass is from fused laminae | From fused costal elements. (Anki)
+
+# Sacrum | Concerning dorsal sacrum (Anki deck): | 1
+T | The sacral hiatus is failure of S5 (±S4) laminae | (Anki)
+F | The gap above S1 laminae is closed by the supraspinous ligament | By the L5/S1 ligamentum flavum. (Anki)
+T | The lateral crest marks fused transverse processes | (Anki)
+F | The posterior sacral foramina lie lateral to costal elements | Costal elements lie lateral; foramina enclosed by vertebrae. (Anki)
+
+# Sacral canal | Concerning sacral canal and coccyx (Anki deck): | 1
+T | The 5th sacral IV foramen is bounded by sacral and coccygeal cornua | (Anki)
+F | The filum blends with periosteum on the front of the coccyx | On the back. (Anki)
+T | Coccyx tip attaches anococcygeal raphe | (Anki)
+F | The sacrococcygeal joint is synovial | A symphysis. (Anki)
+
+# Cervical vertebra | Concerning typical cervical (Anki deck): | 1
+T | The body is broad and kidney-shaped | (Anki)
+F | Scalenus posterior attaches C1–4 | C5–7; levator scapulae to C4. (Anki)
+T | The DRG lies on the lamella behind the foramen | (Anki)
+F | Lower cervical facets face up and back | Down and forward; upper up and back. (Anki)
+
+# Atlas and C7 | Concerning atlas and C7 (Anki deck): | 1
+T | C7 foramen carries a grey ramus to C7 | (Anki)
+F | The atlas TP has distinct tubercles | No distinct anterior or posterior tubercles. (Anki)
+T | IJV lies on the atlas TP, crossed by XI | (Anki)
+F | The atlas lower border receives ligamentum flavum from C3 | From the axis. (Anki)
+
+# Ossification | Concerning ossification (Anki deck): | 1
+T | Each vertebra fuses halves of adjacent somites | (Anki)
+F | Body epiphyses fuse at puberty | In the early twenties. (Anki)
+T | Adolescent vertebrae show radial grooves on the rims | (Anki)
+F | Lumbar mamillary processes lack secondary centres | They have them. (Anki)
+
+# Axis ossification | Concerning axis centres (Anki deck): | 1
+T | The two dens centres fuse two months after appearing | (Anki)
+F | The axis body ring fuses at 12 | At about 25; dens tip at 12. (Anki)
+T | A C7 or L1 costal centre may form an extra rib | (Anki)
+T | The atlas anterior arch epiphyses fuse at 7 | (Anki)

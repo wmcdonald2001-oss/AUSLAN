@@ -523,6 +523,557 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Chest wall skin",
+   "y": 1,
+   "s": "Concerning thoracic skin supply (Anki deck):",
+   "o": [
+    [
+     "The ventral midline strip is supplied by anterior cutaneous branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The upper six intercostal nerves reach the abdominal wall",
+     0,
+     "The lower six pass beyond the costal margin. (Anki)"
+    ],
+    [
+     "A typical rib head has two facets sloping away from each other",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lower head facet articulates with the vertebra above",
+     0,
+     "With its own vertebra; the upper with the one above. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Rib head joints",
+   "y": 1,
+   "s": "Concerning the radiate ligament (Anki deck):",
+   "o": [
+    [
+     "Its upper band passes to the vertebra above",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its central band lies superficial to the disc",
+     0,
+     "It crosses the disc and blends with it, deep to the ALL. (Anki)"
+    ],
+    [
+     "The 11th and 12th ribs attach only to their own vertebrae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Single-vertebra rib joints keep a three-band radiate ligament",
+     0,
+     "Only two bands. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Costotransverse",
+   "y": 1,
+   "s": "Concerning costotransverse joints (Anki deck):",
+   "o": [
+    [
+     "The medial tubercle facet is covered with hyaline cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The costotransverse ligament joins the rib tubercle to the TP tip",
+     0,
+     "It fills the space between neck and front of TP. (Anki)"
+    ],
+    [
+     "The superior costotransverse ligament has two laminae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "All rib tubercle facets are synovial",
+     0,
+     "The lateral facet is ligamentous only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Costal joints",
+   "y": 1,
+   "s": "Concerning costal cartilage joints (Anki deck):",
+   "o": [
+    [
+     "The bony rib end is concave to receive the cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Costochondral joints permit gliding",
+     0,
+     "No movement occurs. (Anki)"
+    ],
+    [
+     "Interchondral joints have capsules reinforced by ligamentous fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first costal cartilage is long and flexible",
+     0,
+     "Short and thick with little distortion. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sternum",
+   "y": 1,
+   "s": "Concerning the sternum (Anki deck):",
+   "o": [
+    [
+     "Fixed first rib and manubrium stabilise the clavicle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The last three costal cartilages are free",
+     0,
+     "The last two are free; 8–10 interchondral. (Anki)"
+    ],
+    [
+     "'Sternochondral' would be more accurate than sternocostal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The xiphisternal joint is synovial",
+     0,
+     "It is a symphysis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic muscles",
+   "y": 1,
+   "s": "Concerning serratus posterior (Anki deck):",
+   "o": [
+    [
+     "Serratus posterior inferior inserts lateral to the angles of ribs 9–12",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Serratus posterior muscles are supplied by posterior rami",
+     0,
+     "Anterior rami; they migrated back. (Anki)"
+    ],
+    [
+     "Serratus posterior superior arises from C6–T2 spines",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Serratus posterior inferior fuses with the anterior lumbar fascia layer",
+     0,
+     "With the posterior lamella deep to latissimus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic muscles",
+   "y": 1,
+   "s": "Concerning the intercostals (Anki deck):",
+   "o": [
+    [
+     "Levatores costarum are supplied by posterior rami C8–T11",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Internal intercostals stop short of the sternum",
+     0,
+     "They extend to the sternum; externals do not. (Anki)"
+    ],
+    [
+     "External intercostals start at the superior costotransverse ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Transversus thoracis arises from the manubrium",
+     0,
+     "From the lower sternum, cartilages 2–6. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Intercostal bundle",
+   "y": 1,
+   "s": "Concerning intercostal vessels (Anki deck):",
+   "o": [
+    [
+     "Each space has one posterior and two anterior intercostal veins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first space is drained by the superior intercostal vein",
+     0,
+     "By the supreme intercostal vein. (Anki)"
+    ],
+    [
+     "The right superior intercostal vein joins the azygos",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lower nine spaces get arteries from the internal thoracic only",
+     0,
+     "Posterior intercostals come from the aorta. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Diaphragm",
+   "y": 1,
+   "s": "Concerning diaphragm attachments (Anki deck):",
+   "o": [
+    [
+     "It continues the transversus layer",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The median arcuate ligament is at L2",
+     0,
+     "At T12. (Anki)"
+    ],
+    [
+     "Right crus fibres surround the oesophageal opening",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The medial arcuate ligament is a thickening of lumbar fascia",
+     0,
+     "Of psoas fascia; the lateral is quadratus fascia. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Diaphragm",
+   "y": 1,
+   "s": "Concerning diaphragm openings (Anki deck):",
+   "o": [
+    [
+     "The caval opening lies in the central tendon",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The oesophageal opening lies right of midline",
+     0,
+     "About 1 inch left. (Anki)"
+    ],
+    [
+     "The sympathetic trunk passes behind the medial arcuate ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left phrenic supplies none of the right crus",
+     0,
+     "It supplies the part of the right crus forming the left side of the sling. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Respiration",
+   "y": 1,
+   "s": "Concerning respiratory centres (Anki deck):",
+   "o": [
+    [
+     "The inspiratory centre acts like a respiratory SA node",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inspiratory centre axons descend to ipsilateral phrenic nuclei",
+     0,
+     "To contralateral. (Anki)"
+    ],
+    [
+     "An apneustic centre also lies in the pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cortex cannot act directly on respiratory anterior horn cells",
+     0,
+     "It can, directly or via the centres. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic inlet",
+   "y": 1,
+   "s": "Concerning the inlet (Anki deck):",
+   "o": [
+    [
+     "The oesophagus lies against T1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Structures separate the right vagus from the trachea",
+     0,
+     "None separate them on the right. (Anki)"
+    ],
+    [
+     "The right phrenic lies on venous structures",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superficial plexus branches cross the right side of the arch",
+     0,
+     "The left side, between phrenic and vagus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cardiac plexus",
+   "y": 1,
+   "s": "Concerning cardiac innervation (Anki deck):",
+   "o": [
+    [
+     "Cardiac pain afferents have cell bodies in upper thoracic DRG",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vagal cardiovascular afferents lie in the superior vagal ganglion",
+     0,
+     "In the inferior ganglion. (Anki)"
+    ],
+    [
+     "Upper 5–6 thoracic ganglia feed the deep plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Plexus branches avoid the SA node",
+     0,
+     "They reach SA, AV node and myocardium. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic nerves",
+   "y": 1,
+   "s": "Concerning phrenic and vagus (Anki deck):",
+   "o": [
+    [
+     "The right recurrent laryngeal hooks under the subclavian",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The phrenic passes lateral to the lung apex",
+     0,
+     "Medial to it. (Anki)"
+    ],
+    [
+     "Visceral serous pericardium is insensate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thymic parasympathetics have a known secretory role",
+     0,
+     "Their role is unclear. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oesophagus",
+   "y": 1,
+   "s": "Concerning oesophageal nerves (Anki deck):",
+   "o": [
+    [
+     "The anterior vagal trunk is mainly left vagus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Upper oesophageal sympathetics come from the superior ganglion",
+     0,
+     "From the middle ganglion via inferior thyroid arteries. (Anki)"
+    ],
+    [
+     "Greater splanchnics supply the lower oesophagus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tracheal smooth muscle is supplied by the vagus only",
+     0,
+     "Sympathetic from upper ganglia. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic trunk",
+   "y": 1,
+   "s": "Concerning the thoracic trunk (Anki deck):",
+   "o": [
+    [
+     "Grey rami usually leave medial to the white ramus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Without fusion the T1 ganglion lies above the first rib neck",
+     0,
+     "Below; inferior cervical just above. (Anki)"
+    ],
+    [
+     "Mediastinal pleura is supplied by the phrenic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bronchial smooth muscle is relaxed by the vagus",
+     0,
+     "Vagal efferents are motor to it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ribs",
+   "y": 1,
+   "s": "Concerning typical ribs (Anki deck):",
+   "o": [
+    [
+     "The front of the rib neck is clad in pleura",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The costotransverse ligament attaches to the TP above",
+     0,
+     "To its own vertebra's TP. (Anki)"
+    ],
+    [
+     "11th and 12th ribs make no synovial tubercle joints",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The rib shaft slopes up and back",
+     0,
+     "Down and back. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "First and second ribs",
+   "y": 1,
+   "s": "Concerning ribs 1 and 2 (Anki deck):",
+   "o": [
+    [
+     "First rib tubercle and angle fuse",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lower trunk lies on the first rib neck",
+     0,
+     "In the subclavian groove; T1 on the neck. (Anki)"
+    ],
+    [
+     "The second rib has a tuberosity for scalenus posterior",
+     1,
+     "(Anki)"
+    ],
+    [
+     "On the second rib the tubercle is the most posterior point",
+     0,
+     "The angle is. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Twelfth rib",
+   "y": 1,
+   "s": "Concerning the 12th rib (Anki deck):",
+   "o": [
+    [
+     "Quadratus lumborum attaches to its lower border medially",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Erector spinae attaches lateral to latissimus",
+     0,
+     "Medially; EO and latissimus laterally. (Anki)"
+    ],
+    [
+     "Lateral arcuate ligament attaches just lateral to QL",
+     1,
+     "(Anki)"
+    ],
+    [
+     "All 12 costochondral joints are primary cartilaginous",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

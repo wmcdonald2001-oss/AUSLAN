@@ -1,0 +1,114 @@
+## th
+# Chest wall skin | Concerning thoracic skin supply (Anki deck): | 1
+T | The ventral midline strip is supplied by anterior cutaneous branches | (Anki)
+F | The upper six intercostal nerves reach the abdominal wall | The lower six pass beyond the costal margin. (Anki)
+T | A typical rib head has two facets sloping away from each other | (Anki)
+F | The lower head facet articulates with the vertebra above | With its own vertebra; the upper with the one above. (Anki)
+
+# Rib head joints | Concerning the radiate ligament (Anki deck): | 1
+T | Its upper band passes to the vertebra above | (Anki)
+F | Its central band lies superficial to the disc | It crosses the disc and blends with it, deep to the ALL. (Anki)
+T | The 11th and 12th ribs attach only to their own vertebrae | (Anki)
+F | Single-vertebra rib joints keep a three-band radiate ligament | Only two bands. (Anki)
+
+# Costotransverse | Concerning costotransverse joints (Anki deck): | 1
+T | The medial tubercle facet is covered with hyaline cartilage | (Anki)
+F | The costotransverse ligament joins the rib tubercle to the TP tip | It fills the space between neck and front of TP. (Anki)
+T | The superior costotransverse ligament has two laminae | (Anki)
+F | All rib tubercle facets are synovial | The lateral facet is ligamentous only. (Anki)
+
+# Costal joints | Concerning costal cartilage joints (Anki deck): | 1
+T | The bony rib end is concave to receive the cartilage | (Anki)
+F | Costochondral joints permit gliding | No movement occurs. (Anki)
+T | Interchondral joints have capsules reinforced by ligamentous fibres | (Anki)
+F | The first costal cartilage is long and flexible | Short and thick with little distortion. (Anki)
+
+# Sternum | Concerning the sternum (Anki deck): | 1
+T | Fixed first rib and manubrium stabilise the clavicle | (Anki)
+F | The last three costal cartilages are free | The last two are free; 8–10 interchondral. (Anki)
+T | 'Sternochondral' would be more accurate than sternocostal | (Anki)
+F | The xiphisternal joint is synovial | It is a symphysis. (Anki)
+
+# Thoracic muscles | Concerning serratus posterior (Anki deck): | 1
+T | Serratus posterior inferior inserts lateral to the angles of ribs 9–12 | (Anki)
+F | Serratus posterior muscles are supplied by posterior rami | Anterior rami; they migrated back. (Anki)
+T | Serratus posterior superior arises from C6–T2 spines | (Anki)
+F | Serratus posterior inferior fuses with the anterior lumbar fascia layer | With the posterior lamella deep to latissimus. (Anki)
+
+# Thoracic muscles | Concerning the intercostals (Anki deck): | 1
+T | Levatores costarum are supplied by posterior rami C8–T11 | (Anki)
+F | Internal intercostals stop short of the sternum | They extend to the sternum; externals do not. (Anki)
+T | External intercostals start at the superior costotransverse ligament | (Anki)
+F | Transversus thoracis arises from the manubrium | From the lower sternum, cartilages 2–6. (Anki)
+
+# Intercostal bundle | Concerning intercostal vessels (Anki deck): | 1
+T | Each space has one posterior and two anterior intercostal veins | (Anki)
+F | The first space is drained by the superior intercostal vein | By the supreme intercostal vein. (Anki)
+T | The right superior intercostal vein joins the azygos | (Anki)
+F | The lower nine spaces get arteries from the internal thoracic only | Posterior intercostals come from the aorta. (Anki)
+
+# Diaphragm | Concerning diaphragm attachments (Anki deck): | 1
+T | It continues the transversus layer | (Anki)
+F | The median arcuate ligament is at L2 | At T12. (Anki)
+T | Right crus fibres surround the oesophageal opening | (Anki)
+F | The medial arcuate ligament is a thickening of lumbar fascia | Of psoas fascia; the lateral is quadratus fascia. (Anki)
+
+# Diaphragm | Concerning diaphragm openings (Anki deck): | 1
+T | The caval opening lies in the central tendon | (Anki)
+F | The oesophageal opening lies right of midline | About 1 inch left. (Anki)
+T | The sympathetic trunk passes behind the medial arcuate ligament | (Anki)
+F | The left phrenic supplies none of the right crus | It supplies the part of the right crus forming the left side of the sling. (Anki)
+
+# Respiration | Concerning respiratory centres (Anki deck): | 1
+T | The inspiratory centre acts like a respiratory SA node | (Anki)
+F | Inspiratory centre axons descend to ipsilateral phrenic nuclei | To contralateral. (Anki)
+T | An apneustic centre also lies in the pons | (Anki)
+F | Cortex cannot act directly on respiratory anterior horn cells | It can, directly or via the centres. (Anki)
+
+# Thoracic inlet | Concerning the inlet (Anki deck): | 1
+T | The oesophagus lies against T1 | (Anki)
+F | Structures separate the right vagus from the trachea | None separate them on the right. (Anki)
+T | The right phrenic lies on venous structures | (Anki)
+F | Superficial plexus branches cross the right side of the arch | The left side, between phrenic and vagus. (Anki)
+
+# Cardiac plexus | Concerning cardiac innervation (Anki deck): | 1
+T | Cardiac pain afferents have cell bodies in upper thoracic DRG | (Anki)
+F | Vagal cardiovascular afferents lie in the superior vagal ganglion | In the inferior ganglion. (Anki)
+T | Upper 5–6 thoracic ganglia feed the deep plexus | (Anki)
+F | Plexus branches avoid the SA node | They reach SA, AV node and myocardium. (Anki)
+
+# Thoracic nerves | Concerning phrenic and vagus (Anki deck): | 1
+T | The right recurrent laryngeal hooks under the subclavian | (Anki)
+F | The phrenic passes lateral to the lung apex | Medial to it. (Anki)
+T | Visceral serous pericardium is insensate | (Anki)
+F | Thymic parasympathetics have a known secretory role | Their role is unclear. (Anki)
+
+# Oesophagus | Concerning oesophageal nerves (Anki deck): | 1
+T | The anterior vagal trunk is mainly left vagus | (Anki)
+F | Upper oesophageal sympathetics come from the superior ganglion | From the middle ganglion via inferior thyroid arteries. (Anki)
+T | Greater splanchnics supply the lower oesophagus | (Anki)
+F | Tracheal smooth muscle is supplied by the vagus only | Sympathetic from upper ganglia. (Anki)
+
+# Thoracic trunk | Concerning the thoracic trunk (Anki deck): | 1
+T | Grey rami usually leave medial to the white ramus | (Anki)
+F | Without fusion the T1 ganglion lies above the first rib neck | Below; inferior cervical just above. (Anki)
+T | Mediastinal pleura is supplied by the phrenic | (Anki)
+F | Bronchial smooth muscle is relaxed by the vagus | Vagal efferents are motor to it. (Anki)
+
+# Ribs | Concerning typical ribs (Anki deck): | 1
+T | The front of the rib neck is clad in pleura | (Anki)
+F | The costotransverse ligament attaches to the TP above | To its own vertebra's TP. (Anki)
+T | 11th and 12th ribs make no synovial tubercle joints | (Anki)
+F | The rib shaft slopes up and back | Down and back. (Anki)
+
+# First and second ribs | Concerning ribs 1 and 2 (Anki deck): | 1
+T | First rib tubercle and angle fuse | (Anki)
+F | The lower trunk lies on the first rib neck | In the subclavian groove; T1 on the neck. (Anki)
+T | The second rib has a tuberosity for scalenus posterior | (Anki)
+F | On the second rib the tubercle is the most posterior point | The angle is. (Anki)
+
+# Twelfth rib | Concerning the 12th rib (Anki deck): | 1
+T | Quadratus lumborum attaches to its lower border medially | (Anki)
+F | Erector spinae attaches lateral to latissimus | Medially; EO and latissimus laterally. (Anki)
+T | Lateral arcuate ligament attaches just lateral to QL | (Anki)
+T | All 12 costochondral joints are primary cartilaginous | (Anki)

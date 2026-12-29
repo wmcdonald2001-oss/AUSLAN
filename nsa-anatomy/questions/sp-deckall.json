@@ -494,6 +494,586 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral column",
+   "y": 1,
+   "s": "Concerning curvatures (Anki deck):",
+   "o": [
+    [
+     "Secondary curvatures develop in the cervical and lumbar parts after birth",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The primary curvature is concave posteriorly",
+     0,
+     "It is a C-shaped anterior flexion. (Anki)"
+    ],
+    [
+     "Lumbar vertebrae have neither foramen transversarium nor costal facets",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The centrum is the same as the vertebral body",
+     0,
+     "The centrum is not the same as the body. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Disc",
+   "y": 1,
+   "s": "Concerning the disc (Anki deck):",
+   "o": [
+    [
+     "Annulus laminae run in alternating directions",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Disc proteoglycans repel water",
+     0,
+     "They imbibe it; people gain ~1 cm overnight. (Anki)"
+    ],
+    [
+     "The notochord extended as far as the sella turcica",
+     1,
+     "(Anki)"
+    ],
+    [
+     "A C6 disc herniation usually irritates C6",
+     0,
+     "It irritates the root below, C7. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ligaments",
+   "y": 1,
+   "s": "Concerning longitudinal ligaments (Anki deck):",
+   "o": [
+    [
+     "The PLL runs from the axis body to the sacral canal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ALL narrows as it descends",
+     0,
+     "It broadens; the PLL narrows. (Anki)"
+    ],
+    [
+     "The PLL has serrated margins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facet joint capsules blend medially with the PLL",
+     0,
+     "Laterally with the ligamentum flavum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Joints",
+   "y": 1,
+   "s": "Concerning thoracic movement and atlas facets (Anki deck):",
+   "o": [
+    [
+     "The superior facet of the atlas is kidney-shaped",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The dens is the atlas centrum, bearing weight",
+     0,
+     "It bears no weight; superior articular processes do. (Anki)"
+    ],
+    [
+     "A bursa lies behind the dens",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Atlanto-occipital joint is supplied by C2",
+     0,
+     "By C1. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Craniovertebral",
+   "y": 1,
+   "s": "Concerning atlanto-axial joints (Anki deck):",
+   "o": [
+    [
+     "Lateral atlantoaxial joints are synovial",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The anterior atlanto-occipital membrane is supplied by C2",
+     0,
+     "By C1. (Anki)"
+    ],
+    [
+     "The tectorial membrane attaches to the anterior half of the foramen magnum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The tectorial membrane lies behind the dura",
+     0,
+     "In front of it, firmly attached. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Blood supply",
+   "y": 1,
+   "s": "Concerning vertebral blood supply (Anki deck):",
+   "o": [
+    [
+     "The neural arch drains to the external vertebral plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar extensors are supplied by the deep cervical artery",
+     0,
+     "By posterior lumbar branches. (Anki)"
+    ],
+    [
+     "The ascending cervical artery supplies cervical vertebrae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus abdominis cannot flex the spine",
+     0,
+     "It flexes it via pelvis and thoracic cage. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Back muscles",
+   "y": 1,
+   "s": "Concerning back of neck (Anki deck):",
+   "o": [
+    [
+     "Splenius separates deep extensors from superficial ones",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The deep extensor mass is supplied by XI",
+     0,
+     "By posterior rami; superficial by XI. (Anki)"
+    ],
+    [
+     "Erector spinae begins deep to lumbar fascia on the sacrum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The deep cervical artery passes behind semispinalis capitis",
+     0,
+     "In front of it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Suboccipital",
+   "y": 1,
+   "s": "Concerning suboccipital muscles (Anki deck):",
+   "o": [
+    [
+     "Rectus capitis posterior major rotates the head ipsilaterally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior oblique inserts into the occipital bone",
+     0,
+     "Into the axis spine; superior into the occiput. (Anki)"
+    ],
+    [
+     "Rectus minor is the only muscle on the atlas posterior arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior oblique mainly rotates the atlas",
+     0,
+     "Lateral flexion; inferior rotates the atlas. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral vessels",
+   "y": 1,
+   "s": "Concerning vertebral vessels (Anki deck):",
+   "o": [
+    [
+     "The vertebral artery lies in front of emerging spinal nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Two vertebral veins both use the C6 foramen",
+     0,
+     "One uses C6, the other C7 alone. (Anki)"
+    ],
+    [
+     "C1 runs between vertebral artery and posterior arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The C1 posterior ramus supplies semispinalis capitis",
+     0,
+     "Recti, obliques and spinalis capitis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic vertebra",
+   "y": 1,
+   "s": "Concerning thoracic bodies (Anki deck):",
+   "o": [
+    [
+     "From T4 the body is heart-shaped with a left aortic excavation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thoracic bodies form the IV foramen boundary",
+     0,
+     "Pedicle at upper half keeps the body out. (Anki)"
+    ],
+    [
+     "The IV foramen carries the nerve of the same number",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ligamenta flava attach to the posterior lower lamina",
+     0,
+     "To the anterior surface below; posterior surface above. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic vertebra",
+   "y": 1,
+   "s": "Concerning T1, T11, T12 (Anki deck):",
+   "o": [
+    [
+     "T1 has a whole facet for the first rib",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T1 body is heart-shaped",
+     0,
+     "It is broad. (Anki)"
+    ],
+    [
+     "T12 inferior facets are lumbar in type",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T12 costal facet is near the upper pedicle margin",
+     0,
+     "Near its lower margin. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar vertebra",
+   "y": 1,
+   "s": "Concerning lumbar processes (Anki deck):",
+   "o": [
+    [
+     "Lumbar bodies widen going down",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5 transverse process is spatulate like L1–4",
+     0,
+     "L5 is short, massive and pyramidal; L1–4 are spatulate. (Anki)"
+    ],
+    [
+     "Upper lumbar articular facets face medially",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Mamillary process and accessory tubercle are costal elements",
+     0,
+     "They represent the true transverse process. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "L5",
+   "y": 1,
+   "s": "Concerning L5 (Anki deck):",
+   "o": [
+    [
+     "L5 inferior facets face well forwards",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5 never fuses with S1",
+     0,
+     "It may (sacralisation). (Anki)"
+    ],
+    [
+     "QL arises from the L5 TP and iliolumbar ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar 'true' TP groove carries the lateral branch",
+     0,
+     "The medial branch of the posterior ramus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning the sacrum (Anki deck):",
+   "o": [
+    [
+     "The sacroiliac joint itself isn't weight-bearing",
+     1,
+     "Ligaments bear the weight. (Anki)"
+    ],
+    [
+     "Peritoneum drapes S3–5",
+     0,
+     "S1–2; rectum lies on S3–5. (Anki)"
+    ],
+    [
+     "Waldeyer's fascia attaches below the promontory",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral mass is from fused laminae",
+     0,
+     "From fused costal elements. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning dorsal sacrum (Anki deck):",
+   "o": [
+    [
+     "The sacral hiatus is failure of S5 (±S4) laminae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The gap above S1 laminae is closed by the supraspinous ligament",
+     0,
+     "By the L5/S1 ligamentum flavum. (Anki)"
+    ],
+    [
+     "The lateral crest marks fused transverse processes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The posterior sacral foramina lie lateral to costal elements",
+     0,
+     "Costal elements lie lateral; foramina enclosed by vertebrae. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacral canal",
+   "y": 1,
+   "s": "Concerning sacral canal and coccyx (Anki deck):",
+   "o": [
+    [
+     "The 5th sacral IV foramen is bounded by sacral and coccygeal cornua",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The filum blends with periosteum on the front of the coccyx",
+     0,
+     "On the back. (Anki)"
+    ],
+    [
+     "Coccyx tip attaches anococcygeal raphe",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The sacrococcygeal joint is synovial",
+     0,
+     "A symphysis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical vertebra",
+   "y": 1,
+   "s": "Concerning typical cervical (Anki deck):",
+   "o": [
+    [
+     "The body is broad and kidney-shaped",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalenus posterior attaches C1–4",
+     0,
+     "C5–7; levator scapulae to C4. (Anki)"
+    ],
+    [
+     "The DRG lies on the lamella behind the foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower cervical facets face up and back",
+     0,
+     "Down and forward; upper up and back. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Atlas and C7",
+   "y": 1,
+   "s": "Concerning atlas and C7 (Anki deck):",
+   "o": [
+    [
+     "C7 foramen carries a grey ramus to C7",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlas TP has distinct tubercles",
+     0,
+     "No distinct anterior or posterior tubercles. (Anki)"
+    ],
+    [
+     "IJV lies on the atlas TP, crossed by XI",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlas lower border receives ligamentum flavum from C3",
+     0,
+     "From the axis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ossification",
+   "y": 1,
+   "s": "Concerning ossification (Anki deck):",
+   "o": [
+    [
+     "Each vertebra fuses halves of adjacent somites",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Body epiphyses fuse at puberty",
+     0,
+     "In the early twenties. (Anki)"
+    ],
+    [
+     "Adolescent vertebrae show radial grooves on the rims",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar mamillary processes lack secondary centres",
+     0,
+     "They have them. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axis ossification",
+   "y": 1,
+   "s": "Concerning axis centres (Anki deck):",
+   "o": [
+    [
+     "The two dens centres fuse two months after appearing",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The axis body ring fuses at 12",
+     0,
+     "At about 25; dens tip at 12. (Anki)"
+    ],
+    [
+     "A C7 or L1 costal centre may form an extra rib",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlas anterior arch epiphyses fuse at 7",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }
