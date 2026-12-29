@@ -1,0 +1,72 @@
+## ul
+# Brachial plexus | Concerning plexus variants and parts (Anki deck): | 1
+T | Pre-fixed (C4–8) and post-fixed (C6–T2) plexuses each occur in about 10% | (Anki)
+F | The trunks lie in the axilla | In the posterior triangle. (Anki)
+T | Each trunk gives one anterior and one posterior division | (Anki)
+F | The roots arise before the rami supply the prevertebral muscles | After those branches. (Anki)
+
+# Axillary artery | Concerning the axillary artery (Anki deck): | 1
+T | It becomes the brachial at the lower border of teres major | (Anki)
+F | Its surface marking ends in front of coracobrachialis | In the groove behind coracobrachialis. (Anki)
+T | The thoracoacromial pierces the clavipectoral fascia | (Anki)
+F | The superior thoracic supplies only pectoralis minor | Both pectorals. (Anki)
+
+# Plexus branches | Concerning root branches (Anki deck): | 1
+T | Dorsal scapular supplies both rhomboids and usually levator scapulae | (Anki)
+F | Nerve to subclavius may carry aberrant hypoglossal fibres | Aberrant phrenic fibres. (Anki)
+T | Long thoracic: C7 supplies the lowest four digitations | (Anki)
+F | Serratus anterior has six digitations | Eight. (Anki)
+
+# Long thoracic | Concerning dorsal scapular and long thoracic courses (Anki deck): | 1
+T | The dorsal scapular nerve pierces scalenus medius | (Anki)
+F | C7 root of the long thoracic passes through scalenus medius | It descends in front of it. (Anki)
+T | The long thoracic runs behind the midaxillary line | (Anki)
+F | The dorsal scapular runs lateral to the scapula | Along its vertebral border. (Anki)
+
+# Musculocutaneous | Concerning the musculocutaneous nerve (Anki deck): | 1
+T | It supplies two branches to biceps | (Anki)
+F | It is C8, T1 | C5, 6, 7 from the lateral cord. (Anki)
+T | It emerges lateral to the biceps tendon at the elbow | (Anki)
+F | Its forearm branch supplies the postaxial border | The preaxial border. (Anki)
+
+# Pectoral and cutaneous | Concerning medial cord cutaneous nerves (Anki deck): | 1
+T | Medial cutaneous of the arm doesn't reach the elbow | (Anki)
+F | Medial cutaneous of the forearm pierces fascia near the axilla | Halfway to the elbow, often with the basilic vein. (Anki)
+T | The lateral pectoral supplies pectoralis major from its deep surface | (Anki)
+F | The medial pectoral enters pectoralis major before minor | It enters minor first, then major. (Anki)
+
+# Median nerve | Concerning the median nerve (Anki deck): | 1
+T | It crosses the artery to lie medial to it at the elbow | (Anki)
+F | It supplies FCU | FCU is ulnar; median supplies PT, PL, FCR, FDS. (Anki)
+T | AIN supplies FPL, half of FDP and PQ | (Anki)
+F | AIN has no sensory branches | It supplies interosseous membrane, periosteum, wrist and carpal joints. (Anki)
+
+# Ulnar nerve | Concerning the ulnar nerve course (Anki deck): | 1
+T | It pierces the medial septum in the lower third of the arm | (Anki)
+F | It pierces the septum with the inferior ulnar collateral artery | With the superior ulnar collateral artery. (Anki)
+T | Its palmar branch supplies skin over the hypothenar muscles | (Anki)
+F | Forearm arteries cross the radial and ulnar nerves | They approach but do not cross them. (Anki)
+
+# Posterior cord | Concerning posterior cord branches (Anki deck): | 1
+T | Lower subscapular also supplies teres major | (Anki)
+F | Thoracodorsal lies behind the thoracodorsal artery low down | It comes to lie in front. (Anki)
+T | Latissimus dorsi developed in the extensor compartment | (Anki)
+F | Subscapular nerves are C7, 8 | C5, 6. (Anki)
+
+# Axilla | Concerning the axilla (Anki deck): | 1
+T | It communicates with the posterior triangle | (Anki)
+F | Subscapularis forms the anterior wall | Posterior wall; pectorals anterior. (Anki)
+T | The suspensory ligament supports the axillary fascia | (Anki)
+F | Latissimus dorsi tendon forms the medial wall | It is part of the posterior wall. (Anki)
+
+# Radial and axillary | Concerning radial and axillary nerves (Anki deck): | 1
+T | Radial branches tend to arise high above their destination | (Anki)
+F | The radial nerve gives the triceps long head branch in the arm | In the axilla, on the latissimus tendon. (Anki)
+T | The axillary nerve lies above its vessels on the humeral neck | (Anki)
+F | The posterior interosseous supplies the snuffbox skin | Cutaneous branches of the radial nerve cross the snuffbox. (Anki)
+
+# Snuffbox | Concerning the snuffbox (Anki deck): | 1
+T | EPL forms its ulnar boundary | (Anki)
+F | The basilic vein crosses the snuffbox | The cephalic vein does. (Anki)
+T | The radial artery lies in it | (Anki)
+F | APL forms its ulnar boundary | APL and EPB are radial. (Anki)

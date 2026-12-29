@@ -233,6 +233,354 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pudendal",
+   "y": 1,
+   "s": "Concerning the pudendal nerve (Anki deck):",
+   "o": [
+    [
+     "It lies medial to the pudendal vessels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It enters the buttock above piriformis",
+     0,
+     "Between piriformis and sacrospinous. (Anki)"
+    ],
+    [
+     "The inferior rectal nerve supplies the external anal sphincter",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The perineal nerve lies deep to the perineal membrane",
+     0,
+     "Superficial. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Abdominal wall",
+   "y": 1,
+   "s": "Concerning external oblique (Anki deck):",
+   "o": [
+    [
+     "It arises by eight digitations from the lower eight ribs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its upper four digitations interdigitate with latissimus",
+     0,
+     "With serratus anterior; lower with latissimus. (Anki)"
+    ],
+    [
+     "The reflected inguinal ligament passes behind the cord",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Internal oblique becomes aponeurotic at the 7th cartilage",
+     0,
+     "At the tip of the 9th. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Abdominal wall",
+   "y": 1,
+   "s": "Concerning wall innervation (Anki deck):",
+   "o": [
+    [
+     "Pyramidalis is supplied by T12",
+     1,
+     "(Anki)"
+    ],
+    [
+     "EO receives L1 fibres",
+     0,
+     "IO and TA do. (Anki)"
+    ],
+    [
+     "Nerves enter the rectus sheath by piercing posterior IO aponeurosis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Transversus fibres form the conjoint tendon in front of the ligament",
+     0,
+     "Behind the ligament with IO. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Testis",
+   "y": 1,
+   "s": "Concerning testicular nerves (Anki deck):",
+   "o": [
+    [
+     "The testis has no parasympathetic supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Testicular pain refers to T12",
+     0,
+     "Mostly T10. (Anki)"
+    ],
+    [
+     "Sympathetic twigs accompany cord arteries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic parietal peritoneum is mainly femoral",
+     0,
+     "Obturator nerve is chief. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Stomach",
+   "y": 1,
+   "s": "Concerning vagal supply (Anki deck):",
+   "o": [
+    [
+     "Highly selective vagotomy cuts fundus and body branches only",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Truncal vagotomy cuts only lesser curve branches",
+     0,
+     "That is selective. (Anki)"
+    ],
+    [
+     "Vomiting afferents reach the area postrema trigger zone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Most gut autonomics come from the inferior hypogastric plexus",
+     0,
+     "Most from the coeliac. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior wall",
+   "y": 1,
+   "s": "Concerning psoas (Anki deck):",
+   "o": [
+    [
+     "Psoas inserts on the lesser trochanter",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Psoas minor is present in all",
+     0,
+     "In about two-thirds. (Anki)"
+    ],
+    [
+     "QL is supplied by T12–L3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "QL lies edge to edge with TA medially",
+     0,
+     "Psoas medially, TA laterally. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fascia",
+   "y": 1,
+   "s": "Concerning abdominal fasciae (Anki deck):",
+   "o": [
+    [
+     "Iliac fascia prolongs into the femoral sheath",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The anterior lumbar layer extends to the neck",
+     0,
+     "The posterior layer does. (Anki)"
+    ],
+    [
+     "The posterior layer fuses with latissimus origin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Iliac fascia does not attach to the inguinal ligament",
+     0,
+     "It does. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Adrenal",
+   "y": 1,
+   "s": "Concerning adrenals and pelvic floor (Anki deck):",
+   "o": [
+    [
+     "Adrenal cortex comes from the intermediate cell mass",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levator ani is supplied by L5",
+     0,
+     "Perineal branches of S3, 4. (Anki)"
+    ],
+    [
+     "The subcostal nerve lies behind the kidney",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The subcostal nerve runs above its artery",
+     0,
+     "Below it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic plexus",
+   "y": 1,
+   "s": "Concerning pelvic plexus function (Anki deck):",
+   "o": [
+    [
+     "Hypogastric branches form named visceral 'ligaments'",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bladder internal sphincter is supplied via pelvic splanchnics",
+     0,
+     "Via the superior hypogastric plexus. (Anki)"
+    ],
+    [
+     "Anal internal sphincter gets sacral ganglion branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic plexus sympathetics come only from sacral ganglia",
+     0,
+     "Also via the hypogastric nerves. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic sensation",
+   "y": 1,
+   "s": "Concerning pelvic afferents (Anki deck):",
+   "o": [
+    [
+     "Lower cervix pain runs with parasympathetics",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Descending colon sensation is parasympathetic",
+     0,
+     "Sympathetic. (Anki)"
+    ],
+    [
+     "Parasympathetics reach sigmoid via the inferior mesenteric artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Uterine body sensation is parasympathetic",
+     0,
+     "Sympathetic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Micturition",
+   "y": 1,
+   "s": "Concerning micturition control (Anki deck):",
+   "o": [
+    [
+     "Bladder tone accommodates so tension doesn't rise at first",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The detrusor motor centre is in the medulla",
+     0,
+     "Medial pontine reticular formation. (Anki)"
+    ],
+    [
+     "Pontine fibres descend with the lateral corticospinal tract",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The external sphincter contracts with detrusor",
+     0,
+     "It relaxes as detrusor contracts. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Micturition",
+   "y": 1,
+   "s": "Concerning bladder lesions (Anki deck):",
+   "o": [
+    [
+     "Above-S2 transection loses awareness of distension",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Senile automatic bladder means sacral damage",
+     0,
+     "Loss of cortical control. (Anki)"
+    ],
+    [
+     "Female upper urethra funnels as the bladder contracts",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The spinal stretch reflex is typical of infants",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

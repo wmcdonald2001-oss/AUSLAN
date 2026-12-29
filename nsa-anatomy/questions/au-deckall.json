@@ -117,6 +117,267 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Autonomic",
+   "y": 1,
+   "s": "Concerning sympathetic distribution (Anki deck):",
+   "o": [
+    [
+     "Grey rami carry efferent postganglionic fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetic fibres supply the trunk and limbs",
+     0,
+     "Parasympathetic supply is wholly visceral. (Anki)"
+    ],
+    [
+     "Suprarenals and gonads have only a sympathetic supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Every viscus has both sympathetic and parasympathetic supply",
+     0,
+     "Suprarenals and gonads are sympathetic only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial parasympathetic",
+   "y": 1,
+   "s": "Concerning cranial parasympathetic nuclei (Anki deck):",
+   "o": [
+    [
+     "Edinger–Westphal and the salivary nuclei relay in the cranial ganglia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The dorsal motor nucleus of X relays in the otic ganglion",
+     0,
+     "Its fibres synapse in the walls of the viscera. (Anki)"
+    ],
+    [
+     "The ciliary ganglion supplies ciliary muscle and sphincter pupillae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pterygopalatine ganglion receives fibres from the inferior salivary nucleus",
+     0,
+     "From the superior salivary nucleus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacral parasympathetic",
+   "y": 1,
+   "s": "Concerning the sacral outflow (Anki deck):",
+   "o": [
+    [
+     "It leaves via the anterior sacral foramina",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It supplies the gut up to the hepatic flexure",
+     0,
+     "Up to the splenic flexure. (Anki)"
+    ],
+    [
+     "Its fibres reach viscera with vessels or retroperitoneally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic visceral afferent cell bodies lie in the lateral horn",
+     0,
+     "In the posterior root ganglia of S2–4. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial ganglia",
+   "y": 1,
+   "s": "Concerning ganglion roots (Anki deck):",
+   "o": [
+    [
+     "The pterygopalatine sympathetic root is the deep petrosal nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ciliary ganglion's sensory root is from the lacrimal nerve",
+     0,
+     "From the nasociliary. (Anki)"
+    ],
+    [
+     "Submandibular sympathetics run with the facial artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The otic ganglion's sensory root comes from the lingual nerve",
+     0,
+     "From the auriculotemporal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial ganglia",
+   "y": 1,
+   "s": "Concerning ganglion sympathetics (Anki deck):",
+   "o": [
+    [
+     "Ciliary and pterygopalatine ganglia get sympathetics via ICA branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The otic ganglion's sympathetics run with the ICA",
+     0,
+     "With the middle meningeal (ECA). (Anki)"
+    ],
+    [
+     "Cranial visceral afferent cell bodies lie in the inferior ganglia of IX and X",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The submandibular ganglion's sensory root is from the chorda tympani",
+     0,
+     "From the lingual nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar sympathetic",
+   "y": 1,
+   "s": "Concerning the lumbar trunk (Anki deck):",
+   "o": [
+    [
+     "The right lumbar trunk lies behind the IVC",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The trunks lie behind the lumbar segmental vessels",
+     0,
+     "In front of them, though some lumbar veins may cross in front. (Anki)"
+    ],
+    [
+     "Grey rami pass to all five lumbar nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Accessory lumbar ganglia lie at L4 and L5",
+     0,
+     "At the first two lumbar nerves, within psoas. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Superior hypogastric",
+   "y": 1,
+   "s": "Concerning the hypogastric plexuses (Anki deck):",
+   "o": [
+    [
+     "The superior hypogastric plexus forms in front of L5",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar splanchnics arise only from the first two ganglia",
+     0,
+     "They arise from all lumbar ganglia. (Anki)"
+    ],
+    [
+     "The hypogastric nerves join the inferior hypogastric plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar grey rami run in front of the psoas arches",
+     0,
+     "Behind the fibrous arches with the lumbar vessels. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Coeliac",
+   "y": 1,
+   "s": "Concerning the coeliac ganglia (Anki deck):",
+   "o": [
+    [
+     "The greater splanchnic comes from ganglia 5–9",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lesser splanchnic comes from ganglia 5–9",
+     0,
+     "From 10–11. (Anki)"
+    ],
+    [
+     "Splanchnic nerves pierce the crura",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Postganglionic coeliac fibres are mainly secretomotor",
+     0,
+     "They are vasomotor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic viscera",
+   "y": 1,
+   "s": "Concerning rectum and bladder (Anki deck):",
+   "o": [
+    [
+     "Pelvic splanchnics are motor to rectal muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectal pain travels only with sympathetics",
+     0,
+     "With both parasympathetic and sympathetic. (Anki)"
+    ],
+    [
+     "Bladder sympathetics contract the trigone and male internal sphincter",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bladder sympathetics arise at T10–11",
+     0,
+     "L1–2. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

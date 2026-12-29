@@ -1,0 +1,72 @@
+## ab
+# Pudendal | Concerning the pudendal nerve (Anki deck): | 1
+T | It lies medial to the pudendal vessels | (Anki)
+F | It enters the buttock above piriformis | Between piriformis and sacrospinous. (Anki)
+T | The inferior rectal nerve supplies the external anal sphincter | (Anki)
+F | The perineal nerve lies deep to the perineal membrane | Superficial. (Anki)
+
+# Abdominal wall | Concerning external oblique (Anki deck): | 1
+T | It arises by eight digitations from the lower eight ribs | (Anki)
+F | Its upper four digitations interdigitate with latissimus | With serratus anterior; lower with latissimus. (Anki)
+T | The reflected inguinal ligament passes behind the cord | (Anki)
+F | Internal oblique becomes aponeurotic at the 7th cartilage | At the tip of the 9th. (Anki)
+
+# Abdominal wall | Concerning wall innervation (Anki deck): | 1
+T | Pyramidalis is supplied by T12 | (Anki)
+F | EO receives L1 fibres | IO and TA do. (Anki)
+T | Nerves enter the rectus sheath by piercing posterior IO aponeurosis | (Anki)
+F | Transversus fibres form the conjoint tendon in front of the ligament | Behind the ligament with IO. (Anki)
+
+# Testis | Concerning testicular nerves (Anki deck): | 1
+T | The testis has no parasympathetic supply | (Anki)
+F | Testicular pain refers to T12 | Mostly T10. (Anki)
+T | Sympathetic twigs accompany cord arteries | (Anki)
+F | Pelvic parietal peritoneum is mainly femoral | Obturator nerve is chief. (Anki)
+
+# Stomach | Concerning vagal supply (Anki deck): | 1
+T | Highly selective vagotomy cuts fundus and body branches only | (Anki)
+F | Truncal vagotomy cuts only lesser curve branches | That is selective. (Anki)
+T | Vomiting afferents reach the area postrema trigger zone | (Anki)
+F | Most gut autonomics come from the inferior hypogastric plexus | Most from the coeliac. (Anki)
+
+# Posterior wall | Concerning psoas (Anki deck): | 1
+T | Psoas inserts on the lesser trochanter | (Anki)
+F | Psoas minor is present in all | In about two-thirds. (Anki)
+T | QL is supplied by T12–L3 | (Anki)
+F | QL lies edge to edge with TA medially | Psoas medially, TA laterally. (Anki)
+
+# Fascia | Concerning abdominal fasciae (Anki deck): | 1
+T | Iliac fascia prolongs into the femoral sheath | (Anki)
+F | The anterior lumbar layer extends to the neck | The posterior layer does. (Anki)
+T | The posterior layer fuses with latissimus origin | (Anki)
+F | Iliac fascia does not attach to the inguinal ligament | It does. (Anki)
+
+# Adrenal | Concerning adrenals and pelvic floor (Anki deck): | 1
+T | Adrenal cortex comes from the intermediate cell mass | (Anki)
+F | Levator ani is supplied by L5 | Perineal branches of S3, 4. (Anki)
+T | The subcostal nerve lies behind the kidney | (Anki)
+F | The subcostal nerve runs above its artery | Below it. (Anki)
+
+# Pelvic plexus | Concerning pelvic plexus function (Anki deck): | 1
+T | Hypogastric branches form named visceral 'ligaments' | (Anki)
+F | Bladder internal sphincter is supplied via pelvic splanchnics | Via the superior hypogastric plexus. (Anki)
+T | Anal internal sphincter gets sacral ganglion branches | (Anki)
+F | Pelvic plexus sympathetics come only from sacral ganglia | Also via the hypogastric nerves. (Anki)
+
+# Pelvic sensation | Concerning pelvic afferents (Anki deck): | 1
+T | Lower cervix pain runs with parasympathetics | (Anki)
+F | Descending colon sensation is parasympathetic | Sympathetic. (Anki)
+T | Parasympathetics reach sigmoid via the inferior mesenteric artery | (Anki)
+F | Uterine body sensation is parasympathetic | Sympathetic. (Anki)
+
+# Micturition | Concerning micturition control (Anki deck): | 1
+T | Bladder tone accommodates so tension doesn't rise at first | (Anki)
+F | The detrusor motor centre is in the medulla | Medial pontine reticular formation. (Anki)
+T | Pontine fibres descend with the lateral corticospinal tract | (Anki)
+F | The external sphincter contracts with detrusor | It relaxes as detrusor contracts. (Anki)
+
+# Micturition | Concerning bladder lesions (Anki deck): | 1
+T | Above-S2 transection loses awareness of distension | (Anki)
+F | Senile automatic bladder means sacral damage | Loss of cortical control. (Anki)
+T | Female upper urethra funnels as the bladder contracts | (Anki)
+T | The spinal stretch reflex is typical of infants | (Anki)

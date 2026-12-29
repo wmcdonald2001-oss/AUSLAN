@@ -1,0 +1,102 @@
+## ll
+# Lower limb nerves | Concerning cutaneous nerves of the thigh (Anki deck): | 1
+T | Obturator nerve is L2, 3, 4 | (Anki)
+F | Posterior femoral cutaneous nerve is L5 | S2 (S1–3). (Anki)
+T | The patellar plexus includes the infrapatellar branch of saphenous | (Anki)
+F | The patellar plexus includes the obturator nerve | Medial, intermediate, lateral femoral cutaneous and infrapatellar. (Anki)
+
+# Dual innervation | Concerning dual-supplied thigh muscles (Anki deck): | 1
+T | Biceps long head is tibial, short head peroneal | (Anki)
+F | Adductor magnus is supplied by femoral and obturator | Obturator and tibial part of sciatic. (Anki)
+T | The femoral triangle contains the femoral neurovascular bundle | (Anki)
+F | The adductor canal is roofed directly by vastus medialis | By fascia with the subsartorial plexus, then sartorius. (Anki)
+
+# Adductor canal | Concerning the adductor canal (Anki deck): | 1
+T | Its floor is adductor longus above and magnus below | (Anki)
+F | The femoral vein is lateral to the artery in the femoral triangle | Medial, spiralling behind lower down. (Anki)
+T | The infrapatellar branch pierces sartorius in the canal | (Anki)
+F | The obturator canal's floor is the pubic ramus | The ramus is anterior; obturator membrane/externus below. (Anki)
+
+# Sciatic notches | Concerning sciatic foramina (Anki deck): | 1
+T | The ischial spine divides greater from lesser sciatic notch | (Anki)
+F | Sacrotuberous converts the greater notch into a foramen | Sacrospinous does. (Anki)
+T | The popliteal fossa roof is fascia lata | (Anki)
+F | Popliteus forms the upper floor of the popliteal fossa | Femur above, capsule, then popliteus below. (Anki)
+
+# Knee and leg | Concerning knee and leg nerves (Anki deck): | 1
+T | The knee receives the obturator posterior division | (Anki)
+F | Medial leg skin is supplied by the superficial peroneal | By the saphenous. (Anki)
+T | The sural nerve supplies the back of the lower calf | (Anki)
+F | Femoral nerve is L2–4 anterior divisions | Posterior; obturator from anterior divisions. (Anki)
+
+# Sacral plexus | Concerning the sacral plexus (Anki deck): | 1
+T | It gives 12 branches | (Anki)
+F | Pudendal is S1–3 | S2–4. (Anki)
+T | Nerves to piriformis are S1, 2 | (Anki)
+F | The perineal branch of S4 enters below coccygeus | Between coccygeus and iliococcygeus. (Anki)
+
+# Iliohypogastric | Concerning ilioinguinal and iliohypogastric (Anki deck): | 1
+T | They share a common stem from L1 | (Anki)
+F | Ilioinguinal enters the canal through the deep ring | From the side. (Anki)
+T | Ilioinguinal supplies the anterior third of the scrotum | (Anki)
+F | Ilioinguinal pierces internal spermatic fascia at the superficial ring | External spermatic fascia. (Anki)
+
+# LFCN | Concerning the LFCN course (Anki deck): | 1
+T | It emerges below the iliolumbar ligament | (Anki)
+F | It lies superficial to iliac fascia | Deep to it, imprisoned 3 cm above the ligament. (Anki)
+T | Compression where it pierces fascia lata can cause meralgia | (Anki)
+F | Its terminal twigs avoid the patellar plexus | They enter it. (Anki)
+
+# Genitofemoral | Concerning the genitofemoral nerve (Anki deck): | 1
+T | The right nerve is crossed by the ileocolic artery | (Anki)
+F | The left nerve is crossed by the right colic artery | Left colic and inferior mesenteric vein. (Anki)
+T | The genital branch supplies spermatic fasciae and tunica vaginalis | (Anki)
+F | The subcostal bundle runs nerve, artery, vein from above | Vein, artery, nerve. (Anki)
+
+# Femoral nerve | Concerning femoral branches (Anki deck): | 1
+T | Nerve to pectineus runs behind the femoral sheath | (Anki)
+F | Iliacus receives no femoral branches | 2–3 branches (L2, 3). (Anki)
+T | It breaks up about an inch below the ligament | (Anki)
+F | Nerve to sartorius never becomes cutaneous | It may become the intermediate cutaneous nerve. (Anki)
+
+# Obturator nerve | Concerning obturator divisions (Anki deck): | 1
+T | Only parietal peritoneum separates it from the ovary | (Anki)
+F | The posterior division passes above obturator externus | It pierces it; anterior passes above. (Anki)
+T | The anterior division ends in the subsartorial plexus | (Anki)
+F | The posterior division supplies gracilis | Anterior does; posterior supplies externus and adductor magnus. (Anki)
+
+# Gluteal region | Concerning gluteal nerves (Anki deck): | 1
+T | Perforating cutaneous nerve pierces sacrotuberous | (Anki)
+F | PFCN runs deep to the hamstrings | Superficial to them under fascia. (Anki)
+T | Nerve to QF also supplies the hip joint | (Anki)
+F | Nerve to obturator internus also supplies inferior gemellus | It supplies superior gemellus; QF nerve the inferior. (Anki)
+
+# Gluteal region | Concerning gluteal course (Anki deck): | 1
+T | The superior gluteal runs between medius and minimus | (Anki)
+F | Inferior gluteal enters gluteus maximus near its insertion | Towards its origin. (Anki)
+T | Superior gluteal ends in TFL | (Anki)
+F | Nerve to QF leaves the pelvis behind the sciatic nerve | In front of it. (Anki)
+
+# Sciatic nerve | Concerning the sciatic nerve (Anki deck): | 1
+T | It lies a fingerbreadth lateral to semimembranosus | (Anki)
+F | High division sends the tibial part through piriformis | The peroneal part pierces it. (Anki)
+T | It is supplied by the inferior gluteal artery | (Anki)
+F | It lies halfway between ASIS and ischial tuberosity | Halfway between greater trochanter and tuberosity. (Anki)
+
+# Common peroneal | Concerning the common peroneal nerve (Anki deck): | 1
+T | It crosses lateral gastrocnemius and the popliteus tendon | (Anki)
+F | The recurrent genicular supplies the inferior tibiofibular joint | The superior. (Anki)
+T | Deep peroneal runs lateral to the anterior tibial vessels | (Anki)
+F | Superficial peroneal perforates fascia 1/3 down the leg | Halfway; emerges from muscle 1/3. (Anki)
+
+# Tibial nerve | Concerning the tibial nerve (Anki deck): | 1
+T | It lies in the groove between FHL and FDL | (Anki)
+F | The posterior tibial artery stays lateral throughout | It moves medial after the peroneal branch. (Anki)
+T | It gives five muscular branches in the fossa | (Anki)
+F | The sural nerve supplies the upper calf | The lower half. (Anki)
+
+# Foot | Concerning plantar nerves (Anki deck): | 1
+T | Medial plantar artery lies medial to the nerve | (Anki)
+F | The lateral plantar divides at the head of the 5th metatarsal | Near its base. (Anki)
+T | The heel is supplied by the medial calcanean nerve | (Anki)
+F | The superficial lateral plantar supplies adductor hallucis | The deep branch does. (Anki)

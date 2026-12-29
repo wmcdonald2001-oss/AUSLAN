@@ -1,0 +1,120 @@
+## gp
+# Masseter | Concerning masseter attachments (Anki deck): | 1
+T | Its deep head arises from the medial surface of the zygomatic arch | (Anki)
+F | Its insertion stops at the angle of the mandible | It extends along the lower border as far as the second molar. (Anki)
+T | Skin creases bind the dermis firmly to underlying fascia | (Anki)
+F | At skin creases the dermis is thinner | The epidermis is thinner; the dermis thicker. (Anki)
+
+# Connective tissue | Concerning superficial tissues (Anki deck): | 1
+T | The panniculus adiposus contains nerves, vessels and lymphatics | (Anki)
+F | Deep fascia usually anchors muscles firmly | It usually lets muscles glide, only occasionally giving attachment. (Anki)
+T | Ligaments attach bone to bone | (Anki)
+F | Synovial sheaths enclose the tendon cylindrically | The tendon is pushed in from one side, raising a mesotendon. (Anki)
+
+# Cartilage | Concerning cartilage types (Anki deck): | 1
+T | The epiglottis and pinna are elastic cartilage | (Anki)
+F | Knee menisci are hyaline cartilage | Fibrocartilage. (Anki)
+T | Clavicle and mandible articular surfaces are fibrocartilage | (Anki)
+F | Bone matrix is uncalcified | It is calcified ground substance. (Anki)
+
+# Muscle | Concerning muscle and nerves (Anki deck): | 1
+T | A nerve that pierces a muscle usually supplies it | (Anki)
+F | FPL is bipennate | Unipennate; rectus femoris is bipennate. (Anki)
+T | Visceral muscle cells are narrow and spindle-shaped | (Anki)
+F | Endosteum is not osteogenic | Both periosteum and endosteum are osteogenic. (Anki)
+
+# Joints | Concerning joint types (Anki deck): | 1
+T | The pubic symphysis is a secondary cartilaginous joint | (Anki)
+F | Endochondral ossification uses membrane as precursor | It replaces pre-existing hyaline cartilage. (Anki)
+T | Veins have no internal elastic lamina | (Anki)
+F | Interrupting an end-artery is harmless | It leads to infarction or gangrene. (Anki)
+
+# Nerve fibres | Concerning fibre classes (Anki deck): | 1
+T | B fibres are moderately myelinated | (Anki)
+F | Ib fibres are annulospiral endings | Ia are annulospiral; II flowerspray. (Anki)
+T | Spindle afferents are types Ia and II | (Anki)
+F | The spinal nerve root proper is several centimetres long | Only 1–2 mm. (Anki)
+
+# Nerves | Concerning nerve supply (Anki deck): | 1
+T | Nerves can be displaced widely without losing blood supply | (Anki)
+F | Ventral root afferents enter the cord directly from the ventral horn | They double back from the DRG. (Anki)
+T | Motor pools for different muscles overlap | (Anki)
+F | A muscular nerve lesion spares proprioception | It causes proprioceptive loss. (Anki)
+
+# Body wall | Concerning body wall supply (Anki deck): | 1
+T | Posterior rami supply levatores costarum | (Anki)
+F | Prevertebral flexors are supplied by T1–L5 | T1–L1. (Anki)
+T | Sympathetic fibres in nerves are sudomotor and pilomotor too | (Anki)
+F | The ventral strip is supplied by posterior rami | By the anterior terminal branches. (Anki)
+
+# Limb development | Concerning migrated muscles (Anki deck): | 1
+T | Biceps femoris short head migrated from the extensor compartment | (Anki)
+F | Axial lines join dermatomes from consecutive levels | From discontinuous levels. (Anki)
+T | The posterior upper limb axial line runs from vertebra prominens to the deltoid insertion | (Anki)
+F | The anterior upper limb axial line reaches the fingertips | Almost to the wrist. (Anki)
+
+# Lower limb dermatomes | Concerning lower limb axial lines (Anki deck): | 1
+T | The anterior axial line passes almost to the heel | (Anki)
+F | The posterior axial line starts at the L1 interspace | At the L4/5 interspace. (Anki)
+T | Anaesthetising the posterior scrotum requires S3 | Anterior third is L1. (Anki)
+F | Lower limb skin is borrowed mostly from the perineum | Mostly from the trunk. (Anki)
+
+# Dermatomes | Concerning dermatomes (Anki deck): | 1
+T | C5 supplies the lateral arm over deltoid | (Anki)
+F | T4 is at the umbilicus | T4 nipple; T10 umbilicus. (Anki)
+T | T8 is at the rib margin | (Anki)
+F | S1 supplies the medial malleolus | Lateral malleolus; L4 medial. (Anki)
+
+# Myotomes | Concerning myotome rules (Anki deck): | 1
+T | Opposing muscles have segments in numerical sequence | (Anki)
+F | Tibialis anterior is S1 | L4/5. (Anki)
+T | L2 is psoas major | (Anki)
+F | S2 supplies gastrocnemius | S1; S2 small muscles of the foot. (Anki)
+
+# Reflexes | Concerning reflex mechanisms (Anki deck): | 1
+T | Exaggerated reflexes follow loss of reticulospinal control | (Anki)
+F | Proximal root lesions reduce sympathetic drive | Peripheral lesions do; proximal roots don't carry it. (Anki)
+T | The anal reflex is to pinprick of perianal skin | (Anki)
+F | The bulbocavernosus reflex depends mainly on L5 | On S3. (Anki)
+
+# Autonomic | Concerning autonomic organisation (Anki deck): | 1
+T | Somatic motor fibres run uninterrupted to muscle | (Anki)
+F | Preganglionic cell bodies may lie in peripheral ganglia | Always in the CNS. (Anki)
+T | Some preganglionics pass through to collateral ganglia | (Anki)
+F | The sympathetic trunk ends at L5 | It runs from skull base to coccyx. (Anki)
+
+# Sympathetic trunk | Concerning ganglia and rami (Anki deck): | 1
+T | There are usually 11 thoracic ganglia | One less than the nerves. (Anki)
+F | Grey rami lie distal to white rami | White rami are more distal. (Anki)
+T | Vagus joins the cardiac and coeliac plexuses | (Anki)
+F | Intraneural ganglia never affect sympathectomy | They may explain anomalous results. (Anki)
+
+# Embryology | Concerning the embryonic plate (Anki deck): | 1
+T | Ectoderm lies on the amniotic side | (Anki)
+F | The notochord grows from endoderm | It grows from ectoderm. (Anki)
+T | Neural crest forms Schwann cells and chromaffin cells | (Anki)
+F | Splanchnopleure carries somatic innervation | Autonomic; somatopleure somatic. (Anki)
+
+# Arches | Concerning first and second arches (Anki deck): | 1
+T | The lingula and ossa mentalia are Meckel's remnants | (Anki)
+F | The first arch separates the mouth pit from the yolk sac | From the pericardium. (Anki)
+T | The chorda tympani is a pretrematic nerve | (Anki)
+F | Premaxilla is supplied by V2 | By the external nasal nerve of V1. (Anki)
+
+# Pouches | Concerning pouches and sinus (Anki deck): | 1
+T | The second pouch forms the tonsillar crypts | (Anki)
+F | The first pouch is where mesoderm separates ecto and endoderm | It is the only one where they are closely apposed. (Anki)
+T | Persistent cervical sinus ectoderm forms a branchial cyst | (Anki)
+F | Branchial fistulas come from persistent ectoderm | From its breakdown. (Anki)
+
+# Skull growth | Concerning neonatal skull (Anki deck): | 1
+T | Orbit to jaws is 1:1 in the fetus, 1:3 in the adult | (Anki)
+F | The foramen of Huschke persists in adults | Growth obliterates it. (Anki)
+T | At birth VII is covered only by thin SCM fibres | (Anki)
+F | The posterior fontanelle is bounded by the frontals | By the parietals and squamous occipital. (Anki)
+
+# Development | Concerning tongue and arch arteries (Anki deck): | 1
+T | Tongue muscles come from occipital myotomes | (Anki)
+F | An aberrant right subclavian makes the left recurrent non-recurrent | The right one. (Anki)
+T | The cervical sinus overlies the third pouch | (Anki)
+T | Fourth and sixth arch cartilages form the larynx | (Anki)

@@ -1,0 +1,54 @@
+## au
+# Autonomic | Concerning sympathetic distribution (Anki deck): | 1
+T | Grey rami carry efferent postganglionic fibres | (Anki)
+F | Parasympathetic fibres supply the trunk and limbs | Parasympathetic supply is wholly visceral. (Anki)
+T | Suprarenals and gonads have only a sympathetic supply | (Anki)
+F | Every viscus has both sympathetic and parasympathetic supply | Suprarenals and gonads are sympathetic only. (Anki)
+
+# Cranial parasympathetic | Concerning cranial parasympathetic nuclei (Anki deck): | 1
+T | Edinger–Westphal and the salivary nuclei relay in the cranial ganglia | (Anki)
+F | The dorsal motor nucleus of X relays in the otic ganglion | Its fibres synapse in the walls of the viscera. (Anki)
+T | The ciliary ganglion supplies ciliary muscle and sphincter pupillae | (Anki)
+F | The pterygopalatine ganglion receives fibres from the inferior salivary nucleus | From the superior salivary nucleus. (Anki)
+
+# Sacral parasympathetic | Concerning the sacral outflow (Anki deck): | 1
+T | It leaves via the anterior sacral foramina | (Anki)
+F | It supplies the gut up to the hepatic flexure | Up to the splenic flexure. (Anki)
+T | Its fibres reach viscera with vessels or retroperitoneally | (Anki)
+F | Pelvic visceral afferent cell bodies lie in the lateral horn | In the posterior root ganglia of S2–4. (Anki)
+
+# Cranial ganglia | Concerning ganglion roots (Anki deck): | 1
+T | The pterygopalatine sympathetic root is the deep petrosal nerve | (Anki)
+F | The ciliary ganglion's sensory root is from the lacrimal nerve | From the nasociliary. (Anki)
+T | Submandibular sympathetics run with the facial artery | (Anki)
+F | The otic ganglion's sensory root comes from the lingual nerve | From the auriculotemporal. (Anki)
+
+# Cranial ganglia | Concerning ganglion sympathetics (Anki deck): | 1
+T | Ciliary and pterygopalatine ganglia get sympathetics via ICA branches | (Anki)
+F | The otic ganglion's sympathetics run with the ICA | With the middle meningeal (ECA). (Anki)
+T | Cranial visceral afferent cell bodies lie in the inferior ganglia of IX and X | (Anki)
+F | The submandibular ganglion's sensory root is from the chorda tympani | From the lingual nerve. (Anki)
+
+# Lumbar sympathetic | Concerning the lumbar trunk (Anki deck): | 1
+T | The right lumbar trunk lies behind the IVC | (Anki)
+F | The trunks lie behind the lumbar segmental vessels | In front of them, though some lumbar veins may cross in front. (Anki)
+T | Grey rami pass to all five lumbar nerves | (Anki)
+F | Accessory lumbar ganglia lie at L4 and L5 | At the first two lumbar nerves, within psoas. (Anki)
+
+# Superior hypogastric | Concerning the hypogastric plexuses (Anki deck): | 1
+T | The superior hypogastric plexus forms in front of L5 | (Anki)
+F | Lumbar splanchnics arise only from the first two ganglia | They arise from all lumbar ganglia. (Anki)
+T | The hypogastric nerves join the inferior hypogastric plexus | (Anki)
+F | Lumbar grey rami run in front of the psoas arches | Behind the fibrous arches with the lumbar vessels. (Anki)
+
+# Coeliac | Concerning the coeliac ganglia (Anki deck): | 1
+T | The greater splanchnic comes from ganglia 5–9 | (Anki)
+F | The lesser splanchnic comes from ganglia 5–9 | From 10–11. (Anki)
+T | Splanchnic nerves pierce the crura | (Anki)
+F | Postganglionic coeliac fibres are mainly secretomotor | They are vasomotor. (Anki)
+
+# Pelvic viscera | Concerning rectum and bladder (Anki deck): | 1
+T | Pelvic splanchnics are motor to rectal muscle | (Anki)
+F | Rectal pain travels only with sympathetics | With both parasympathetic and sympathetic. (Anki)
+T | Bladder sympathetics contract the trigone and male internal sphincter | (Anki)
+F | Bladder sympathetics arise at T10–11 | L1–2. (Anki)
