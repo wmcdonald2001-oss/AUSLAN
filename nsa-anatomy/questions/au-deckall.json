@@ -1,0 +1,122 @@
+{
+ "code": "au",
+ "region": "Autonomic nervous system",
+ "questions": [
+  {
+   "t": "Autonomic",
+   "y": 1,
+   "s": "Concerning autonomic rules (Anki deck):",
+   "o": [
+    [
+     "L1 sympathectomy may compromise ejaculation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetic supply reaches the limbs",
+     0,
+     "It is wholly visceral. (Anki)"
+    ],
+    [
+     "White rami carry visceral afferents",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic splanchnics are S1–3",
+     0,
+     "S2–4. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial ganglia",
+   "y": 1,
+   "s": "Concerning cranial ganglia (Anki deck):",
+   "o": [
+    [
+     "Only parasympathetic fibres synapse in them",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Their sympathetic outflow is T4–6",
+     0,
+     "T1–3. (Anki)"
+    ],
+    [
+     "The otic ganglion has a motor root from nerve to medial pterygoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Submandibular parasympathetics come via the greater petrosal",
+     0,
+     "Via chorda tympani; lacrimal via greater petrosal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar sympathetic",
+   "y": 1,
+   "s": "Concerning the lumbar trunk (Anki deck):",
+   "o": [
+    [
+     "It enters behind the medial arcuate ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are usually five lumbar ganglia",
+     0,
+     "Usually four (N–1). (Anki)"
+    ],
+    [
+     "L3 branches pass in front of the common iliacs",
+     1,
+     "L4 behind. (Anki)"
+    ],
+    [
+     "The superior hypogastric plexus is truly presacral",
+     0,
+     "It is prelumbar. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Visceral nerves",
+   "y": 1,
+   "s": "Concerning visceral afferents (Anki deck):",
+   "o": [
+    [
+     "Cranial visceral afferents end in the tractus solitarius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bladder sympathetics excite detrusor",
+     0,
+     "They inhibit it. (Anki)"
+    ],
+    [
+     "Accessory lumbar ganglia lie within psoas",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The coeliac ganglia overlap the aorta's edges",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

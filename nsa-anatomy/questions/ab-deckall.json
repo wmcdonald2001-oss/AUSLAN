@@ -1,0 +1,238 @@
+{
+ "code": "ab",
+ "region": "Abdomen & pelvis",
+ "questions": [
+  {
+   "t": "Pelvic plexus",
+   "y": 1,
+   "s": "Concerning the inferior hypogastric plexus (Anki deck):",
+   "o": [
+    [
+     "It lies lateral to the rectum within parietal pelvic fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It is a single midline plexus",
+     0,
+     "That is the superior; inferior is paired. (Anki)"
+    ],
+    [
+     "It measures about 5 cm anteroposteriorly",
+     1,
+     "(Anki)"
+    ],
+    [
+     "All parasympathetic fibres relay in it",
+     0,
+     "They pass through, relaying in viscera walls. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic autonomics",
+   "y": 1,
+   "s": "Concerning pelvic function (Anki deck):",
+   "o": [
+    [
+     "Pelvic splanchnics supply the colon from the splenic flexure",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetics supply detrusor",
+     0,
+     "Parasympathetics; sympathetics the sphincters. (Anki)"
+    ],
+    [
+     "Uterine body pain runs with sympathetics to T10–L1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectal sensation is sympathetic",
+     0,
+     "Pelvic parasympathetic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Abdominal wall",
+   "y": 1,
+   "s": "Concerning abdominal wall muscles (Anki deck):",
+   "o": [
+    [
+     "External oblique interdigitates with latissimus below",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Internal oblique arises from the medial two-thirds of the inguinal ligament",
+     0,
+     "The lateral two-thirds. (Anki)"
+    ],
+    [
+     "Below the arcuate line transversus passes in front of rectus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus is supplied by T4–9",
+     0,
+     "T7–12. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Inguinal nerves",
+   "y": 1,
+   "s": "Concerning inguinal nerves (Anki deck):",
+   "o": [
+    [
+     "Ilioinguinal enters the canal from the side",
+     1,
+     "Not through the deep ring. (Anki)"
+    ],
+    [
+     "Ilioinguinal damage in the canal weakens the conjoint tendon",
+     0,
+     "It is sensory there. (Anki)"
+    ],
+    [
+     "The genital branch supplies cremaster",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Abdominal nerves run between EO and IO",
+     0,
+     "Between IO and TA. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Gut innervation",
+   "y": 1,
+   "s": "Concerning gut nerves (Anki deck):",
+   "o": [
+    [
+     "Below the diaphragm the vagus is 90% afferent",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Auerbach's plexus is submucosal",
+     0,
+     "Myenteric; Meissner submucosal. (Anki)"
+    ],
+    [
+     "Adrenal medulla is neural crest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Central diaphragmatic peritoneum is supplied by intercostals",
+     0,
+     "By the phrenic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior wall",
+   "y": 1,
+   "s": "Concerning psoas and QL (Anki deck):",
+   "o": [
+    [
+     "Psoas minor arises from T12 and L1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Quadratus lumborum inserts into the 11th rib",
+     0,
+     "The medial 12th rib. (Anki)"
+    ],
+    [
+     "Lumbar fascia has three layers and two compartments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "QL lies in the posterior compartment",
+     0,
+     "Anterior; erector spinae posterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic fascia",
+   "y": 1,
+   "s": "Concerning pelvic wall fascia (Anki deck):",
+   "o": [
+    [
+     "Nerves lie outside the pelvic wall fascia, vessels inside",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gluteal branches of the sacral plexus pierce the fascia",
+     0,
+     "They do not. (Anki)"
+    ],
+    [
+     "The iliolumbar apex attaches to L5",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lumbosacral ligament runs to the iliac crest",
+     0,
+     "To the ventral sacroiliac ligament. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Micturition",
+   "y": 1,
+   "s": "Concerning micturition (Anki deck):",
+   "o": [
+    [
+     "Afferents run in pelvic splanchnics",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Transection above S2 causes a flaccid overflow bladder",
+     0,
+     "Automatic reflex bladder; sacral destruction gives overflow. (Anki)"
+    ],
+    [
+     "The external sphincter is supplied by the pudendal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pubovaginalis initiates micturition",
+     0,
+     "It assists the sphincter at the end. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

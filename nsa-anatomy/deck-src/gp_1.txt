@@ -1,0 +1,150 @@
+## gp
+# Skin and fascia | Concerning skin and fascia (Anki deck): | 1
+T | At skin creases the epidermis is thinner and dermis thicker | (Anki)
+F | Tension lines follow the underlying muscle fibres | They follow dermal fibre bundles. (Anki)
+T | Deep fascia never passes freely over bone | It is anchored to periosteum. (Anki)
+F | Deep fascia has its own nerve supply separate from the skin | It shares the overlying skin's supply. (Anki)
+
+# Panniculus carnosus | Concerning the panniculus carnosus (Anki deck): | 1
+T | It forms palmaris brevis | (Anki)
+F | It forms the cremaster | It forms dartos, corrugator cutis ani, subareolar muscle, facial muscles. (Anki)
+T | It includes platysma | (Anki)
+F | Yellow ligaments include the cruciate ligaments | Ligamenta flava and ossicle joint capsules. (Anki)
+
+# Connective tissue | Concerning connective tissue (Anki deck): | 1
+T | A raphe is an interdigitation of short tendinous ends | (Anki)
+F | The synovial sheath completely encloses the tendon | It does not completely enclose it. (Anki)
+T | Hyaline cartilage forms epiphyseal plates | (Anki)
+F | The labrum is hyaline cartilage | Fibrocartilage. (Anki)
+
+# Muscle | Concerning muscle (Anki deck): | 1
+T | Deltoid is multipennate | (Anki)
+F | Rectus femoris is unipennate | Bipennate; FPL unipennate. (Anki)
+T | Sartorius is a parallel muscle | (Anki)
+F | Gamma cells supply extrafusal fibres | Alpha; gamma are fusimotor. (Anki)
+
+# Bone | Concerning bone (Anki deck): | 1
+T | Haversian canals are connected by Volkmann's canals | (Anki)
+F | Endosteum is attached by Sharpey's fibres | Periosteum is. (Anki)
+T | Secondary cartilage develops in the mandibular head and clavicle ends | (Anki)
+F | Intramembranous bone has a cartilage precursor | No cartilage precursor. (Anki)
+
+# Joints | Concerning joints and Hilton's law (Anki deck): | 1
+T | Skull sutures are fibrous joints | (Anki)
+F | An epiphysis is a secondary cartilaginous joint | Primary; symphyses are secondary. (Anki)
+T | Hilton: the motor nerve also supplies the joint and overlying skin | (Anki)
+F | Visceral serosa is supplied by spinal nerves | The parietal layer is (somatopleure). (Anki)
+
+# Vessels | Concerning vessels (Anki deck): | 1
+T | Pulmonary and hepatic veins lack valves | (Anki)
+F | Limb deep veins lack valves | Valveless: venae cavae, head/neck, vertebral, cardiac, pulmonary, hepatic, pelvic, portal. (Anki)
+T | An actual anastomosis spurts from both cut ends | (Anki)
+F | Capillaries have three tunics | A single layer of endothelium. (Anki)
+
+# Nerve fibres | Concerning nerve fibres (Anki deck): | 1
+T | C fibres are unmyelinated | (Anki)
+F | Gamma fibres are skeletomotor | They are fusimotor. (Anki)
+T | There are 31 pairs of spinal nerves | (Anki)
+F | Roots join proximal to the DRG | Immediately distal, within the foramen. (Anki)
+
+# Spinal nerves | Concerning spinal nerves (Anki deck): | 1
+T | Autonomic outflow is T1–L2 and S2–4 | (Anki)
+F | Anterior roots contain no afferents | Unmyelinated pain afferents. (Anki)
+T | Perineurium joins fibres into fascicles | (Anki)
+F | The phrenic nerve takes supply from multiple regional arteries | It has its own artery. (Anki)
+
+# Motor pools | Concerning motor neuron pools (Anki deck): | 1
+T | IV and VI nuclei supply only one muscle each | (Anki)
+F | A cutaneous nerve lesion causes proprioceptive loss | Mixed or muscular nerve lesions do. (Anki)
+T | The neurovascular plane lies between inner and middle layers | (Anki)
+F | In the body wall the nerve lies above the artery | Below, nearer the skin. (Anki)
+
+# Posterior rami | Concerning posterior rami (Anki deck): | 1
+T | C7, C8, L4 and L5 posterior rami have no cutaneous supply | (Anki)
+F | Above T6 the lateral branches supply skin | The medial branches; below T6 the lateral. (Anki)
+T | Posterior rami never supply a limb | (Anki)
+F | Posterior rami cutaneous supply reaches the posterior axillary line | It does not reach it. (Anki)
+
+# Sympathetics | Concerning sympathetic fibres in nerves (Anki deck): | 1
+T | Every spinal nerve carries postganglionic sympathetics | (Anki)
+F | Sympathetic fibres leave nerves at the plexus | At their peripheral destination. (Anki)
+T | Their main function is vasoconstriction | (Anki)
+F | The collateral intercostal branch carries skin fibres | Motor only. (Anki)
+
+# Limb plan | Concerning limb nerve plan (Anki deck): | 1
+T | Limb buds grow from the lateral strip | (Anki)
+F | About 10% of muscle nerve fibres are afferent | About 40%. (Anki)
+T | The flexor compartment has a richer supply | (Anki)
+F | The cephalic vein marks the postaxial border | The preaxial; basilic postaxial. (Anki)
+
+# Dermatomes | Concerning axial lines (Anki deck): | 1
+T | There is no overlap across axial lines | (Anki)
+F | The anterior upper-limb axial line starts at the xiphoid | At the sternal angle. (Anki)
+T | Medial rotation distorts the lower limb pattern | (Anki)
+F | Brachioradialis was always in the flexor compartment | It moved from the extensor. (Anki)
+
+# Dermatomes | Concerning dermatome landmarks (Anki deck): | 1
+T | T1 supplies the medial elbow, not the axilla | (Anki)
+F | L4 supplies the lateral malleolus | Medial leg and medial malleolus. (Anki)
+T | L3 supplies the anterior and medial knee | (Anki)
+F | C4 supplies the deltoid region | The infraclavicular region. (Anki)
+
+# Myotomes | Concerning myotomes (Anki deck): | 1
+T | Muscles sharing an action share segments | (Anki)
+F | A more distal joint is centred one segment higher | One segment lower. (Anki)
+T | Tibialis posterior is L4 despite plantarflexing | (Anki)
+F | Gluteus maximus is L4/5 | L5/S1/S2. (Anki)
+
+# Myotomes | Concerning root landmarks (Anki deck): | 1
+T | C5 is deltoid | (Anki)
+F | L5 is the knee jerk | L3; L5 EHL and peronei. (Anki)
+T | S1 is the ankle jerk | (Anki)
+F | T1 is the triceps jerk | C7; T1 is abduction of the thumb. (Anki)
+
+# Reflexes | Concerning reflexes (Anki deck): | 1
+T | The plantar becomes flexor in the second year | (Anki)
+F | The abdominal reflex is brisk in UMN lesions | Absent. (Anki)
+T | Beevor's sign: umbilicus moves up | (Anki)
+F | Bulbocavernosus is a monosynaptic reflex | It is multisynaptic cutaneous. (Anki)
+
+# Autonomic | Concerning the ANS (Anki deck): | 1
+T | Sacral splanchnics are sympathetic | Pelvic splanchnics parasympathetic. (Anki)
+F | White rami contain postganglionic fibres | Preganglionic, myelinated. (Anki)
+T | Limb vessels get sympathetics via the nerves | (Anki)
+F | C5–6 ganglia fuse into the superior cervical ganglion | Into the middle; C1–4 superior. (Anki)
+
+# Development | Concerning early development (Anki deck): | 1
+T | Embryo describes the first 8 weeks | (Anki)
+F | Neural crest forms the anterior horn cells | It forms DRG, cranial and autonomic ganglia. (Anki)
+T | Paraxial mesoderm forms sclerotome and myotome | (Anki)
+F | The lateral plate is segmented | It remains unsegmented. (Anki)
+
+# Development | Concerning the head (Anki deck): | 1
+T | Rathke's pouch forms the anterior pituitary | (Anki)
+F | There are 6 pouches and 4 arches | 6 arches, 4 pouches. (Anki)
+T | The buccopharyngeal membrane limits the gut rostrally | (Anki)
+F | The mandible forms from Meckel's cartilage | In membrane. (Anki)
+
+# Branchial arches | Concerning arches (Anki deck): | 1
+T | The first arch artery is the maxillary | (Anki)
+F | The second arch artery remnant is the ICA | The stapedial; ICA is third. (Anki)
+T | Stylopharyngeus is the only third arch muscle | (Anki)
+F | The 4th arch artery forms the left pulmonary | Right subclavian and arch of aorta; 6th pulmonaries. (Anki)
+
+# Branchial pouches | Concerning pouches (Anki deck): | 1
+T | The third pouch forms inferior parathyroid and thymus | (Anki)
+F | The fourth pouch forms the inferior parathyroid | Superior parathyroid. (Anki)
+T | The fifth pouch forms parafollicular cells | (Anki)
+F | The first pouch forms the tonsil | It forms the tube, middle ear and antrum. (Anki)
+
+# Neonatal skull | Concerning the neonatal skull (Anki deck): | 1
+T | The anterior fontanelle closes at 18 months | (Anki)
+F | The posterior fontanelle closes at 18 months | End of first year. (Anki)
+T | The mastoid aerates at the start of the second year | (Anki)
+F | At birth the cord ends at L1 | At L3. (Anki)
+
+# Neonatal skull | Concerning VII at birth (Anki deck): | 1
+T | VII is exposed at birth because the mastoid is undeveloped | (Anki)
+F | Mastoid growth follows tooth eruption | It follows head movement. (Anki)
+T | The geniculate ganglion contacts MCF dura in the newborn | (Anki)
+F | An aberrant right subclavian passes in front of the oesophagus | Behind it; 1–2%. (Anki)

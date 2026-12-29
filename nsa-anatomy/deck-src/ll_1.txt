@@ -1,0 +1,78 @@
+## ll
+# Lumbar plexus | Concerning lumbar plexus branches (Anki deck): | 1
+T | Ilioinguinal and iliohypogastric are L1 | (Anki)
+F | Lateral femoral cutaneous is L1, 2 | L2, 3. (Anki)
+T | The lumbosacral trunk is L4, 5 | (Anki)
+F | The genital branch of genitofemoral is L1 | L2; femoral branch L1. (Anki)
+
+# Femoral triangle | Concerning the femoral triangle (Anki deck): | 1
+T | Its medial border is the medial border of adductor longus | (Anki)
+F | Its lateral border is the lateral border of sartorius | The medial border of sartorius. (Anki)
+T | The intermediate cutaneous nerve pierces sartorius | (Anki)
+F | Pectineus has a single nerve | Femoral and obturator (or accessory obturator). (Anki)
+
+# Adductor canal | Concerning the subsartorial canal (Anki deck): | 1
+T | The femoral artery lies between saphenous nerve and vein | (Anki)
+F | Nerve to vastus medialis runs in the lower canal | In the upper part. (Anki)
+T | The descending genicular arises in the canal | (Anki)
+F | Adductor magnus has a single nerve | Obturator and tibial part of sciatic. (Anki)
+
+# Popliteal fossa | Concerning the popliteal fossa (Anki deck): | 1
+T | The tibial nerve is the most superficial structure | (Anki)
+F | The popliteal artery lies between vein and nerve | The vein lies between artery and nerve. (Anki)
+T | The small saphenous vein pierces its roof | (Anki)
+F | Biceps femoris forms the upper medial boundary | The upper lateral. (Anki)
+
+# LFCN | Concerning the lateral femoral cutaneous nerve (Anki deck): | 1
+T | It enters the thigh about 1 cm medial to the ASIS | (Anki)
+F | It may arise from the obturator nerve | From L2,3 posterior divisions or the femoral nerve. (Anki)
+T | Transversus fibres from iliac fascia may pull on it | Meralgia paraesthetica. (Anki)
+F | Its L3 branch supplies the posterolateral thigh | L2 does; L3 the anterolateral. (Anki)
+
+# Genitofemoral | Concerning the genitofemoral nerve (Anki deck): | 1
+T | It emerges from the anterior surface of psoas | (Anki)
+F | Its femoral branch passes behind the femoral artery | In front of it. (Anki)
+T | The left nerve is overlaid by the ureter and gonadal vessels | (Anki)
+F | The subcostal nerve passes behind the medial arcuate ligament | The lateral. (Anki)
+
+# Femoral nerve | Concerning the femoral nerve (Anki deck): | 1
+T | It emerges from the lateral border of psoas | (Anki)
+F | It lies within the femoral sheath | Lateral to it. (Anki)
+T | It is L2, 3, 4 posterior divisions | (Anki)
+F | The lateral circumflex femoral artery passes behind it | It divides branches into superficial and deep. (Anki)
+
+# Obturator nerve | Concerning the obturator nerve (Anki deck): | 1
+T | It emerges from the medial border of psoas | (Anki)
+F | It crosses the pelvic brim lateral to the sacroiliac joint | Medial to it, on the sacral ala. (Anki)
+T | Its divisions straddle adductor brevis | (Anki)
+F | The accessory obturator is present in two-thirds | In one-third. (Anki)
+
+# Sacral plexus | Concerning sacral plexus branches (Anki deck): | 1
+T | Superior gluteal is L4, 5, S1 posterior | (Anki)
+F | Nerve to quadratus femoris is from posterior divisions | Anterior divisions L4–S1. (Anki)
+T | The perforating cutaneous nerve pierces sacrotuberous | (Anki)
+F | The posterior femoral cutaneous nerve becomes superficial at gluteus maximus | It stays beneath deep fascia. (Anki)
+
+# Gluteal nerves | Concerning gluteal nerves (Anki deck): | 1
+T | The superior gluteal leaves above piriformis | (Anki)
+F | The superior gluteal supplies gluteus maximus | Medius, minimus and TFL. (Anki)
+T | The nerve to obturator internus loops round the ischial spine | (Anki)
+F | Inferior gluteal is L4, 5, S1 | L5, S1, 2. (Anki)
+
+# Sciatic nerve | Concerning the sciatic nerve (Anki deck): | 1
+T | It lies on bone one-third from ischial tuberosity to PSIS | (Anki)
+F | It emerges medial to the pudendal bundle | More laterally. (Anki)
+T | Nerve to QF lies deep, PFCN superficial | (Anki)
+F | The tibial part is L4–S2 | L4–S3; common peroneal L4–S2. (Anki)
+
+# Peroneal nerves | Concerning the peroneal nerves (Anki deck): | 1
+T | Common peroneal runs medial to the biceps tendon | (Anki)
+F | Common peroneal gives many muscular branches | None (a few TA fibres). (Anki)
+T | Deep peroneal forms in peroneus longus | (Anki)
+F | Superficial peroneal emerges 2/3 down the leg | One-third down. (Anki)
+
+# Tibial nerve | Concerning the tibial nerve (Anki deck): | 1
+T | It runs beneath the soleal arch | (Anki)
+F | Medial plantar supplies flexor accessorius | Lateral plantar does. (Anki)
+T | Medial plantar supplies the first lumbrical | (Anki)
+F | Dorsalis pedis begins at the ankle joint line | Midway between the malleoli over the tibia. (Anki)

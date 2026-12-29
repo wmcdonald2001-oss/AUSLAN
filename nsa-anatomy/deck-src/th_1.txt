@@ -1,0 +1,108 @@
+## th
+# Chest wall | Concerning chest wall supply (Anki deck): | 1
+T | Skin above the second rib is supplied by supraclavicular nerves | C4. (Anki)
+F | The upper six intercostals supply the abdominal wall | The lower six. (Anki)
+T | The radiate ligament has three bands | (Anki)
+F | The first rib articulates with C7 and T1 | T1 only. (Anki)
+
+# Costovertebral | Concerning rib joints (Anki deck): | 1
+T | The hypochordal bow explains the atlas anterior arch | (Anki)
+F | The radiate central band lies superficial to the ALL | Deep to it. (Anki)
+T | The lower two ribs have no synovial costotransverse joints | (Anki)
+F | Upper costotransverse surfaces are flat | Upper six curved; lower flat. (Anki)
+
+# Costotransverse | Concerning costotransverse ligaments (Anki deck): | 1
+T | There are three costotransverse ligaments | (Anki)
+F | The lateral tubercle facet is articular | It is ligamentous. (Anki)
+T | The superior costotransverse anterior lamina continues as posterior intercostal membrane | (Anki)
+F | The intra-articular ligament joins rib head to the vertebral body | To the disc. (Anki)
+
+# Sternal joints | Concerning chondral joints (Anki deck): | 1
+T | Costochondral joints are primary cartilaginous | (Anki)
+F | The first sternocostal joint is synovial | Primary cartilaginous. (Anki)
+T | The second sternocostal joint has two cavities | (Anki)
+F | Interchondral joints occur between cartilages 2–5 | 6–9. (Anki)
+
+# Thoracic muscles | Concerning thoracic wall muscles (Anki deck): | 1
+T | The neurovascular plane lies between middle and inner layers | (Anki)
+F | Levatores costarum are supplied by anterior rami | By posterior rami. (Anki)
+T | Serratus posterior superior inserts lateral to the angles of ribs 2–5 | (Anki)
+F | The bundle runs nerve, artery, vein from above | Vein, artery, nerve. (Anki)
+
+# Intercostal nerves | Concerning intercostal nerves (Anki deck): | 1
+T | The collateral branch has no cutaneous supply | (Anki)
+F | The subcostal nerve passes beneath the medial arcuate ligament | The lateral. (Anki)
+T | The first two spaces get the superior intercostal artery | (Anki)
+F | The superior intercostal artery comes from the thyrocervical trunk | From the costocervical. (Anki)
+
+# Mediastinum | Concerning veins and nerves (Anki deck): | 1
+T | On the right the azygos arch is superficial to vagus and deep to phrenic | (Anki)
+F | The diaphragm is derived from the outer layer | Inner (transversus) layer. (Anki)
+T | The right crus reaches L3 | Left L1–2. (Anki)
+F | The left crus is larger | The right is. (Anki)
+
+# Diaphragm | Concerning diaphragm openings (Anki deck): | 1
+T | The aortic opening is at T12 | (Anki)
+F | The caval opening is at T10 | T8; oesophageal T10. (Anki)
+T | The right phrenic passes with the IVC | (Anki)
+F | The left phrenic passes through the central tendon | Through muscle. (Anki)
+
+# Diaphragm | Concerning the central tendon (Anki deck): | 1
+T | It is inseparable from fibrous pericardium | (Anki)
+F | The oesophageal opening transmits the azygos | The aortic opening does. (Anki)
+T | The thoracic duct passes through the aortic opening | (Anki)
+F | The phrenic supplies the diaphragm from its thoracic surface | From its abdominal surface. (Anki)
+
+# Cardiac plexus | Concerning the cardiac plexus (Anki deck): | 1
+T | The superficial plexus lies in front of the ligamentum arteriosum | (Anki)
+F | The left recurrent laryngeal hooks round the subclavian | Round the ligamentum arteriosum. (Anki)
+T | The deep plexus lies in front of the tracheal bifurcation | (Anki)
+F | Superficial and deep parts are functionally distinct | The division is merely topographical. (Anki)
+
+# Phrenic and vagus | Concerning the phrenic and vagus (Anki deck): | 1
+T | The phrenic is mainly C4 | (Anki)
+F | The left vagus contacts the trachea | The right does; left held away. (Anki)
+T | Visceral pleura is insensate | (Anki)
+F | Fibrous pericardium is supplied by intercostals | By the phrenic. (Anki)
+
+# Oesophagus | Concerning oesophageal nerves (Anki deck): | 1
+T | Upper oesophagus parasympathetics are recurrent laryngeal | (Anki)
+F | The oesophageal plexus lies above the lung roots | Below them. (Anki)
+T | Baroreceptors lie in the arch and carotid sinus | (Anki)
+F | Hypoxia is detected centrally | Peripherally in carotid and aortic bodies. (Anki)
+
+# Sympathetic trunk | Concerning the thoracic trunk (Anki deck): | 1
+T | It lies on the necks of the ribs | (Anki)
+F | It lies behind the intercostal vessels | In front of them. (Anki)
+T | It steps forward at T11 onto the bodies | (Anki)
+F | There are always 12 thoracic ganglia | Up to 12, often fewer. (Anki)
+
+# Respiration | Concerning central control (Anki deck): | 1
+T | The pneumotaxic centre lies near the superior peduncle | (Anki)
+F | The brain responds to oxygen | To CO2, not oxygen. (Anki)
+T | Lung tension afferents have bodies in the inferior vagal ganglion | (Anki)
+F | Nucleus ambiguus is the inspiratory centre | The tractus solitarius region is. (Anki)
+
+# Levels | Concerning thoracic levels (Anki deck): | 1
+T | The sternal angle is at T4 | (Anki)
+F | The jugular notch is at T1 | At T3. (Anki)
+T | The lower sternum is at T8 | (Anki)
+F | The rib angle is the most anterior part | Most posterior. (Anki)
+
+# Ribs | Concerning ribs (Anki deck): | 1
+T | The 1st, 2nd, 10th, 11th and 12th are atypical | (Anki)
+F | The first rib has two head facets | A single facet. (Anki)
+T | On the first rib neck: ganglion, vein, artery, T1 medial to lateral | (Anki)
+F | The 12th rib has a tubercle | No tubercle, angle or groove. (Anki)
+
+# Ribs | Concerning second and 11th ribs (Anki deck): | 1
+T | The 2nd rib has a serratus anterior tuberosity | (Anki)
+F | The 11th rib has a long neck | Short neck, no tubercle. (Anki)
+T | The tenth rib is usually typical | (Anki)
+F | External intercostals arise from the costal groove | From the sharp lower border; internal and innermost from the groove. (Anki)
+
+# Thoracic wall | Concerning wall layers (Anki deck): | 1
+T | External intercostals correspond to external oblique | (Anki)
+F | Transversus thoracis lies at the back | At the front; subcostals at the back. (Anki)
+T | The thoracic muscles are segmentally supplied by anterior rami | (Anki)
+T | The manubriosternal joint is a symphysis | (Anki)

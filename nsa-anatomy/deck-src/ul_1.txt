@@ -1,0 +1,54 @@
+## ul
+# Brachial plexus | Concerning the brachial plexus (Anki deck): | 1
+T | Roots lie behind scalenus anterior | (Anki)
+F | A pre-fixed plexus is C6–T2 | C4–8. (Anki)
+T | The upper trunk is C5, 6 | (Anki)
+F | Roots give one branch | Three: dorsal scapular, subclavius, long thoracic. (Anki)
+
+# Axillary artery | Concerning the axillary artery (Anki deck): | 1
+T | Pectoralis minor divides it into three parts | (Anki)
+F | The first part has two branches | One; parts give 1, 2, 3. (Anki)
+T | The axillary sheath comes from prevertebral fascia | (Anki)
+F | The superior thoracic arises from the third part | From the first. (Anki)
+
+# Plexus branches | Concerning plexus branches (Anki deck): | 1
+T | Dorsal scapular is C5 | (Anki)
+F | Thoracodorsal is C5, 6 | C6, 7, 8. (Anki)
+T | Medial pectoral is C8, T1 | (Anki)
+F | The suprascapular nerve passes above the transverse scapular ligament | Below it. (Anki)
+
+# Pectoral nerves | Concerning pectoral nerves (Anki deck): | 1
+T | Pectoralis major is supplied by all five segments | (Anki)
+F | Lateral pectoral pierces pectoralis minor | It pierces clavipectoral fascia. (Anki)
+T | Musculocutaneous pierces coracobrachialis | (Anki)
+F | Medial pectoral arises in front of the artery | Behind it. (Anki)
+
+# Median nerve | Concerning the median nerve (Anki deck): | 1
+T | It supplies no muscles above the elbow | (Anki)
+F | Its palmar branch arises in the carpal tunnel | Above the retinaculum. (Anki)
+T | It lies lateral to FDS in the tunnel | (Anki)
+F | Its roots embrace the artery on its medial side | On its lateral side. (Anki)
+
+# Ulnar nerve | Concerning the ulnar nerve (Anki deck): | 1
+T | It gives no branches in the arm | (Anki)
+F | It lies in the cubital fossa | It does not. (Anki)
+T | Its C7 fibres go to FCU | (Anki)
+F | Its C7 supply usually comes from the middle trunk | From the lateral cord in >95%. (Anki)
+
+# Thumb | Concerning thumb muscles (Anki deck): | 1
+T | FPB has the most variable supply in the body | (Anki)
+F | Opponens is supplied by median only | Usually median and ulnar. (Anki)
+T | The ulnar nerve divides on the flexor retinaculum | (Anki)
+F | The retinaculum attaches to the hook of hamate radially | Ulnar side: pisiform and hamate. (Anki)
+
+# Axilla | Concerning axillary spaces (Anki deck): | 1
+T | The quadrangular space transmits the axillary nerve | (Anki)
+F | The triangular space transmits the axillary nerve | Radial and profunda brachii. (Anki)
+T | Brachialis has a lateral radial supply | (Anki)
+F | The ulnar collateral nerve supplies the lateral head | Medial head of triceps. (Anki)
+
+# Radial nerve | Concerning radial branches (Anki deck): | 1
+T | Posterior interosseous passes through supinator | (Anki)
+F | Radial sensory loss is usually extensive | A small coin over the first dorsal interosseous. (Anki)
+T | Clavipectoral fascia: cephalic, acromiothoracic, lateral pectoral, lymphatics | (Anki)
+F | Lateral cutaneous of forearm pierces fascia medial to biceps | Lateral to the tendon. (Anki)

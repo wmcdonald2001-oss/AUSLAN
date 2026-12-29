@@ -1,0 +1,528 @@
+{
+ "code": "th",
+ "region": "Thorax",
+ "questions": [
+  {
+   "t": "Chest wall",
+   "y": 1,
+   "s": "Concerning chest wall supply (Anki deck):",
+   "o": [
+    [
+     "Skin above the second rib is supplied by supraclavicular nerves",
+     1,
+     "C4. (Anki)"
+    ],
+    [
+     "The upper six intercostals supply the abdominal wall",
+     0,
+     "The lower six. (Anki)"
+    ],
+    [
+     "The radiate ligament has three bands",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first rib articulates with C7 and T1",
+     0,
+     "T1 only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Costovertebral",
+   "y": 1,
+   "s": "Concerning rib joints (Anki deck):",
+   "o": [
+    [
+     "The hypochordal bow explains the atlas anterior arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The radiate central band lies superficial to the ALL",
+     0,
+     "Deep to it. (Anki)"
+    ],
+    [
+     "The lower two ribs have no synovial costotransverse joints",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Upper costotransverse surfaces are flat",
+     0,
+     "Upper six curved; lower flat. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Costotransverse",
+   "y": 1,
+   "s": "Concerning costotransverse ligaments (Anki deck):",
+   "o": [
+    [
+     "There are three costotransverse ligaments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral tubercle facet is articular",
+     0,
+     "It is ligamentous. (Anki)"
+    ],
+    [
+     "The superior costotransverse anterior lamina continues as posterior intercostal membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The intra-articular ligament joins rib head to the vertebral body",
+     0,
+     "To the disc. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sternal joints",
+   "y": 1,
+   "s": "Concerning chondral joints (Anki deck):",
+   "o": [
+    [
+     "Costochondral joints are primary cartilaginous",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first sternocostal joint is synovial",
+     0,
+     "Primary cartilaginous. (Anki)"
+    ],
+    [
+     "The second sternocostal joint has two cavities",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Interchondral joints occur between cartilages 2–5",
+     0,
+     "6–9. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic muscles",
+   "y": 1,
+   "s": "Concerning thoracic wall muscles (Anki deck):",
+   "o": [
+    [
+     "The neurovascular plane lies between middle and inner layers",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levatores costarum are supplied by anterior rami",
+     0,
+     "By posterior rami. (Anki)"
+    ],
+    [
+     "Serratus posterior superior inserts lateral to the angles of ribs 2–5",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The bundle runs nerve, artery, vein from above",
+     0,
+     "Vein, artery, nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Intercostal nerves",
+   "y": 1,
+   "s": "Concerning intercostal nerves (Anki deck):",
+   "o": [
+    [
+     "The collateral branch has no cutaneous supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The subcostal nerve passes beneath the medial arcuate ligament",
+     0,
+     "The lateral. (Anki)"
+    ],
+    [
+     "The first two spaces get the superior intercostal artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior intercostal artery comes from the thyrocervical trunk",
+     0,
+     "From the costocervical. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mediastinum",
+   "y": 1,
+   "s": "Concerning veins and nerves (Anki deck):",
+   "o": [
+    [
+     "On the right the azygos arch is superficial to vagus and deep to phrenic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The diaphragm is derived from the outer layer",
+     0,
+     "Inner (transversus) layer. (Anki)"
+    ],
+    [
+     "The right crus reaches L3",
+     1,
+     "Left L1–2. (Anki)"
+    ],
+    [
+     "The left crus is larger",
+     0,
+     "The right is. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Diaphragm",
+   "y": 1,
+   "s": "Concerning diaphragm openings (Anki deck):",
+   "o": [
+    [
+     "The aortic opening is at T12",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The caval opening is at T10",
+     0,
+     "T8; oesophageal T10. (Anki)"
+    ],
+    [
+     "The right phrenic passes with the IVC",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left phrenic passes through the central tendon",
+     0,
+     "Through muscle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Diaphragm",
+   "y": 1,
+   "s": "Concerning the central tendon (Anki deck):",
+   "o": [
+    [
+     "It is inseparable from fibrous pericardium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The oesophageal opening transmits the azygos",
+     0,
+     "The aortic opening does. (Anki)"
+    ],
+    [
+     "The thoracic duct passes through the aortic opening",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The phrenic supplies the diaphragm from its thoracic surface",
+     0,
+     "From its abdominal surface. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cardiac plexus",
+   "y": 1,
+   "s": "Concerning the cardiac plexus (Anki deck):",
+   "o": [
+    [
+     "The superficial plexus lies in front of the ligamentum arteriosum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left recurrent laryngeal hooks round the subclavian",
+     0,
+     "Round the ligamentum arteriosum. (Anki)"
+    ],
+    [
+     "The deep plexus lies in front of the tracheal bifurcation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superficial and deep parts are functionally distinct",
+     0,
+     "The division is merely topographical. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Phrenic and vagus",
+   "y": 1,
+   "s": "Concerning the phrenic and vagus (Anki deck):",
+   "o": [
+    [
+     "The phrenic is mainly C4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left vagus contacts the trachea",
+     0,
+     "The right does; left held away. (Anki)"
+    ],
+    [
+     "Visceral pleura is insensate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Fibrous pericardium is supplied by intercostals",
+     0,
+     "By the phrenic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oesophagus",
+   "y": 1,
+   "s": "Concerning oesophageal nerves (Anki deck):",
+   "o": [
+    [
+     "Upper oesophagus parasympathetics are recurrent laryngeal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The oesophageal plexus lies above the lung roots",
+     0,
+     "Below them. (Anki)"
+    ],
+    [
+     "Baroreceptors lie in the arch and carotid sinus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hypoxia is detected centrally",
+     0,
+     "Peripherally in carotid and aortic bodies. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sympathetic trunk",
+   "y": 1,
+   "s": "Concerning the thoracic trunk (Anki deck):",
+   "o": [
+    [
+     "It lies on the necks of the ribs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It lies behind the intercostal vessels",
+     0,
+     "In front of them. (Anki)"
+    ],
+    [
+     "It steps forward at T11 onto the bodies",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are always 12 thoracic ganglia",
+     0,
+     "Up to 12, often fewer. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Respiration",
+   "y": 1,
+   "s": "Concerning central control (Anki deck):",
+   "o": [
+    [
+     "The pneumotaxic centre lies near the superior peduncle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The brain responds to oxygen",
+     0,
+     "To CO2, not oxygen. (Anki)"
+    ],
+    [
+     "Lung tension afferents have bodies in the inferior vagal ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nucleus ambiguus is the inspiratory centre",
+     0,
+     "The tractus solitarius region is. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Levels",
+   "y": 1,
+   "s": "Concerning thoracic levels (Anki deck):",
+   "o": [
+    [
+     "The sternal angle is at T4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The jugular notch is at T1",
+     0,
+     "At T3. (Anki)"
+    ],
+    [
+     "The lower sternum is at T8",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The rib angle is the most anterior part",
+     0,
+     "Most posterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ribs",
+   "y": 1,
+   "s": "Concerning ribs (Anki deck):",
+   "o": [
+    [
+     "The 1st, 2nd, 10th, 11th and 12th are atypical",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first rib has two head facets",
+     0,
+     "A single facet. (Anki)"
+    ],
+    [
+     "On the first rib neck: ganglion, vein, artery, T1 medial to lateral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The 12th rib has a tubercle",
+     0,
+     "No tubercle, angle or groove. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ribs",
+   "y": 1,
+   "s": "Concerning second and 11th ribs (Anki deck):",
+   "o": [
+    [
+     "The 2nd rib has a serratus anterior tuberosity",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The 11th rib has a long neck",
+     0,
+     "Short neck, no tubercle. (Anki)"
+    ],
+    [
+     "The tenth rib is usually typical",
+     1,
+     "(Anki)"
+    ],
+    [
+     "External intercostals arise from the costal groove",
+     0,
+     "From the sharp lower border; internal and innermost from the groove. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic wall",
+   "y": 1,
+   "s": "Concerning wall layers (Anki deck):",
+   "o": [
+    [
+     "External intercostals correspond to external oblique",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Transversus thoracis lies at the back",
+     0,
+     "At the front; subcostals at the back. (Anki)"
+    ],
+    [
+     "The thoracic muscles are segmentally supplied by anterior rami",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The manubriosternal joint is a symphysis",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

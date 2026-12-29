@@ -1,0 +1,499 @@
+{
+ "code": "sp",
+ "region": "Vertebral column & back",
+ "questions": [
+  {
+   "t": "Vertebral column",
+   "y": 1,
+   "s": "Concerning curvatures and discs (Anki deck):",
+   "o": [
+    [
+     "The primary curvature is retained in thoracic, sacral and coccygeal parts",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pedicles are taller than the vertebral body",
+     0,
+     "Shorter, allowing the nerve through the foramen. (Anki)"
+    ],
+    [
+     "Thoracic costal facets lie on the neural arch, not the centrum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nucleus pulposus lies anteriorly in the disc",
+     0,
+     "Posteriorly, from differential growth. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Disc",
+   "y": 1,
+   "s": "Concerning the intervertebral disc (Anki deck):",
+   "o": [
+    [
+     "The nucleus is about 90% water at birth",
+     1,
+     "About 70% in old age. (Anki)"
+    ],
+    [
+     "The nucleus forms about half the disc",
+     0,
+     "About 15%. (Anki)"
+    ],
+    [
+     "The apical ligament is a notochord remnant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "An L5/S1 posterolateral herniation usually irritates L5",
+     0,
+     "It irritates S1; L5 has already exited. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ligaments",
+   "y": 1,
+   "s": "Concerning spinal ligaments (Anki deck):",
+   "o": [
+    [
+     "The ALL runs from the atlas anterior tubercle to the sacrum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ALL is firmly attached to the discs",
+     0,
+     "Firmly to bodies, less so to discs. (Anki)"
+    ],
+    [
+     "Uncovertebral joints are found C3–T1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vertebral canal enlarges from above downwards",
+     0,
+     "It becomes progressively smaller. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Movements",
+   "y": 1,
+   "s": "Concerning spinal movements (Anki deck):",
+   "o": [
+    [
+     "Lumbar joints allow no rotation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T12–L1 facets are thoracic in type",
+     0,
+     "They are lumbar in type. (Anki)"
+    ],
+    [
+     "The atlas lacks a centrum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlas anterior arch is longer than the posterior",
+     0,
+     "Shorter. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Craniovertebral",
+   "y": 1,
+   "s": "Concerning craniovertebral ligaments (Anki deck):",
+   "o": [
+    [
+     "The tectorial membrane is continuous with the PLL",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The posterior atlanto-occipital membrane is complete laterally",
+     0,
+     "Deficient laterally for the vertebral artery. (Anki)"
+    ],
+    [
+     "The dens articulates with the back of the anterior arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlanto-occipital joint has a concave condyle",
+     0,
+     "Convex condyle, concave lateral mass. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Back of neck",
+   "y": 1,
+   "s": "Concerning the back of the neck (Anki deck):",
+   "o": [
+    [
+     "Semispinalis capitis is the chief extensor of the head",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The deep cervical artery arises from the thyrocervical trunk",
+     0,
+     "From the costocervical trunk. (Anki)"
+    ],
+    [
+     "The ligamentum nuchae attaches to the external occipital crest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Flexor muscles of the back are supplied by posterior rami",
+     0,
+     "By anterior rami. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Suboccipital triangle",
+   "y": 1,
+   "s": "Concerning the suboccipital triangle (Anki deck):",
+   "o": [
+    [
+     "Its floor is the posterior arch and posterior atlanto-occipital membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lesser occipital nerve crosses its roof",
+     0,
+     "The greater occipital. (Anki)"
+    ],
+    [
+     "All suboccipital muscles are supplied by C1 posterior ramus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus capitis posterior major arises from C1",
+     0,
+     "From the C2 spine; minor from C1. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral artery",
+   "y": 1,
+   "s": "Concerning the vertebral artery (Anki deck):",
+   "o": [
+    [
+     "It enters the C6 foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Between axis and atlas it runs straight vertically",
+     0,
+     "Laterally with a posterior loop for slack. (Anki)"
+    ],
+    [
+     "It pierces the lateral angle of the posterior membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vertebral veins continue into the skull",
+     0,
+     "They exist only in the neck. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic vertebra",
+   "y": 1,
+   "s": "Concerning thoracic vertebrae (Anki deck):",
+   "o": [
+    [
+     "Spines slope most steeply at T7",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The PLL attaches firmly to bodies",
+     0,
+     "Firmly to discs, loosely to bodies. (Anki)"
+    ],
+    [
+     "The upper six transverse facets are concave",
+     1,
+     "Lower ones flat. (Anki)"
+    ],
+    [
+     "T11 carries two demifacets",
+     0,
+     "A single facet on the pedicle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar vertebra",
+   "y": 1,
+   "s": "Concerning lumbar vertebrae (Anki deck):",
+   "o": [
+    [
+     "Arcuate ligaments attach to the L1 transverse process",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Psoas lies lateral to the transverse ridge",
+     0,
+     "Medial; quadratus lumborum lateral. (Anki)"
+    ],
+    [
+     "Only L5's transverse process joins the body",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The iliolumbar ligament attaches to L4",
+     0,
+     "To the L5 transverse process. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar vertebra",
+   "y": 1,
+   "s": "Concerning lumbar features (Anki deck):",
+   "o": [
+    [
+     "Lumbar 'transverse processes' are costal elements",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mamillary process lies below the accessory tubercle",
+     0,
+     "Above; accessory tubercle below. (Anki)"
+    ],
+    [
+     "Psoas spans the vertebral concavity, leaving room for lumbar vessels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lordosis is due mainly to wedged bodies",
+     0,
+     "Mainly to wedged discs. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning the sacrum (Anki deck):",
+   "o": [
+    [
+     "Piriformis arises between the anterior sacral foramina",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The sympathetic trunk crosses lateral to the foramina",
+     0,
+     "Medial; sacral plexus lateral. (Anki)"
+    ],
+    [
+     "The lateral crest meets the border at S4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacrospinous ligament attaches above sacrotuberous",
+     0,
+     "Below it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning the sacral canal (Anki deck):",
+   "o": [
+    [
+     "Meninges extend to S2",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacral DRGs lie outside the canal",
+     0,
+     "Inside their own foramen. (Anki)"
+    ],
+    [
+     "S5 and coccygeal nerves exit via the hiatus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The coccyx has two fused pieces",
+     0,
+     "Four. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical vertebra",
+   "y": 1,
+   "s": "Concerning cervical vertebrae (Anki deck):",
+   "o": [
+    [
+     "The C6 anterior tubercle is Chassaignac's",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The C7 foramen transmits the vertebral artery",
+     0,
+     "It transmits only a vein. (Anki)"
+    ],
+    [
+     "Upper facets face up and back",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 has a bifid spine",
+     0,
+     "Long, non-bifid. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ossification",
+   "y": 1,
+   "s": "Concerning vertebral ossification (Anki deck):",
+   "o": [
+    [
+     "Vertebrae lie in intersegmental planes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Failure of half the arch causes a hemivertebra",
+     0,
+     "Failure of half the centrum. (Anki)"
+    ],
+    [
+     "Body epiphyseal rings appear after puberty",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cervical costal elements have their own centres",
+     0,
+     "They extend from the neural arch. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ossification",
+   "y": 1,
+   "s": "Concerning atlas and axis (Anki deck):",
+   "o": [
+    [
+     "The atlas anterior arch centre appears at 1 year",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The atlas posterior arch unites at 7 years",
+     0,
+     "At 4; anterior junction at 7. (Anki)"
+    ],
+    [
+     "The axis has five primary centres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The axis lower body centre appears at the seventh week",
+     0,
+     "At the fifth month. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facet joints",
+   "y": 1,
+   "s": "Concerning facet innervation (Anki deck):",
+   "o": [
+    [
+     "Each facet receives nerves from its level and the level above",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5/S1 facet is supplied by S1 and L5",
+     0,
+     "By L4 and L5 medial branches. (Anki)"
+    ],
+    [
+     "Sacral costal elements begin ossifying at 6 months fetal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The transverse cervical artery also supplies cervical extensors",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

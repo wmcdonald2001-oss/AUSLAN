@@ -1,0 +1,267 @@
+{
+ "code": "ul",
+ "region": "Upper limb",
+ "questions": [
+  {
+   "t": "Brachial plexus",
+   "y": 1,
+   "s": "Concerning the brachial plexus (Anki deck):",
+   "o": [
+    [
+     "Roots lie behind scalenus anterior",
+     1,
+     "(Anki)"
+    ],
+    [
+     "A pre-fixed plexus is C6–T2",
+     0,
+     "C4–8. (Anki)"
+    ],
+    [
+     "The upper trunk is C5, 6",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Roots give one branch",
+     0,
+     "Three: dorsal scapular, subclavius, long thoracic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axillary artery",
+   "y": 1,
+   "s": "Concerning the axillary artery (Anki deck):",
+   "o": [
+    [
+     "Pectoralis minor divides it into three parts",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first part has two branches",
+     0,
+     "One; parts give 1, 2, 3. (Anki)"
+    ],
+    [
+     "The axillary sheath comes from prevertebral fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior thoracic arises from the third part",
+     0,
+     "From the first. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Plexus branches",
+   "y": 1,
+   "s": "Concerning plexus branches (Anki deck):",
+   "o": [
+    [
+     "Dorsal scapular is C5",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thoracodorsal is C5, 6",
+     0,
+     "C6, 7, 8. (Anki)"
+    ],
+    [
+     "Medial pectoral is C8, T1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The suprascapular nerve passes above the transverse scapular ligament",
+     0,
+     "Below it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pectoral nerves",
+   "y": 1,
+   "s": "Concerning pectoral nerves (Anki deck):",
+   "o": [
+    [
+     "Pectoralis major is supplied by all five segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral pectoral pierces pectoralis minor",
+     0,
+     "It pierces clavipectoral fascia. (Anki)"
+    ],
+    [
+     "Musculocutaneous pierces coracobrachialis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial pectoral arises in front of the artery",
+     0,
+     "Behind it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Median nerve",
+   "y": 1,
+   "s": "Concerning the median nerve (Anki deck):",
+   "o": [
+    [
+     "It supplies no muscles above the elbow",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its palmar branch arises in the carpal tunnel",
+     0,
+     "Above the retinaculum. (Anki)"
+    ],
+    [
+     "It lies lateral to FDS in the tunnel",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its roots embrace the artery on its medial side",
+     0,
+     "On its lateral side. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ulnar nerve",
+   "y": 1,
+   "s": "Concerning the ulnar nerve (Anki deck):",
+   "o": [
+    [
+     "It gives no branches in the arm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It lies in the cubital fossa",
+     0,
+     "It does not. (Anki)"
+    ],
+    [
+     "Its C7 fibres go to FCU",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its C7 supply usually comes from the middle trunk",
+     0,
+     "From the lateral cord in >95%. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thumb",
+   "y": 1,
+   "s": "Concerning thumb muscles (Anki deck):",
+   "o": [
+    [
+     "FPB has the most variable supply in the body",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Opponens is supplied by median only",
+     0,
+     "Usually median and ulnar. (Anki)"
+    ],
+    [
+     "The ulnar nerve divides on the flexor retinaculum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The retinaculum attaches to the hook of hamate radially",
+     0,
+     "Ulnar side: pisiform and hamate. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axilla",
+   "y": 1,
+   "s": "Concerning axillary spaces (Anki deck):",
+   "o": [
+    [
+     "The quadrangular space transmits the axillary nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The triangular space transmits the axillary nerve",
+     0,
+     "Radial and profunda brachii. (Anki)"
+    ],
+    [
+     "Brachialis has a lateral radial supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ulnar collateral nerve supplies the lateral head",
+     0,
+     "Medial head of triceps. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Radial nerve",
+   "y": 1,
+   "s": "Concerning radial branches (Anki deck):",
+   "o": [
+    [
+     "Posterior interosseous passes through supinator",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Radial sensory loss is usually extensive",
+     0,
+     "A small coin over the first dorsal interosseous. (Anki)"
+    ],
+    [
+     "Clavipectoral fascia: cephalic, acromiothoracic, lateral pectoral, lymphatics",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral cutaneous of forearm pierces fascia medial to biceps",
+     0,
+     "Lateral to the tendon. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

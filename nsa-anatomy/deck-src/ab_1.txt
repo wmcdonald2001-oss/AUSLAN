@@ -1,0 +1,48 @@
+## ab
+# Pelvic plexus | Concerning the inferior hypogastric plexus (Anki deck): | 1
+T | It lies lateral to the rectum within parietal pelvic fascia | (Anki)
+F | It is a single midline plexus | That is the superior; inferior is paired. (Anki)
+T | It measures about 5 cm anteroposteriorly | (Anki)
+F | All parasympathetic fibres relay in it | They pass through, relaying in viscera walls. (Anki)
+
+# Pelvic autonomics | Concerning pelvic function (Anki deck): | 1
+T | Pelvic splanchnics supply the colon from the splenic flexure | (Anki)
+F | Sympathetics supply detrusor | Parasympathetics; sympathetics the sphincters. (Anki)
+T | Uterine body pain runs with sympathetics to T10–L1 | (Anki)
+F | Rectal sensation is sympathetic | Pelvic parasympathetic. (Anki)
+
+# Abdominal wall | Concerning abdominal wall muscles (Anki deck): | 1
+T | External oblique interdigitates with latissimus below | (Anki)
+F | Internal oblique arises from the medial two-thirds of the inguinal ligament | The lateral two-thirds. (Anki)
+T | Below the arcuate line transversus passes in front of rectus | (Anki)
+F | Rectus is supplied by T4–9 | T7–12. (Anki)
+
+# Inguinal nerves | Concerning inguinal nerves (Anki deck): | 1
+T | Ilioinguinal enters the canal from the side | Not through the deep ring. (Anki)
+F | Ilioinguinal damage in the canal weakens the conjoint tendon | It is sensory there. (Anki)
+T | The genital branch supplies cremaster | (Anki)
+F | Abdominal nerves run between EO and IO | Between IO and TA. (Anki)
+
+# Gut innervation | Concerning gut nerves (Anki deck): | 1
+T | Below the diaphragm the vagus is 90% afferent | (Anki)
+F | Auerbach's plexus is submucosal | Myenteric; Meissner submucosal. (Anki)
+T | Adrenal medulla is neural crest | (Anki)
+F | Central diaphragmatic peritoneum is supplied by intercostals | By the phrenic. (Anki)
+
+# Posterior wall | Concerning psoas and QL (Anki deck): | 1
+T | Psoas minor arises from T12 and L1 | (Anki)
+F | Quadratus lumborum inserts into the 11th rib | The medial 12th rib. (Anki)
+T | Lumbar fascia has three layers and two compartments | (Anki)
+F | QL lies in the posterior compartment | Anterior; erector spinae posterior. (Anki)
+
+# Pelvic fascia | Concerning pelvic wall fascia (Anki deck): | 1
+T | Nerves lie outside the pelvic wall fascia, vessels inside | (Anki)
+F | Gluteal branches of the sacral plexus pierce the fascia | They do not. (Anki)
+T | The iliolumbar apex attaches to L5 | (Anki)
+F | The lumbosacral ligament runs to the iliac crest | To the ventral sacroiliac ligament. (Anki)
+
+# Micturition | Concerning micturition (Anki deck): | 1
+T | Afferents run in pelvic splanchnics | (Anki)
+F | Transection above S2 causes a flaccid overflow bladder | Automatic reflex bladder; sacral destruction gives overflow. (Anki)
+T | The external sphincter is supplied by the pudendal | (Anki)
+F | Pubovaginalis initiates micturition | It assists the sphincter at the end. (Anki)

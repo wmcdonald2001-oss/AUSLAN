@@ -1,0 +1,24 @@
+## au
+# Autonomic | Concerning autonomic rules (Anki deck): | 1
+T | L1 sympathectomy may compromise ejaculation | (Anki)
+F | Parasympathetic supply reaches the limbs | It is wholly visceral. (Anki)
+T | White rami carry visceral afferents | (Anki)
+F | Pelvic splanchnics are S1–3 | S2–4. (Anki)
+
+# Cranial ganglia | Concerning cranial ganglia (Anki deck): | 1
+T | Only parasympathetic fibres synapse in them | (Anki)
+F | Their sympathetic outflow is T4–6 | T1–3. (Anki)
+T | The otic ganglion has a motor root from nerve to medial pterygoid | (Anki)
+F | Submandibular parasympathetics come via the greater petrosal | Via chorda tympani; lacrimal via greater petrosal. (Anki)
+
+# Lumbar sympathetic | Concerning the lumbar trunk (Anki deck): | 1
+T | It enters behind the medial arcuate ligament | (Anki)
+F | There are usually five lumbar ganglia | Usually four (N–1). (Anki)
+T | L3 branches pass in front of the common iliacs | L4 behind. (Anki)
+F | The superior hypogastric plexus is truly presacral | It is prelumbar. (Anki)
+
+# Visceral nerves | Concerning visceral afferents (Anki deck): | 1
+T | Cranial visceral afferents end in the tractus solitarius | (Anki)
+F | Bladder sympathetics excite detrusor | They inhibit it. (Anki)
+T | Accessory lumbar ganglia lie within psoas | (Anki)
+T | The coeliac ganglia overlap the aorta's edges | (Anki)

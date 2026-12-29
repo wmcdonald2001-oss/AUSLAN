@@ -1,0 +1,731 @@
+{
+ "code": "gp",
+ "region": "General principles & embryology",
+ "questions": [
+  {
+   "t": "Skin and fascia",
+   "y": 1,
+   "s": "Concerning skin and fascia (Anki deck):",
+   "o": [
+    [
+     "At skin creases the epidermis is thinner and dermis thicker",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tension lines follow the underlying muscle fibres",
+     0,
+     "They follow dermal fibre bundles. (Anki)"
+    ],
+    [
+     "Deep fascia never passes freely over bone",
+     1,
+     "It is anchored to periosteum. (Anki)"
+    ],
+    [
+     "Deep fascia has its own nerve supply separate from the skin",
+     0,
+     "It shares the overlying skin's supply. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Panniculus carnosus",
+   "y": 1,
+   "s": "Concerning the panniculus carnosus (Anki deck):",
+   "o": [
+    [
+     "It forms palmaris brevis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It forms the cremaster",
+     0,
+     "It forms dartos, corrugator cutis ani, subareolar muscle, facial muscles. (Anki)"
+    ],
+    [
+     "It includes platysma",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Yellow ligaments include the cruciate ligaments",
+     0,
+     "Ligamenta flava and ossicle joint capsules. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Connective tissue",
+   "y": 1,
+   "s": "Concerning connective tissue (Anki deck):",
+   "o": [
+    [
+     "A raphe is an interdigitation of short tendinous ends",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The synovial sheath completely encloses the tendon",
+     0,
+     "It does not completely enclose it. (Anki)"
+    ],
+    [
+     "Hyaline cartilage forms epiphyseal plates",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The labrum is hyaline cartilage",
+     0,
+     "Fibrocartilage. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Muscle",
+   "y": 1,
+   "s": "Concerning muscle (Anki deck):",
+   "o": [
+    [
+     "Deltoid is multipennate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus femoris is unipennate",
+     0,
+     "Bipennate; FPL unipennate. (Anki)"
+    ],
+    [
+     "Sartorius is a parallel muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gamma cells supply extrafusal fibres",
+     0,
+     "Alpha; gamma are fusimotor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Bone",
+   "y": 1,
+   "s": "Concerning bone (Anki deck):",
+   "o": [
+    [
+     "Haversian canals are connected by Volkmann's canals",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Endosteum is attached by Sharpey's fibres",
+     0,
+     "Periosteum is. (Anki)"
+    ],
+    [
+     "Secondary cartilage develops in the mandibular head and clavicle ends",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Intramembranous bone has a cartilage precursor",
+     0,
+     "No cartilage precursor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Joints",
+   "y": 1,
+   "s": "Concerning joints and Hilton's law (Anki deck):",
+   "o": [
+    [
+     "Skull sutures are fibrous joints",
+     1,
+     "(Anki)"
+    ],
+    [
+     "An epiphysis is a secondary cartilaginous joint",
+     0,
+     "Primary; symphyses are secondary. (Anki)"
+    ],
+    [
+     "Hilton: the motor nerve also supplies the joint and overlying skin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Visceral serosa is supplied by spinal nerves",
+     0,
+     "The parietal layer is (somatopleure). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vessels",
+   "y": 1,
+   "s": "Concerning vessels (Anki deck):",
+   "o": [
+    [
+     "Pulmonary and hepatic veins lack valves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Limb deep veins lack valves",
+     0,
+     "Valveless: venae cavae, head/neck, vertebral, cardiac, pulmonary, hepatic, pelvic, portal. (Anki)"
+    ],
+    [
+     "An actual anastomosis spurts from both cut ends",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Capillaries have three tunics",
+     0,
+     "A single layer of endothelium. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nerve fibres",
+   "y": 1,
+   "s": "Concerning nerve fibres (Anki deck):",
+   "o": [
+    [
+     "C fibres are unmyelinated",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gamma fibres are skeletomotor",
+     0,
+     "They are fusimotor. (Anki)"
+    ],
+    [
+     "There are 31 pairs of spinal nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Roots join proximal to the DRG",
+     0,
+     "Immediately distal, within the foramen. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal nerves",
+   "y": 1,
+   "s": "Concerning spinal nerves (Anki deck):",
+   "o": [
+    [
+     "Autonomic outflow is T1–L2 and S2–4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior roots contain no afferents",
+     0,
+     "Unmyelinated pain afferents. (Anki)"
+    ],
+    [
+     "Perineurium joins fibres into fascicles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The phrenic nerve takes supply from multiple regional arteries",
+     0,
+     "It has its own artery. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Motor pools",
+   "y": 1,
+   "s": "Concerning motor neuron pools (Anki deck):",
+   "o": [
+    [
+     "IV and VI nuclei supply only one muscle each",
+     1,
+     "(Anki)"
+    ],
+    [
+     "A cutaneous nerve lesion causes proprioceptive loss",
+     0,
+     "Mixed or muscular nerve lesions do. (Anki)"
+    ],
+    [
+     "The neurovascular plane lies between inner and middle layers",
+     1,
+     "(Anki)"
+    ],
+    [
+     "In the body wall the nerve lies above the artery",
+     0,
+     "Below, nearer the skin. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior rami",
+   "y": 1,
+   "s": "Concerning posterior rami (Anki deck):",
+   "o": [
+    [
+     "C7, C8, L4 and L5 posterior rami have no cutaneous supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Above T6 the lateral branches supply skin",
+     0,
+     "The medial branches; below T6 the lateral. (Anki)"
+    ],
+    [
+     "Posterior rami never supply a limb",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior rami cutaneous supply reaches the posterior axillary line",
+     0,
+     "It does not reach it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sympathetics",
+   "y": 1,
+   "s": "Concerning sympathetic fibres in nerves (Anki deck):",
+   "o": [
+    [
+     "Every spinal nerve carries postganglionic sympathetics",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetic fibres leave nerves at the plexus",
+     0,
+     "At their peripheral destination. (Anki)"
+    ],
+    [
+     "Their main function is vasoconstriction",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The collateral intercostal branch carries skin fibres",
+     0,
+     "Motor only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Limb plan",
+   "y": 1,
+   "s": "Concerning limb nerve plan (Anki deck):",
+   "o": [
+    [
+     "Limb buds grow from the lateral strip",
+     1,
+     "(Anki)"
+    ],
+    [
+     "About 10% of muscle nerve fibres are afferent",
+     0,
+     "About 40%. (Anki)"
+    ],
+    [
+     "The flexor compartment has a richer supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The cephalic vein marks the postaxial border",
+     0,
+     "The preaxial; basilic postaxial. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dermatomes",
+   "y": 1,
+   "s": "Concerning axial lines (Anki deck):",
+   "o": [
+    [
+     "There is no overlap across axial lines",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The anterior upper-limb axial line starts at the xiphoid",
+     0,
+     "At the sternal angle. (Anki)"
+    ],
+    [
+     "Medial rotation distorts the lower limb pattern",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Brachioradialis was always in the flexor compartment",
+     0,
+     "It moved from the extensor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dermatomes",
+   "y": 1,
+   "s": "Concerning dermatome landmarks (Anki deck):",
+   "o": [
+    [
+     "T1 supplies the medial elbow, not the axilla",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L4 supplies the lateral malleolus",
+     0,
+     "Medial leg and medial malleolus. (Anki)"
+    ],
+    [
+     "L3 supplies the anterior and medial knee",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C4 supplies the deltoid region",
+     0,
+     "The infraclavicular region. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Myotomes",
+   "y": 1,
+   "s": "Concerning myotomes (Anki deck):",
+   "o": [
+    [
+     "Muscles sharing an action share segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "A more distal joint is centred one segment higher",
+     0,
+     "One segment lower. (Anki)"
+    ],
+    [
+     "Tibialis posterior is L4 despite plantarflexing",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gluteus maximus is L4/5",
+     0,
+     "L5/S1/S2. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Myotomes",
+   "y": 1,
+   "s": "Concerning root landmarks (Anki deck):",
+   "o": [
+    [
+     "C5 is deltoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5 is the knee jerk",
+     0,
+     "L3; L5 EHL and peronei. (Anki)"
+    ],
+    [
+     "S1 is the ankle jerk",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T1 is the triceps jerk",
+     0,
+     "C7; T1 is abduction of the thumb. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Reflexes",
+   "y": 1,
+   "s": "Concerning reflexes (Anki deck):",
+   "o": [
+    [
+     "The plantar becomes flexor in the second year",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The abdominal reflex is brisk in UMN lesions",
+     0,
+     "Absent. (Anki)"
+    ],
+    [
+     "Beevor's sign: umbilicus moves up",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bulbocavernosus is a monosynaptic reflex",
+     0,
+     "It is multisynaptic cutaneous. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Autonomic",
+   "y": 1,
+   "s": "Concerning the ANS (Anki deck):",
+   "o": [
+    [
+     "Sacral splanchnics are sympathetic",
+     1,
+     "Pelvic splanchnics parasympathetic. (Anki)"
+    ],
+    [
+     "White rami contain postganglionic fibres",
+     0,
+     "Preganglionic, myelinated. (Anki)"
+    ],
+    [
+     "Limb vessels get sympathetics via the nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C5–6 ganglia fuse into the superior cervical ganglion",
+     0,
+     "Into the middle; C1–4 superior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning early development (Anki deck):",
+   "o": [
+    [
+     "Embryo describes the first 8 weeks",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Neural crest forms the anterior horn cells",
+     0,
+     "It forms DRG, cranial and autonomic ganglia. (Anki)"
+    ],
+    [
+     "Paraxial mesoderm forms sclerotome and myotome",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral plate is segmented",
+     0,
+     "It remains unsegmented. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning the head (Anki deck):",
+   "o": [
+    [
+     "Rathke's pouch forms the anterior pituitary",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are 6 pouches and 4 arches",
+     0,
+     "6 arches, 4 pouches. (Anki)"
+    ],
+    [
+     "The buccopharyngeal membrane limits the gut rostrally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mandible forms from Meckel's cartilage",
+     0,
+     "In membrane. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Branchial arches",
+   "y": 1,
+   "s": "Concerning arches (Anki deck):",
+   "o": [
+    [
+     "The first arch artery is the maxillary",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The second arch artery remnant is the ICA",
+     0,
+     "The stapedial; ICA is third. (Anki)"
+    ],
+    [
+     "Stylopharyngeus is the only third arch muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The 4th arch artery forms the left pulmonary",
+     0,
+     "Right subclavian and arch of aorta; 6th pulmonaries. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Branchial pouches",
+   "y": 1,
+   "s": "Concerning pouches (Anki deck):",
+   "o": [
+    [
+     "The third pouch forms inferior parathyroid and thymus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The fourth pouch forms the inferior parathyroid",
+     0,
+     "Superior parathyroid. (Anki)"
+    ],
+    [
+     "The fifth pouch forms parafollicular cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first pouch forms the tonsil",
+     0,
+     "It forms the tube, middle ear and antrum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Neonatal skull",
+   "y": 1,
+   "s": "Concerning the neonatal skull (Anki deck):",
+   "o": [
+    [
+     "The anterior fontanelle closes at 18 months",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The posterior fontanelle closes at 18 months",
+     0,
+     "End of first year. (Anki)"
+    ],
+    [
+     "The mastoid aerates at the start of the second year",
+     1,
+     "(Anki)"
+    ],
+    [
+     "At birth the cord ends at L1",
+     0,
+     "At L3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Neonatal skull",
+   "y": 1,
+   "s": "Concerning VII at birth (Anki deck):",
+   "o": [
+    [
+     "VII is exposed at birth because the mastoid is undeveloped",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Mastoid growth follows tooth eruption",
+     0,
+     "It follows head movement. (Anki)"
+    ],
+    [
+     "The geniculate ganglion contacts MCF dura in the newborn",
+     1,
+     "(Anki)"
+    ],
+    [
+     "An aberrant right subclavian passes in front of the oesophagus",
+     0,
+     "Behind it; 1–2%. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

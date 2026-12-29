@@ -1,0 +1,102 @@
+## sp
+# Vertebral column | Concerning curvatures and discs (Anki deck): | 1
+T | The primary curvature is retained in thoracic, sacral and coccygeal parts | (Anki)
+F | Pedicles are taller than the vertebral body | Shorter, allowing the nerve through the foramen. (Anki)
+T | Thoracic costal facets lie on the neural arch, not the centrum | (Anki)
+F | The nucleus pulposus lies anteriorly in the disc | Posteriorly, from differential growth. (Anki)
+
+# Disc | Concerning the intervertebral disc (Anki deck): | 1
+T | The nucleus is about 90% water at birth | About 70% in old age. (Anki)
+F | The nucleus forms about half the disc | About 15%. (Anki)
+T | The apical ligament is a notochord remnant | (Anki)
+F | An L5/S1 posterolateral herniation usually irritates L5 | It irritates S1; L5 has already exited. (Anki)
+
+# Ligaments | Concerning spinal ligaments (Anki deck): | 1
+T | The ALL runs from the atlas anterior tubercle to the sacrum | (Anki)
+F | The ALL is firmly attached to the discs | Firmly to bodies, less so to discs. (Anki)
+T | Uncovertebral joints are found C3–T1 | (Anki)
+F | The vertebral canal enlarges from above downwards | It becomes progressively smaller. (Anki)
+
+# Movements | Concerning spinal movements (Anki deck): | 1
+T | Lumbar joints allow no rotation | (Anki)
+F | T12–L1 facets are thoracic in type | They are lumbar in type. (Anki)
+T | The atlas lacks a centrum | (Anki)
+F | The atlas anterior arch is longer than the posterior | Shorter. (Anki)
+
+# Craniovertebral | Concerning craniovertebral ligaments (Anki deck): | 1
+T | The tectorial membrane is continuous with the PLL | (Anki)
+F | The posterior atlanto-occipital membrane is complete laterally | Deficient laterally for the vertebral artery. (Anki)
+T | The dens articulates with the back of the anterior arch | (Anki)
+F | The atlanto-occipital joint has a concave condyle | Convex condyle, concave lateral mass. (Anki)
+
+# Back of neck | Concerning the back of the neck (Anki deck): | 1
+T | Semispinalis capitis is the chief extensor of the head | (Anki)
+F | The deep cervical artery arises from the thyrocervical trunk | From the costocervical trunk. (Anki)
+T | The ligamentum nuchae attaches to the external occipital crest | (Anki)
+F | Flexor muscles of the back are supplied by posterior rami | By anterior rami. (Anki)
+
+# Suboccipital triangle | Concerning the suboccipital triangle (Anki deck): | 1
+T | Its floor is the posterior arch and posterior atlanto-occipital membrane | (Anki)
+F | The lesser occipital nerve crosses its roof | The greater occipital. (Anki)
+T | All suboccipital muscles are supplied by C1 posterior ramus | (Anki)
+F | Rectus capitis posterior major arises from C1 | From the C2 spine; minor from C1. (Anki)
+
+# Vertebral artery | Concerning the vertebral artery (Anki deck): | 1
+T | It enters the C6 foramen | (Anki)
+F | Between axis and atlas it runs straight vertically | Laterally with a posterior loop for slack. (Anki)
+T | It pierces the lateral angle of the posterior membrane | (Anki)
+F | The vertebral veins continue into the skull | They exist only in the neck. (Anki)
+
+# Thoracic vertebra | Concerning thoracic vertebrae (Anki deck): | 1
+T | Spines slope most steeply at T7 | (Anki)
+F | The PLL attaches firmly to bodies | Firmly to discs, loosely to bodies. (Anki)
+T | The upper six transverse facets are concave | Lower ones flat. (Anki)
+F | T11 carries two demifacets | A single facet on the pedicle. (Anki)
+
+# Lumbar vertebra | Concerning lumbar vertebrae (Anki deck): | 1
+T | Arcuate ligaments attach to the L1 transverse process | (Anki)
+F | Psoas lies lateral to the transverse ridge | Medial; quadratus lumborum lateral. (Anki)
+T | Only L5's transverse process joins the body | (Anki)
+F | The iliolumbar ligament attaches to L4 | To the L5 transverse process. (Anki)
+
+# Lumbar vertebra | Concerning lumbar features (Anki deck): | 1
+T | Lumbar 'transverse processes' are costal elements | (Anki)
+F | The mamillary process lies below the accessory tubercle | Above; accessory tubercle below. (Anki)
+T | Psoas spans the vertebral concavity, leaving room for lumbar vessels | (Anki)
+F | Lordosis is due mainly to wedged bodies | Mainly to wedged discs. (Anki)
+
+# Sacrum | Concerning the sacrum (Anki deck): | 1
+T | Piriformis arises between the anterior sacral foramina | (Anki)
+F | The sympathetic trunk crosses lateral to the foramina | Medial; sacral plexus lateral. (Anki)
+T | The lateral crest meets the border at S4 | (Anki)
+F | Sacrospinous ligament attaches above sacrotuberous | Below it. (Anki)
+
+# Sacrum | Concerning the sacral canal (Anki deck): | 1
+T | Meninges extend to S2 | (Anki)
+F | Sacral DRGs lie outside the canal | Inside their own foramen. (Anki)
+T | S5 and coccygeal nerves exit via the hiatus | (Anki)
+F | The coccyx has two fused pieces | Four. (Anki)
+
+# Cervical vertebra | Concerning cervical vertebrae (Anki deck): | 1
+T | The C6 anterior tubercle is Chassaignac's | (Anki)
+F | The C7 foramen transmits the vertebral artery | It transmits only a vein. (Anki)
+T | Upper facets face up and back | (Anki)
+F | C7 has a bifid spine | Long, non-bifid. (Anki)
+
+# Ossification | Concerning vertebral ossification (Anki deck): | 1
+T | Vertebrae lie in intersegmental planes | (Anki)
+F | Failure of half the arch causes a hemivertebra | Failure of half the centrum. (Anki)
+T | Body epiphyseal rings appear after puberty | (Anki)
+F | Cervical costal elements have their own centres | They extend from the neural arch. (Anki)
+
+# Ossification | Concerning atlas and axis (Anki deck): | 1
+T | The atlas anterior arch centre appears at 1 year | (Anki)
+F | The atlas posterior arch unites at 7 years | At 4; anterior junction at 7. (Anki)
+T | The axis has five primary centres | (Anki)
+F | The axis lower body centre appears at the seventh week | At the fifth month. (Anki)
+
+# Facet joints | Concerning facet innervation (Anki deck): | 1
+T | Each facet receives nerves from its level and the level above | (Anki)
+F | L5/S1 facet is supplied by S1 and L5 | By L4 and L5 medial branches. (Anki)
+T | Sacral costal elements begin ossifying at 6 months fetal | (Anki)
+T | The transverse cervical artery also supplies cervical extensors | (Anki)
