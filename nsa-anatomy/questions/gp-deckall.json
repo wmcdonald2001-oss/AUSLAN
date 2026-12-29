@@ -1306,6 +1306,731 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Skin",
+   "y": 1,
+   "s": "Concerning skin and fascia (Anki deck):",
+   "o": [
+    [
+     "At flexure lines the epidermis is thinner and dermis thicker",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Flexure line skin is loosely attached",
+     0,
+     "Bound firmly to underlying structures. (Anki)"
+    ],
+    [
+     "The superficial fat layer is the panniculus adiposus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Palmaris brevis is a deep fascial muscle",
+     0,
+     "Panniculus carnosus remnant. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Panniculus",
+   "y": 1,
+   "s": "Concerning panniculus carnosus (Anki deck):",
+   "o": [
+    [
+     "It includes dartos and corrugator cutis ani",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It connects skin only to other skin",
+     0,
+     "Skin to deep fascia or bone. (Anki)"
+    ],
+    [
+     "Platysma is a panniculus carnosus derivative",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Yellow fibrous tissue forms the patellar tendon",
+     0,
+     "Ligamenta flava and ossicle capsules. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cartilage",
+   "y": 1,
+   "s": "Concerning cartilage (Anki deck):",
+   "o": [
+    [
+     "Only fibrocartilage has a blood supply",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Elastic cartilage forms menisci",
+     0,
+     "Epiglottis and pinna. (Anki)"
+    ],
+    [
+     "Hyaline forms epiphyseal plates",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Synovial sheath visceral layer adheres to surrounding tissue",
+     0,
+     "To tendon; parietal to surroundings. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Muscle",
+   "y": 1,
+   "s": "Concerning muscle types (Anki deck):",
+   "o": [
+    [
+     "Smooth muscle gap junctions mean many fibres lack direct innervation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cardiac cells are long unbranched",
+     0,
+     "Broad, short, branching. (Anki)"
+    ],
+    [
+     "Gamma motor neurons supply intrafusal fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "A nerve piercing a muscle never supplies it",
+     0,
+     "It does supply it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Bone",
+   "y": 1,
+   "s": "Concerning bone (Anki deck):",
+   "o": [
+    [
+     "Volkmann's canals join Haversian canals at right angles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Endosteum lines outer surfaces",
+     0,
+     "Inner surfaces. (Anki)"
+    ],
+    [
+     "Membrane ossification has no cartilage precursor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Secondary cartilage is found in the femoral head",
+     0,
+     "Mandibular head and clavicle ends. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Joints",
+   "y": 1,
+   "s": "Concerning joint types (Anki deck):",
+   "o": [
+    [
+     "Skull sutures are fibrous joints",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Symphysis bones lack hyaline cover",
+     0,
+     "Covered with hyaline, united by fibrocartilage. (Anki)"
+    ],
+    [
+     "A muscle's nerve supplies the joint and overlying skin (Hilton)",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Synovial bone ends are fibrocartilage-covered",
+     0,
+     "Hyaline. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vessels",
+   "y": 1,
+   "s": "Concerning arteries (Anki deck):",
+   "o": [
+    [
+     "A cut anastomotic vessel spurts from both ends",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Capillaries have three tunics",
+     0,
+     "Single endothelial layer. (Anki)"
+    ],
+    [
+     "Tunica media is circular smooth muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "An end-artery anastomoses freely",
+     0,
+     "It doesn't. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nerve fibres",
+   "y": 1,
+   "s": "Concerning classification (Anki deck):",
+   "o": [
+    [
+     "Erlanger–Gasser group A is heavily myelinated",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Group C is moderately myelinated",
+     0,
+     "Unmyelinated; B moderate. (Anki)"
+    ],
+    [
+     "Ia endings are annulospiral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Type II endings are annulospiral",
+     0,
+     "Flowerspray. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal nerves",
+   "y": 1,
+   "s": "Concerning spinal nerves (Anki deck):",
+   "o": [
+    [
+     "There are 31 pairs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are 7 cervical pairs",
+     0,
+     "8. (Anki)"
+    ],
+    [
+     "Some pain afferents enter by the anterior root",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal nerve proper is 2 cm long",
+     0,
+     "1–2 mm. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nerve sheaths",
+   "y": 1,
+   "s": "Concerning connective tissue (Anki deck):",
+   "o": [
+    [
+     "Epineurium binds fascicles into a nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Perineurium surrounds each fibre",
+     0,
+     "Fascicles; endoneurium each fibre. (Anki)"
+    ],
+    [
+     "Nervi nervorum supply large nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nerves cannot be displaced from vessels",
+     0,
+     "Longitudinal anastomoses allow wide displacement. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Motor pools",
+   "y": 1,
+   "s": "Concerning segmental pools (Anki deck):",
+   "o": [
+    [
+     "Pools for different muscles overlap",
+     1,
+     "(Anki)"
+    ],
+    [
+     "III and VI nuclei supply one muscle each",
+     0,
+     "IV and VI. (Anki)"
+    ],
+    [
+     "Cutaneous nerves carry no proprioception",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Segmental artery lies nearer skin than nerve",
+     0,
+     "Nerve always nearer. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior rami",
+   "y": 1,
+   "s": "Concerning posterior rami (Anki deck):",
+   "o": [
+    [
+     "They supply erector spinae, transversospinalis and levatores",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Their skin territory reaches posterior axillary lines",
+     0,
+     "It doesn't. (Anki)"
+    ],
+    [
+     "Medial branches supply skin above T6",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Collateral branches carry cutaneous fibres",
+     0,
+     "Motor only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sympathetics",
+   "y": 1,
+   "s": "Concerning effects (Anki deck):",
+   "o": [
+    [
+     "Sympathetics are sudomotor and pilomotor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower six intercostals supply diaphragm",
+     0,
+     "Anterior abdominal wall. (Anki)"
+    ],
+    [
+     "Limb buds grow from lateral strip",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior divisions supply flexors",
+     0,
+     "Anterior divisions. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Limbs",
+   "y": 1,
+   "s": "Concerning migrating muscles (Anki deck):",
+   "o": [
+    [
+     "Most caudal root (T1, S2) is purely flexor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Brachioradialis is a flexor-origin muscle",
+     0,
+     "Extensor origin (lateral brachialis), radial. (Anki)"
+    ],
+    [
+     "Short head of biceps femoris is peroneal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Fetal ulnar nerve was extensor",
+     0,
+     "Flexor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dermatomes",
+   "y": 1,
+   "s": "Concerning axial lines (Anki deck):",
+   "o": [
+    [
+     "No overlap across axial lines",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Upper limb ventral axial line starts at xiphisternum",
+     0,
+     "Sternal angle, second cartilage. (Anki)"
+    ],
+    [
+     "Root of penis is L1",
+     1,
+     "Rest and scrotum S2/3. (Anki)"
+    ],
+    [
+     "Posterior scrotum anaesthesia needs only L1",
+     0,
+     "Needs S3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dermatomes",
+   "y": 1,
+   "s": "Concerning levels (Anki deck):",
+   "o": [
+    [
+     "C5 is tip of shoulder",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 is lateral forearm and thumb",
+     0,
+     "C6. (Anki)"
+    ],
+    [
+     "S1 is lateral foot and sole",
+     1,
+     "(Anki)"
+    ],
+    [
+     "S4 is the sitting area",
+     0,
+     "S3; S4 perianal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Myotomes",
+   "y": 1,
+   "s": "Concerning segmental rules (Anki deck):",
+   "o": [
+    [
+     "Hip adduction is L2/3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hip abduction is L2/3",
+     0,
+     "L4/5. (Anki)"
+    ],
+    [
+     "Gluteus maximus is L5/S1/S2",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Distal joints have higher segments",
+     0,
+     "Lower centres. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Myotomes",
+   "y": 1,
+   "s": "Concerning key muscles (Anki deck):",
+   "o": [
+    [
+     "C8 is FDP and ED",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L2 is quadriceps and knee jerk",
+     0,
+     "L3; L2 psoas. (Anki)"
+    ],
+    [
+     "S2 is small foot muscles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L1 supplies psoas",
+     0,
+     "Lowest IO and transversus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Reflexes",
+   "y": 1,
+   "s": "Concerning reflexes (Anki deck):",
+   "o": [
+    [
+     "Extensor plantar is normal under one year",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Abdominal reflexes are brisk in UMN lesions",
+     0,
+     "Absent. (Anki)"
+    ],
+    [
+     "Beevor's sign: umbilicus moves up",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anal wink depends on L5",
+     0,
+     "Sacral, mainly S3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ANS",
+   "y": 1,
+   "s": "Concerning outflow (Anki deck):",
+   "o": [
+    [
+     "Sympathetic outflow is T1–L2",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetic terminal ganglia are paravertebral",
+     0,
+     "In viscera walls or head ganglia. (Anki)"
+    ],
+    [
+     "Some preganglionics go to the suprarenal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior cervical ganglion is C5–6",
+     0,
+     "C1–4; middle C5–6. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ANS",
+   "y": 1,
+   "s": "Concerning rami (Anki deck):",
+   "o": [
+    [
+     "Grey rami carry postganglionic fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Every ganglion gets a white ramus",
+     0,
+     "Only T1–L2. (Anki)"
+    ],
+    [
+     "Lumbar splanchnics reach superior hypogastric plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Limb sympathetics run long distances along arteries",
+     0,
+     "They don't. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Embryo",
+   "y": 1,
+   "s": "Concerning embryo (Anki deck):",
+   "o": [
+    [
+     "'Embryo' covers first 8 weeks",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Notochord grows from endoderm",
+     0,
+     "From ectoderm. (Anki)"
+    ],
+    [
+     "Neural crest forms Schwann cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral plate mesoderm becomes somites",
+     0,
+     "Paraxial does; lateral plate unsegmented. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Arches",
+   "y": 1,
+   "s": "Concerning first arch (Anki deck):",
+   "o": [
+    [
+     "Lingula is a Meckel's remnant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mandible forms from Meckel's",
+     0,
+     "Membrane bone. (Anki)"
+    ],
+    [
+     "Chorda tympani is pretrematic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stapedial artery is fourth arch",
+     0,
+     "First (second arch dorsal). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pouches",
+   "y": 1,
+   "s": "Concerning pouches (Anki deck):",
+   "o": [
+    [
+     "First pouch is the only one with ectoderm–endoderm apposed",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Fourth arch gives the ICA",
+     0,
+     "Third; fourth aortic arch. (Anki)"
+    ],
+    [
+     "Fifth pouch forms parafollicular cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Second pouch forms auditory tube",
+     0,
+     "First; second tonsil. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Skull",
+   "y": 1,
+   "s": "Concerning fetal skull (Anki deck):",
+   "o": [
+    [
+     "Newborn vault is large relative to face",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Newborn mastoid covers VII",
+     0,
+     "Not developed. (Anki)"
+    ],
+    [
+     "Tegmen tympani is incomplete at birth",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Aberrant right subclavian incidence is 10%",
+     0,
+     "1–2%. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

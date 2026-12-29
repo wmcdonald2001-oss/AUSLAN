@@ -1,0 +1,150 @@
+## gp
+# Skin | Concerning skin and fascia (Anki deck): | 1
+T | At flexure lines the epidermis is thinner and dermis thicker | (Anki)
+F | Flexure line skin is loosely attached | Bound firmly to underlying structures. (Anki)
+T | The superficial fat layer is the panniculus adiposus | (Anki)
+F | Palmaris brevis is a deep fascial muscle | Panniculus carnosus remnant. (Anki)
+
+# Panniculus | Concerning panniculus carnosus (Anki deck): | 1
+T | It includes dartos and corrugator cutis ani | (Anki)
+F | It connects skin only to other skin | Skin to deep fascia or bone. (Anki)
+T | Platysma is a panniculus carnosus derivative | (Anki)
+F | Yellow fibrous tissue forms the patellar tendon | Ligamenta flava and ossicle capsules. (Anki)
+
+# Cartilage | Concerning cartilage (Anki deck): | 1
+T | Only fibrocartilage has a blood supply | (Anki)
+F | Elastic cartilage forms menisci | Epiglottis and pinna. (Anki)
+T | Hyaline forms epiphyseal plates | (Anki)
+F | Synovial sheath visceral layer adheres to surrounding tissue | To tendon; parietal to surroundings. (Anki)
+
+# Muscle | Concerning muscle types (Anki deck): | 1
+T | Smooth muscle gap junctions mean many fibres lack direct innervation | (Anki)
+F | Cardiac cells are long unbranched | Broad, short, branching. (Anki)
+T | Gamma motor neurons supply intrafusal fibres | (Anki)
+F | A nerve piercing a muscle never supplies it | It does supply it. (Anki)
+
+# Bone | Concerning bone (Anki deck): | 1
+T | Volkmann's canals join Haversian canals at right angles | (Anki)
+F | Endosteum lines outer surfaces | Inner surfaces. (Anki)
+T | Membrane ossification has no cartilage precursor | (Anki)
+F | Secondary cartilage is found in the femoral head | Mandibular head and clavicle ends. (Anki)
+
+# Joints | Concerning joint types (Anki deck): | 1
+T | Skull sutures are fibrous joints | (Anki)
+F | Symphysis bones lack hyaline cover | Covered with hyaline, united by fibrocartilage. (Anki)
+T | A muscle's nerve supplies the joint and overlying skin (Hilton) | (Anki)
+F | Synovial bone ends are fibrocartilage-covered | Hyaline. (Anki)
+
+# Vessels | Concerning arteries (Anki deck): | 1
+T | A cut anastomotic vessel spurts from both ends | (Anki)
+F | Capillaries have three tunics | Single endothelial layer. (Anki)
+T | Tunica media is circular smooth muscle | (Anki)
+F | An end-artery anastomoses freely | It doesn't. (Anki)
+
+# Nerve fibres | Concerning classification (Anki deck): | 1
+T | Erlanger–Gasser group A is heavily myelinated | (Anki)
+F | Group C is moderately myelinated | Unmyelinated; B moderate. (Anki)
+T | Ia endings are annulospiral | (Anki)
+F | Type II endings are annulospiral | Flowerspray. (Anki)
+
+# Spinal nerves | Concerning spinal nerves (Anki deck): | 1
+T | There are 31 pairs | (Anki)
+F | There are 7 cervical pairs | 8. (Anki)
+T | Some pain afferents enter by the anterior root | (Anki)
+F | Spinal nerve proper is 2 cm long | 1–2 mm. (Anki)
+
+# Nerve sheaths | Concerning connective tissue (Anki deck): | 1
+T | Epineurium binds fascicles into a nerve | (Anki)
+F | Perineurium surrounds each fibre | Fascicles; endoneurium each fibre. (Anki)
+T | Nervi nervorum supply large nerves | (Anki)
+F | Nerves cannot be displaced from vessels | Longitudinal anastomoses allow wide displacement. (Anki)
+
+# Motor pools | Concerning segmental pools (Anki deck): | 1
+T | Pools for different muscles overlap | (Anki)
+F | III and VI nuclei supply one muscle each | IV and VI. (Anki)
+T | Cutaneous nerves carry no proprioception | (Anki)
+F | Segmental artery lies nearer skin than nerve | Nerve always nearer. (Anki)
+
+# Posterior rami | Concerning posterior rami (Anki deck): | 1
+T | They supply erector spinae, transversospinalis and levatores | (Anki)
+F | Their skin territory reaches posterior axillary lines | It doesn't. (Anki)
+T | Medial branches supply skin above T6 | (Anki)
+F | Collateral branches carry cutaneous fibres | Motor only. (Anki)
+
+# Sympathetics | Concerning effects (Anki deck): | 1
+T | Sympathetics are sudomotor and pilomotor | (Anki)
+F | Lower six intercostals supply diaphragm | Anterior abdominal wall. (Anki)
+T | Limb buds grow from lateral strip | (Anki)
+F | Posterior divisions supply flexors | Anterior divisions. (Anki)
+
+# Limbs | Concerning migrating muscles (Anki deck): | 1
+T | Most caudal root (T1, S2) is purely flexor | (Anki)
+F | Brachioradialis is a flexor-origin muscle | Extensor origin (lateral brachialis), radial. (Anki)
+T | Short head of biceps femoris is peroneal | (Anki)
+F | Fetal ulnar nerve was extensor | Flexor. (Anki)
+
+# Dermatomes | Concerning axial lines (Anki deck): | 1
+T | No overlap across axial lines | (Anki)
+F | Upper limb ventral axial line starts at xiphisternum | Sternal angle, second cartilage. (Anki)
+T | Root of penis is L1 | Rest and scrotum S2/3. (Anki)
+F | Posterior scrotum anaesthesia needs only L1 | Needs S3. (Anki)
+
+# Dermatomes | Concerning levels (Anki deck): | 1
+T | C5 is tip of shoulder | (Anki)
+F | C7 is lateral forearm and thumb | C6. (Anki)
+T | S1 is lateral foot and sole | (Anki)
+F | S4 is the sitting area | S3; S4 perianal. (Anki)
+
+# Myotomes | Concerning segmental rules (Anki deck): | 1
+T | Hip adduction is L2/3 | (Anki)
+F | Hip abduction is L2/3 | L4/5. (Anki)
+T | Gluteus maximus is L5/S1/S2 | (Anki)
+F | Distal joints have higher segments | Lower centres. (Anki)
+
+# Myotomes | Concerning key muscles (Anki deck): | 1
+T | C8 is FDP and ED | (Anki)
+F | L2 is quadriceps and knee jerk | L3; L2 psoas. (Anki)
+T | S2 is small foot muscles | (Anki)
+F | L1 supplies psoas | Lowest IO and transversus. (Anki)
+
+# Reflexes | Concerning reflexes (Anki deck): | 1
+T | Extensor plantar is normal under one year | (Anki)
+F | Abdominal reflexes are brisk in UMN lesions | Absent. (Anki)
+T | Beevor's sign: umbilicus moves up | (Anki)
+F | Anal wink depends on L5 | Sacral, mainly S3. (Anki)
+
+# ANS | Concerning outflow (Anki deck): | 1
+T | Sympathetic outflow is T1–L2 | (Anki)
+F | Parasympathetic terminal ganglia are paravertebral | In viscera walls or head ganglia. (Anki)
+T | Some preganglionics go to the suprarenal | (Anki)
+F | Superior cervical ganglion is C5–6 | C1–4; middle C5–6. (Anki)
+
+# ANS | Concerning rami (Anki deck): | 1
+T | Grey rami carry postganglionic fibres | (Anki)
+F | Every ganglion gets a white ramus | Only T1–L2. (Anki)
+T | Lumbar splanchnics reach superior hypogastric plexus | (Anki)
+F | Limb sympathetics run long distances along arteries | They don't. (Anki)
+
+# Embryo | Concerning embryo (Anki deck): | 1
+T | 'Embryo' covers first 8 weeks | (Anki)
+F | Notochord grows from endoderm | From ectoderm. (Anki)
+T | Neural crest forms Schwann cells | (Anki)
+F | Lateral plate mesoderm becomes somites | Paraxial does; lateral plate unsegmented. (Anki)
+
+# Arches | Concerning first arch (Anki deck): | 1
+T | Lingula is a Meckel's remnant | (Anki)
+F | The mandible forms from Meckel's | Membrane bone. (Anki)
+T | Chorda tympani is pretrematic | (Anki)
+F | Stapedial artery is fourth arch | First (second arch dorsal). (Anki)
+
+# Pouches | Concerning pouches (Anki deck): | 1
+T | First pouch is the only one with ectoderm–endoderm apposed | (Anki)
+F | Fourth arch gives the ICA | Third; fourth aortic arch. (Anki)
+T | Fifth pouch forms parafollicular cells | (Anki)
+F | Second pouch forms auditory tube | First; second tonsil. (Anki)
+
+# Skull | Concerning fetal skull (Anki deck): | 1
+T | Newborn vault is large relative to face | (Anki)
+F | Newborn mastoid covers VII | Not developed. (Anki)
+T | Tegmen tympani is incomplete at birth | (Anki)
+F | Aberrant right subclavian incidence is 10% | 1–2%. (Anki)
