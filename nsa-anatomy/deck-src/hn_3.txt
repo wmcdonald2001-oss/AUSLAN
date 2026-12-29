@@ -1,0 +1,204 @@
+## hn
+# Orbit | Concerning the orbit and lids (Anki deck): | 1
+T | The lacrimal sac fossa lies between the two lacrimal crests | (Anki)
+F | The SOF lies between the floor and lateral wall | Between roof and lateral wall (greater and lesser wings). (Anki)
+T | The lower lid is supplied by the infraorbital nerve | (Anki)
+F | Lacrimal secretomotor fibres relay in the ciliary ganglion | In the pterygopalatine ganglion, via the greater petrosal. (Anki)
+
+# Extraocular muscles | Concerning extraocular muscles (Anki deck): | 1
+T | Orbitalis bridges the inferior orbital fissure | (Anki)
+F | LPS arises from the greater wing of the sphenoid | From the undersurface of the lesser wing. (Anki)
+T | Superior rectus inserts in front of the coronal equator | (Anki)
+F | Superior oblique inserts in front of the equator | Behind it, posterosuperiorly. (Anki)
+
+# Extraocular muscles | Concerning muscle origins (Anki deck): | 1
+T | Lateral rectus has a C-shaped origin across the SOF | (Anki)
+F | Inferior oblique arises from the tendinous ring | From the orbital floor beneath the trochlea. (Anki)
+T | Superior oblique arises above and medial to the ring | (Anki)
+F | Recti nerves enter about two-thirds along the orbit | One-third of the way. (Anki)
+
+# Orbital nerves | Concerning the orbital nerves (Anki deck): | 1
+T | Lacrimal, frontal and trochlear stay outside the muscle cone | (Anki)
+F | The nasociliary nerve lies outside the cone | Inside, with III divisions and VI. (Anki)
+T | The frontal nerve runs forward above LPS | (Anki)
+F | The infraorbital nerve gives branches within the orbit | It gives none in the orbit. (Anki)
+
+# Orbital nerves | Concerning V2 in the orbit (Anki deck): | 1
+T | V2 deviates laterally in the inferior orbital fissure for 1 cm | (Anki)
+F | The zygomatic nerve runs below V2 in the fissure | It runs above V2. (Anki)
+T | The zygomatic nerve carries secretomotor fibres to the lacrimal nerve | (Anki)
+F | The posterior superior alveolar comes from the infraorbital nerve | Middle and anterior do; posterior arises in the fossa. (Anki)
+
+# Optic nerve | Concerning the optic nerve in the orbit (Anki deck): | 1
+T | The ophthalmic artery crosses it from lateral to medial | (Anki)
+F | The ciliary ganglion lies medial to the optic nerve | Lateral, a third of the way to the eye. (Anki)
+T | The optic tract is supplied by anterior choroidal and PCom | (Anki)
+F | The nasociliary nerve crosses the optic nerve in front of the ophthalmic artery | Just behind it. (Anki)
+
+# Nasociliary nerve | Concerning the nasociliary nerve (Anki deck): | 1
+T | It is the third branch of V1 | (Anki)
+F | The infratrochlear nerve passes above the trochlea | Just below it. (Anki)
+T | Long ciliary nerves pierce the sclera medial to the short ciliary | (Anki)
+F | It becomes the posterior ethmoidal nerve | It becomes the anterior ethmoidal. (Anki)
+
+# Ciliary ganglion | Concerning the ciliary ganglion (Anki deck): | 1
+T | Its parasympathetic root comes from the nerve to inferior oblique | (Anki)
+F | Its sympathetic root comes from the superior cervical ganglion directly | From the cavernous plexus. (Anki)
+T | Its sensory root is from the nasociliary | (Anki)
+F | The superior division of III supplies inferior oblique | The inferior division does. (Anki)
+
+# Ophthalmic artery | Concerning the ophthalmic artery (Anki deck): | 1
+T | It emerges from the cavernous sinus roof | (Anki)
+F | In the canal the optic nerve lies below the artery | The nerve joins it from above. (Anki)
+T | The central artery of the retina is an end-artery | (Anki)
+F | Central retinal and posterior ciliary arteries anastomose freely | There is no anastomosis. (Anki)
+
+# Orbital veins | Concerning orbital veins (Anki deck): | 1
+T | The superior ophthalmic vein begins above the medial palpebral ligament | (Anki)
+F | The inferior ophthalmic vein runs outside the cone | Within the cone. (Anki)
+T | Medial, superior and inferior recti turn the eye in | (Anki)
+F | Superior oblique turns the eye in | The obliques and lateral rectus turn it out. (Anki)
+
+# Eye movements | Concerning gaze and nystagmus (Anki deck): | 1
+T | Looking left uses left lateral and right medial rectus | (Anki)
+F | Nystagmus is named for the slow phase | For the quick movement. (Anki)
+T | Nystagmus can be induced by warm or cool water in the EAM | (Anki)
+F | The corneal reflex is tested on the conjunctiva | On the cornea; the conjunctiva is a different supply. (Anki)
+
+# Eyeball | Concerning the coats of the eye (Anki deck): | 1
+T | The vascular coat is choroid, ciliary body and iris | (Anki)
+F | The retina develops from the lens placode | From the optic vesicle of the brain. (Anki)
+T | The pectinate ligament is at the iridocorneal angle | (Anki)
+F | The outer optic cup layer forms the neural retina | The outer forms pigment cells. (Anki)
+
+# Light reflex | Concerning the light reflex (Anki deck): | 1
+T | Fibres bypass the LGB via the superior brachium | (Anki)
+F | Each pretectal nucleus projects only to the ipsilateral Edinger–Westphal | To both sides. (Anki)
+T | Pupillary fibres lie on the dorsal surface of III | (Anki)
+F | Short ciliary nerves carry sympathetics to sphincter pupillae | They carry parasympathetics. (Anki)
+
+# Near reflex | Concerning accommodation (Anki deck): | 1
+T | The near reflex is convergence, accommodation and miosis | (Anki)
+F | It relays through the pretectal nucleus | It bypasses it, explaining Argyll Robertson pupils. (Anki)
+T | It runs from visual cortex to the frontal eye field | (Anki)
+F | The frontal eye field lies in the superior frontal gyrus | In the middle frontal gyrus. (Anki)
+
+# Sympathetic to eye | Concerning ocular sympathetics (Anki deck): | 1
+T | Central fibres arise in the posterolateral hypothalamus | (Anki)
+F | Preganglionics synapse in the stellate ganglion | In the superior cervical ganglion. (Anki)
+T | Postganglionics reach the eye via long ciliary nerves | (Anki)
+F | The lateral horn relay is at T4 | At T1. (Anki)
+
+# External ear | Concerning the external ear (Anki deck): | 1
+T | The EAM is 3 cm long | (Anki)
+F | The auricle is hyaline cartilage | Yellow elastic. (Anki)
+T | TMJ is supplied by auriculotemporal and nerve to masseter | Hilton's law. (Anki)
+F | The great auricular supplies the upper lateral auricle | Lower lateral and cranial surface; auriculotemporal the upper. (Anki)
+
+# Middle ear | Concerning the middle ear (Anki deck): | 1
+T | It comes from the second pharyngeal pouch | (Anki)
+F | The tegmen tympani forms the floor | The roof. (Anki)
+T | The tympanic membrane is about 1 cm and lies at 55° | (Anki)
+F | Chorda tympani crosses lateral to the malleus neck | Medial to the neck. (Anki)
+
+# Ossicles | Concerning the ossicles (Anki deck): | 1
+T | Malleus and incus come from first arch cartilage | (Anki)
+F | Stapedius is a first-arch muscle | Second arch; tensor tympani first. (Anki)
+T | The anterior malleolar ligament passes to the sphenoid spine | (Anki)
+F | Tensor tympani arises from the pyramid | From the upper semicanal; stapedius from the pyramid. (Anki)
+
+# Tympanic plexus | Concerning the tympanic plexus (Anki deck): | 1
+T | It is formed mainly by Jacobson's nerve | (Anki)
+F | Jacobson's cell bodies are in the geniculate ganglion | In the IX ganglia. (Anki)
+T | The lesser petrosal emerges lateral to the greater petrosal | (Anki)
+F | VII runs within the middle ear cavity | It passes through bone, not the cavity. (Anki)
+
+# Chorda tympani | Concerning the chorda tympani (Anki deck): | 1
+T | Taste cell bodies lie in the geniculate ganglion | (Anki)
+F | It runs over the pars tensa | Over the pars flaccida. (Anki)
+T | It joins the lingual 2 cm below the skull base | (Anki)
+F | It grooves the lateral side of the sphenoid spine | The medial side. (Anki)
+
+# Auditory tube | Concerning the tube and antrum (Anki deck): | 1
+T | The tube is over 3 cm long, sloping anteromedially | (Anki)
+F | The bony part is longer than the cartilaginous | Cartilaginous over 2 cm; bony shorter. (Anki)
+T | The antrum lies 15 mm deep to the suprameatal triangle | (Anki)
+F | The aditus is about 1 mm in diameter | About 1 cm. (Anki)
+
+# Inner ear | Concerning the labyrinth (Anki deck): | 1
+T | Perilymph and endolymph do not communicate | (Anki)
+F | Scala vestibuli is on the basal side | Apical; scala tympani basal. (Anki)
+T | The scalae communicate at the helicotrema | (Anki)
+F | The cochlea lies posterior to the vestibule | Anterior. (Anki)
+
+# Inner ear | Concerning semicircular canals (Anki deck): | 1
+T | There are five canal openings into the vestibule | (Anki)
+F | The lateral canal is exactly horizontal | 30° off; horizontal with the head nodded 30°. (Anki)
+T | The anterior and posterior canals share a crus | (Anki)
+F | The posterior canal nerve runs through the superior division | Through the foramen singulare. (Anki)
+
+# Inner ear | Concerning the membranous labyrinth (Anki deck): | 1
+T | The endolymphatic sac lies under posterior fossa dura | (Anki)
+F | Otoliths are calcium phosphate | Calcium carbonate. (Anki)
+T | The labyrinthine artery is usually from AICA | (Anki)
+F | The cochlear vein joins the superior petrosal sinus | The inferior; vestibular the superior. (Anki)
+
+# Vertebral canal | Concerning the vertebral canal (Anki deck): | 1
+T | The cord is narrower than the dura, and dura narrower than canal | (Anki)
+F | Basivertebral veins drain yellow marrow | Red marrow. (Anki)
+T | The internal vertebral plexus bypasses the diaphragm | (Anki)
+F | The internal vertebral veins have valves | No valves. (Anki)
+
+# Spinal meninges | Concerning the spinal dura (Anki deck): | 1
+T | It is attached firmly at the axis body | (Anki)
+F | The spinal dura ends at L2 | At S2. (Anki)
+T | Root sleeves stabilise the theca | (Anki)
+F | The spinal dura is the outer cranial layer | It is the inner layer. (Anki)
+
+# Spinal meninges | Concerning the pia (Anki deck): | 1
+T | The filum terminale is not part of the cauda | (Anki)
+F | The lowest denticulation is at T12 | The root of L1 lies at it. (Anki)
+T | The filum pierces the theca at S2 | (Anki)
+F | The denticulate ligament is attached only at intervals to the cord | Unbroken on the cord; toothed to dura. (Anki)
+
+# Spinal meninges | Concerning the subarachnoid space (Anki deck): | 1
+T | It holds about half the CSF | (Anki)
+F | Lumbar puncture is at L1–2 | At L3–4 or L4–5. (Anki)
+T | Epidural anaesthesia does not penetrate the dura | (Anki)
+F | The posterior median arachnoid septum is complete | Incomplete. (Anki)
+
+# Internal capsule | Concerning capsule fibres (Anki deck): | 1
+T | The retrolentiform part contains the optic radiation | (Anki)
+F | The auditory radiation is retrolentiform | Sublentiform. (Anki)
+T | The auditory area is in the superior temporal gyrus | (Anki)
+F | Thalamocortical fibres lie in the anterior limb only | They lie in the posterior limb beside corticospinal. (Anki)
+
+# Third ventricle | Concerning the third ventricle floor (Anki deck): | 1
+T | The infundibulum is hollow and the stalk solid | (Anki)
+F | Mamillary bodies indent the ventricle | They make no mark inside. (Anki)
+T | The anterior commissure is archaeopallial | (Anki)
+F | The supraoptic recess lies above the lamina terminalis | Between lamina and chiasma. (Anki)
+
+# ICA | Concerning the ICA in the neck (Anki deck): | 1
+T | The ICA is lateral to the ECA at its origin | (Anki)
+F | Carotid body glomus cells contain serotonin | Dopamine. (Anki)
+T | The superior laryngeal nerve crosses behind the ICA | (Anki)
+F | The ICA gives branches in the neck | None. (Anki)
+
+# IJV | Concerning the IJV (Anki deck): | 1
+T | The inferior petrosal sinus is its first tributary | (Anki)
+F | The thoracic duct crosses behind the right IJV | Behind the left at C7. (Anki)
+T | Its surface marking is ear lobule to sternal end of clavicle | (Anki)
+F | At 45° the JVP should be visible high in the neck | Just above the clavicle. (Anki)
+
+# Fissures | Concerning skull base fissures (Anki deck): | 1
+T | The tegmen splits the squamotympanic fissure | (Anki)
+F | Chorda tympani uses the petrosquamous fissure | The petrotympanic; meningeal V3 the petrosquamous. (Anki)
+T | The four cutaneous cervical plexus branches pierce the prevertebral fascia | (Anki)
+F | Auriculotemporal nerve passes lateral to the mandible neck | Between sphenomandibular ligament and neck. (Anki)
+
+# Vertebral ossification | Concerning ossification (Anki deck): | 1
+T | Neurocentral junctions fuse between 2 and 7 years | (Anki)
+F | Dens tip appears at 12 years | Appears at 3, fuses at 12. (Anki)
+T | The two neural arches fuse by 2 years | (Anki)
+T | Greater petrosal fibres carry taste and secretomotor to the palate | (Anki)

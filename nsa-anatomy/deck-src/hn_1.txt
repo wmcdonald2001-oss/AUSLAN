@@ -1,0 +1,162 @@
+## hn
+# Ear | Concerning the facial nerve and cochlea (Anki deck): | 1
+T | VII runs in the medial then posterior wall of the middle ear | (Anki)
+F | The pterygopalatine ganglion supplies the parotid | Its five territories: septum, lateral wall, sinuses, palates, nasopharynx. (Anki)
+T | The spiral ganglion is the counterpart of a posterior root ganglion | (Anki)
+F | The trapezoid body's output is the medial lemniscus | The lateral lemniscus. (Anki)
+
+# Vestibular nerve | Concerning vestibular divisions (Anki deck): | 1
+T | The superior vestibular division serves utricle, anterior and lateral ducts | (Anki)
+F | The posteroinferior fundus quadrant carries the utricular nerve | The lower division from the saccule. (Anki)
+T | The foramen singulare nerve supplies the posterior ampulla | (Anki)
+F | IX supplies the second branchial arch | The third. (Anki)
+
+# Neck | Concerning neck levels and fascia (Anki deck): | 1
+T | The hard palate is at C1 | (Anki)
+F | The hyoid lies at C5 | At C3; cricoid at C6. (Anki)
+T | Mylohyoid separates mouth from neck | (Anki)
+F | The flexor muscles of the neck lie in front of the pretracheal fascia | They are covered by prevertebral fascia. (Anki)
+
+# Deep cervical fascia | Concerning the investing layer (Anki deck): | 1
+T | It splits around SCM, trapezius and the parotid | (Anki)
+F | It attaches to the medial third of the clavicle between SCM and trapezius | To the middle third. (Anki)
+T | It forms a sling for the inferior belly of omohyoid | (Anki)
+F | Posteriorly the investing layer attaches to the spinous processes only | To the ligamentum nuchae. (Anki)
+
+# Prevertebral fascia | Concerning the prevertebral fascia (Anki deck): | 1
+T | It extends down to T3 | Lower limit of longus colli. (Anki)
+F | The accessory nerve lies deep to the prevertebral fascia | It lies superficial to it. (Anki)
+T | It continues as the axillary sheath over the subclavian artery | (Anki)
+F | Its purpose is to bind the viscera to the vertebrae | A fixed basis on which viscera glide. (Anki)
+
+# Pretracheal fascia | Concerning pretracheal fascia and sheath (Anki deck): | 1
+T | The thyroid is attached between isthmus and tracheal rings 2–4 | (Anki)
+F | Pretracheal fascia lies superficial to the infrahyoid muscles | Beneath them. (Anki)
+T | The carotid sheath attaches to the carotid canal margins | (Anki)
+F | The prevertebral space lies in front of the prevertebral fascia | Behind it; the retropharyngeal space is in front. (Anki)
+
+# SCM | Concerning sternocleidomastoid (Anki deck): | 1
+T | SCM divides the neck into anterior and posterior triangles | (Anki)
+F | Cleidomastoid lies superficial to the other heads | It lies deep. (Anki)
+T | XI enters between cleidomastoid and the rest of SCM | (Anki)
+F | SCM is supplied by the facial and lingual arteries | By occipital and superior thyroid. (Anki)
+
+# SCM | Concerning SCM innervation (Anki deck): | 1
+T | SCM receives ipsilateral cortical innervation | Unlike any other muscle. (Anki)
+F | To turn the head left the left SCM contracts | The right SCM, from the right cortex. (Anki)
+T | SCM is the principal rotator of the lateral atlantoaxial joint | (Anki)
+F | XI fibres to SCM are mostly C5–6 | Mostly C2–3. (Anki)
+
+# Posterior triangle | Concerning the posterior triangle (Anki deck): | 1
+T | Its floor is the prevertebral fascia | (Anki)
+F | XI emerges from behind SCM with the cervical plexus branches | XI emerges from within SCM; plexus branches from behind. (Anki)
+T | Semispinalis capitis is the highest floor muscle | (Anki)
+F | XI emerges one-third of the way down SCM | About halfway down. (Anki)
+
+# Cervical plexus | Concerning the cervical plexus (Anki deck): | 1
+T | It receives a grey ramus from the superior cervical ganglion | (Anki)
+F | It lies on scalenus anterior | On scalenus medius, under prevertebral fascia. (Anki)
+T | C2 supplies SCM and the inferior root of the ansa | (Anki)
+F | The great auricular nerve is C3, 4 | C2, 3. (Anki)
+
+# Cervical plexus | Concerning cutaneous branches (Anki deck): | 1
+T | The lesser occipital nerve hooks around the accessory nerve | (Anki)
+F | The great auricular nerve passes horizontally across SCM | It passes vertically up over SCM. (Anki)
+T | The great auricular nerve may thicken in tuberculoid leprosy | (Anki)
+F | The transverse cervical nerve closely accompanies the transverse cervical artery | It is some distance from it. (Anki)
+
+# Cervical plexus | Concerning dermatomes (Anki deck): | 1
+T | The supraclavicular nerves are mostly C4 | (Anki)
+F | C1 supplies the back of the scalp | C1 has no cutaneous supply. (Anki)
+T | The third occipital nerve is C3 | (Anki)
+F | The supraclavicular nerves emerge at the anterior SCM border | At the posterior border. (Anki)
+
+# Suprahyoid muscles | Concerning suprahyoid muscles (Anki deck): | 1
+T | Geniohyoids lie deep to mylohyoids | (Anki)
+F | The posterior digastric arises lateral to the mastoid | From the digastric notch medially. (Anki)
+T | Stylohyoid inserts by two slips that embrace the digastric tendon | (Anki)
+F | The anterior digastric is supplied by VII | By the nerve to mylohyoid (V3). (Anki)
+
+# Suprahyoid muscles | Concerning mylohyoid and geniohyoid (Anki deck): | 1
+T | Mylohyoid arises along the mylohyoid line back to the third molar | (Anki)
+F | Geniohyoid arises from the superior genial tubercle | From the inferior genial spine. (Anki)
+T | Geniohyoid is supplied by C1 via XII | (Anki)
+F | Stylohyoid depresses the hyoid | It retracts and elevates it. (Anki)
+
+# Infrahyoid muscles | Concerning infrahyoid muscles (Anki deck): | 1
+T | Sternohyoid and omohyoid lie side by side | Thyrohyoid and sternothyroid deep. (Anki)
+F | Omohyoid inserts into the coracoid process | Into the transverse scapular ligament and upper scapular border. (Anki)
+T | Omohyoid becomes tendinous over the IJV | (Anki)
+F | Thyrohyoid lies superficial to sternohyoid | Under sternohyoid and omohyoid. (Anki)
+
+# Infrahyoid muscles | Concerning thyrohyoid and sternothyroid (Anki deck): | 1
+T | Thyrohyoid is supplied by C1 via XII | (Anki)
+F | Sternothyroid is supplied by C1 | By C2, 3. (Anki)
+T | Sternothyroid inserts on the manubrium and 1st costal cartilage | (Anki)
+F | Thyrohyoid and sternothyroid lie side by side | End to end. (Anki)
+
+# Thyroid | Concerning thyroid innervation and CCA (Anki deck): | 1
+T | Thyroid sympathetics run with its arteries | Superior and middle ganglia. (Anki)
+F | The right CCA arises from the arch | From the brachiocephalic behind the SC joint. (Anki)
+T | The carotid pulse is felt against the C6 tubercle | (Anki)
+F | The CCA gives several branches before bifurcating | None. (Anki)
+
+# Ansa cervicalis | Concerning the ansa (Anki deck): | 1
+T | The ansa lies on the front of the IJV | (Anki)
+F | The superior root is from C2–3 | It is C1 via XII; the inferior root is C2–3. (Anki)
+T | The inferior root spirals from behind the IJV | (Anki)
+F | The sympathetic trunk lies within the carotid sheath | Behind the artery outside the sheath. (Anki)
+
+# Platysma | Concerning platysma (Anki deck): | 1
+T | Platysma is part of the panniculus carnosus | (Anki)
+F | Platysma covers only the external jugular vein | It covers external and anterior jugular veins. (Anki)
+T | Platysma's apex attaches to the modiolus as risorius | (Anki)
+F | Platysma is supplied by the marginal mandibular branch | By the cervical branch of VII. (Anki)
+
+# Submandibular gland | Concerning the submandibular gland (Anki deck): | 1
+T | Superficial and deep parts meet round the posterior border of mylohyoid | (Anki)
+F | The facial artery grooves the medial surface | It grooves the lateral surface posteriorly. (Anki)
+T | The submandibular duct is 5 cm long | Same as the parotid duct. (Anki)
+F | In the deep part the lingual nerve lies below the gland | Above; duct and XII below. (Anki)
+
+# Submandibular gland | Concerning its innervation (Anki deck): | 1
+T | Preganglionic fibres come from the superior salivary nucleus | (Anki)
+F | Sympathetics reach it with the lingual artery | From the plexus around the facial artery. (Anki)
+T | The duct opens beside the frenulum | (Anki)
+F | The nerve to mylohyoid pierces the stylomandibular ligament | The sphenomandibular ligament. (Anki)
+
+# External carotid | Concerning the ECA (Anki deck): | 1
+T | It begins near the greater horn of the hyoid | (Anki)
+F | It begins lateral to the ICA | It begins medial, in front of the ICA. (Anki)
+T | The facial vein crosses it with XII between | (Anki)
+F | Low down the IJV lies medial to the ECA | Lateral at first, then posterior and deep. (Anki)
+
+# External carotid | Concerning ECA branches (Anki deck): | 1
+T | It gives six branches before the parotid | (Anki)
+F | The occipital artery arises from the front of the ECA | From behind; superior thyroid, lingual, facial in front. (Anki)
+T | The ascending pharyngeal is the medial branch | (Anki)
+F | The superior thyroid is the last anterior branch | It is the first. (Anki)
+
+# External carotid | Concerning ECA branches (Anki deck): | 1
+T | The lingual artery runs deep to hyoglossus | (Anki)
+F | XII hooks around the occipital artery from in front | From behind. (Anki)
+T | The upper SCM branch of the occipital artery guides to XI | (Anki)
+F | The posterior auricular runs deep to the styloid | Superficial to it. (Anki)
+
+# Carotid sinus | Concerning carotid sinus and body (Anki deck): | 1
+T | The carotid sinus is at the commencement of the ICA | (Anki)
+F | The carotid body lies in front of the bifurcation | Behind it. (Anki)
+T | ICA exposure involves ligating the facial vein | (Anki)
+F | The carotid body is a baroreceptor | It has chemoreceptors. (Anki)
+
+# IJV | Concerning the IJV (Anki deck): | 1
+T | IJV begins behind the ICA | (Anki)
+F | Low in the neck the IJV lies medial to the ICA | It moves lateral. (Anki)
+T | IX and XI curve away from each other between ICA and IJV | (Anki)
+F | The posterior auricular branch lies in the carotid triangle | All ECA branches except it. (Anki)
+
+# Neck triangles | Concerning triangles (Anki deck): | 1
+T | The carotid triangle lies between SCM, posterior digastric and superior omohyoid | (Anki)
+F | The digastric triangle contains the bifurcation | It contains the submandibular gland, facial vessels, XII and mylohyoid nerve. (Anki)
+T | The submental triangle is bounded by anterior digastric, hyoid and midline | (Anki)
+T | The anterior triangle has carotid, digastric, submental and muscular parts | (Anki)
