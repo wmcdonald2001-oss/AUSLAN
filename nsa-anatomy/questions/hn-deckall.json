@@ -2611,6 +2611,1340 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cochlea",
+   "y": 1,
+   "s": "Concerning the cochlear nerve (Anki deck):",
+   "o": [
+    [
+     "Cochlear nerve branches perforate the modiolus base spirally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The bipolar cell bodies lie at the apex of the modiolus",
+     0,
+     "At the base of the bony spiral lamina. (Anki)"
+    ],
+    [
+     "The spiral ganglion links the spiral organ to the cochlear nuclei",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial geniculate fibres run in the retrolentiform capsule",
+     0,
+     "In the sublentiform part. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Investing fascia",
+   "y": 1,
+   "s": "Concerning the investing layer (Anki deck):",
+   "o": [
+    [
+     "The suprasternal space contains the anterior jugular veins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superiorly it attaches to the inferior nuchal line",
+     0,
+     "Superior nuchal line, mandible and zygomatic arch. (Anki)"
+    ],
+    [
+     "Its deep parotid layer extends to the styloid",
+     1,
+     "Forming the stylomandibular ligament. (Anki)"
+    ],
+    [
+     "Inferiorly it attaches only to the clavicle",
+     0,
+     "To the pectoral girdle including scapular spine and acromion. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Prevertebral and pretracheal",
+   "y": 1,
+   "s": "Concerning neck fasciae (Anki deck):",
+   "o": [
+    [
+     "Prevertebral fascia fades out laterally over the scalenes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The third part of the subclavian lies in front of prevertebral fascia",
+     0,
+     "Behind it, with the flexor muscles. (Anki)"
+    ],
+    [
+     "Pretracheal fascia lies behind the brachiocephalic veins below",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The retropharyngeal space ends at T3",
+     0,
+     "It extends to the diaphragm; the prevertebral space ends at T3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pretracheal",
+   "y": 1,
+   "s": "Concerning pretracheal relations (Anki deck):",
+   "o": [
+    [
+     "Thymus and aberrant inferior parathyroids relate to it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The carotid sheath blends with the stylomandibular ligament",
+     0,
+     "With the tympanic plate and deep parotid fascia. (Anki)"
+    ],
+    [
+     "The carotid sheath attaches to the inferior tympanic border",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pretracheal fascia lies above the infrahyoid muscles",
+     0,
+     "Beneath them, limited to hyoid and thyroid oblique line. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "SCM",
+   "y": 1,
+   "s": "Concerning SCM attachments (Anki deck):",
+   "o": [
+    [
+     "Its sternal tendon attaches to the front of the manubrium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its clavicular head attaches to the lateral third",
+     0,
+     "The medial third. (Anki)"
+    ],
+    [
+     "Cleido-occipitalis is the posterior clavicular fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The investing fascia draws SCM backward",
+     0,
+     "Its hyoid attachment draws it forward in a convexity. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "SCM",
+   "y": 1,
+   "s": "Concerning SCM actions (Anki deck):",
+   "o": [
+    [
+     "One SCM contracting gives the wry neck position",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal XI fibres come from C5–8",
+     0,
+     "C1–6, mostly C2–3. (Anki)"
+    ],
+    [
+     "Both SCMs' action depends on prior head position",
+     1,
+     "(Anki)"
+    ],
+    [
+     "SCM rotation opposes contralateral cortex muscles",
+     0,
+     "It synergises with them. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior triangle",
+   "y": 1,
+   "s": "Concerning the posterior triangle (Anki deck):",
+   "o": [
+    [
+     "Scalenus anterior lies below medius in the floor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first digitation of serratus is above levator scapulae",
+     0,
+     "It is lowest in the floor. (Anki)"
+    ],
+    [
+     "The greater occipital nerve appears at its apex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The cervical plexus itself lies in the triangle",
+     0,
+     "Only its cutaneous branches; the plexus is behind SCM. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical plexus",
+   "y": 1,
+   "s": "Concerning plexus branches (Anki deck):",
+   "o": [
+    [
+     "It lies on the front of scalenus medius and behind the IJV",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C4 supplies the inferior root of the ansa",
+     0,
+     "C2 and C3. (Anki)"
+    ],
+    [
+     "C3 supplies SCM, trapezius and the phrenic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The accessory phrenic is from C3",
+     0,
+     "C5, 6 via nerve to subclavius. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical plexus",
+   "y": 1,
+   "s": "Concerning cutaneous branches (Anki deck):",
+   "o": [
+    [
+     "The lesser occipital supplies skin up to the superior nuchal line",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Great auricular supplies the superficial parotid fascia only",
+     0,
+     "It also supplies the deep layer. (Anki)"
+    ],
+    [
+     "Transverse cervical supplies the midline chin to sternum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The supraclavicular medial group stops at the clavicle",
+     0,
+     "It reaches the sternal angle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Neck muscles",
+   "y": 1,
+   "s": "Concerning hyoid muscles (Anki deck):",
+   "o": [
+    [
+     "Infrahyoid muscles lie in the rectus abdominis plane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stylohyoid holds the digastric tendon down",
+     0,
+     "Only a fascial sling does; stylohyoid splits around it. (Anki)"
+    ],
+    [
+     "The posterior digastric is supplied by VII",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stylohyoid arises low on the styloid",
+     0,
+     "High up near the skull base. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Neck muscles",
+   "y": 1,
+   "s": "Concerning mylohyoid and sternohyoid (Anki deck):",
+   "o": [
+    [
+     "The posterior quarter of mylohyoid inserts into the hyoid body",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Geniohyoid is visible superficially in the neck",
+     0,
+     "Hidden by mylohyoid. (Anki)"
+    ],
+    [
+     "Sternohyoid inserts behind the sternoclavicular joint",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Omohyoid arises from the hyoid greater horn",
+     0,
+     "From the lateral inferior hyoid border. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "CCA",
+   "y": 1,
+   "s": "Concerning the common carotid (Anki deck):",
+   "o": [
+    [
+     "The left CCA lies in front of the subclavian up to the SC joint",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ansa always forms a narrow Y",
+     0,
+     "It may be a wide loop or Y-shaped. (Anki)"
+    ],
+    [
+     "The superior root leaves XII below the posterior digastric",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ansa lies behind the carotid sheath",
+     0,
+     "Embedded in its anterior wall. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Submental",
+   "y": 1,
+   "s": "Concerning the floor of mouth (Anki deck):",
+   "o": [
+    [
+     "Nerve to mylohyoid runs between mylohyoid and anterior digastric",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The submental artery lies deep to mylohyoid",
+     0,
+     "Between mylohyoid and anterior digastric. (Anki)"
+    ],
+    [
+     "Platysma arises from fascia over anterior deltoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Platysma's proprioception is from the cervical branch of VII",
+     0,
+     "From the transverse cervical nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Platysma",
+   "y": 1,
+   "s": "Concerning platysma (Anki deck):",
+   "o": [
+    [
+     "The two muscles overlap beneath the chin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Platysma is separated above and joined below",
+     0,
+     "Separated below, converging above. (Anki)"
+    ],
+    [
+     "It raises cervical skin ridges in strenuous activity",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Platysma inserts only into the mandible",
+     0,
+     "Into the lower border of the mandible and lower lip. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Submandibular",
+   "y": 1,
+   "s": "Concerning gland relations (Anki deck):",
+   "o": [
+    [
+     "The superficial part has lateral, inferior and medial surfaces",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The marginal mandibular branch always crosses the gland",
+     0,
+     "Only if unusually low. (Anki)"
+    ],
+    [
+     "The duct runs between sublingual gland and geniohyoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The gland overlaps the back of the medial pterygoid insertion",
+     0,
+     "The front of it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ECA",
+   "y": 1,
+   "s": "Concerning ECA relations (Anki deck):",
+   "o": [
+    [
+     "It pierces the deep parotid fascia above stylohyoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ECA lies against the pharynx up to the skull base",
+     0,
+     "The ICA soon takes its place there. (Anki)"
+    ],
+    [
+     "Its surface marking ends in front of the tragus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "XII crosses the carotids deeply",
+     0,
+     "Superficially. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ECA branches",
+   "y": 1,
+   "s": "Concerning branches (Anki deck):",
+   "o": [
+    [
+     "The superior thyroid slopes down with its vein to the upper pole",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior laryngeal pierces the cricothyroid membrane",
+     0,
+     "Thyrohyoid membrane with internal laryngeal. (Anki)"
+    ],
+    [
+     "The lingual makes a short upward loop",
+     1,
+     "Crossed by XII. (Anki)"
+    ],
+    [
+     "The lingual artery gives the sublingual branch at the back of hyoglossus",
+     0,
+     "At the anterior border. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ECA branches",
+   "y": 1,
+   "s": "Concerning facial and occipital (Anki deck):",
+   "o": [
+    [
+     "The facial may arise from a linguofacial trunk",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The facial artery runs on the middle constrictor",
+     0,
+     "On the superior constrictor. (Anki)"
+    ],
+    [
+     "The lower SCM branch of the occipital holds XII down",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The posterior auricular may never arise in the parotid",
+     0,
+     "It sometimes does. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "IJV",
+   "y": 1,
+   "s": "Concerning IJV relations (Anki deck):",
+   "o": [
+    [
+     "XII emerges between ICA and IJV",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vessels lie on scalenus medius low down",
+     0,
+     "On scalenus anterior. (Anki)"
+    ],
+    [
+     "The middle thyroid vein is an IJV tributary",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The carotid triangle contains the posterior auricular",
+     0,
+     "It contains all ECA branches except it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Prevertebral",
+   "y": 1,
+   "s": "Concerning prevertebral muscles (Anki deck):",
+   "o": [
+    [
+     "Rectus capitis anterior is covered by prevertebral fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Longus capitis is a broad sheet",
+     0,
+     "It is ribbon-shaped. (Anki)"
+    ],
+    [
+     "Longus colli central fibres join C2–4 to C5–T3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C1 runs medial to the atlanto-occipital joint",
+     0,
+     "Lateral to it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical sympathetic",
+   "y": 1,
+   "s": "Concerning the cervical chain (Anki deck):",
+   "o": [
+    [
+     "The middle cervical ganglion is small and inconstant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The trunk lies lateral to the vertebral artery",
+     0,
+     "Medial to it. (Anki)"
+    ],
+    [
+     "The internal carotid plexus supplies dilator pupillae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior ganglion fibres reach the otic ganglion via the facial artery",
+     0,
+     "Via middle meningeal; submandibular via facial. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalenes",
+   "y": 1,
+   "s": "Concerning scalenus anterior (Anki deck):",
+   "o": [
+    [
+     "It arises from C3–6 anterior tubercles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalenus anterior is supplied by C1–3",
+     0,
+     "By C4–6. (Anki)"
+    ],
+    [
+     "The inferior ganglion lies behind the vertebral artery origin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Each cervical ganglion gives a cardiac branch",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Root of neck",
+   "y": 1,
+   "s": "Concerning scalenus anterior relations (Anki deck):",
+   "o": [
+    [
+     "The phrenic slides off the medial border of scalenus anterior",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The phrenic enters the mediastinum behind the vagus",
+     0,
+     "In front of the vagus. (Anki)"
+    ],
+    [
+     "The subclavian vein lies in front of scalenus anterior on the rib",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The thoracic duct enters the IJV alone",
+     0,
+     "The angle of confluence of subclavian and IJV. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Root of neck",
+   "y": 1,
+   "s": "Concerning the pyramidal space (Anki deck):",
+   "o": [
+    [
+     "The stellate ganglion lies in it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pyramidal space has a fascial roof",
+     0,
+     "It has none. (Anki)"
+    ],
+    [
+     "The internal thoracic arises from the lower subclavian",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T1 lies above the subclavian artery on the rib",
+     0,
+     "T1 occupies the groove; artery lies somewhat above. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalenes",
+   "y": 1,
+   "s": "Concerning scalenus medius and posterior (Anki deck):",
+   "o": [
+    [
+     "Scalenus medius arises from all cervical posterior tubercles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalenus posterior inserts on the first rib",
+     0,
+     "Outer border of the 2nd rib. (Anki)"
+    ],
+    [
+     "The suprapleural membrane floors the root of the neck",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalenus posterior is supplied by C3–4",
+     0,
+     "C6–8. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Face",
+   "y": 1,
+   "s": "Concerning buccinator (Anki deck):",
+   "o": [
+    [
+     "Buccinator's upper attachment is the maxilla opposite the molars",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The raphe interdigitates with the middle constrictor",
+     0,
+     "With the superior constrictor. (Anki)"
+    ],
+    [
+     "The lingual nerve rests between raphe and mylohyoid attachments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facial orifices are guarded by sphincters only",
+     0,
+     "Sphincters and dilators. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning VII branches (Anki deck):",
+   "o": [
+    [
+     "Temporal branches supply auricularis anterior and superior",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Buccal branch paralysis prevents blinking",
+     0,
+     "Lower zygomatic paralysis does; buccal: cheek pouch. (Anki)"
+    ],
+    [
+     "The cervical branch descends behind the mandible",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Temporal branches are safe in zygoma fractures",
+     0,
+     "They may be divided. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Face",
+   "y": 1,
+   "s": "Concerning facial sensory (Anki deck):",
+   "o": [
+    [
+     "V1, V2, V3 give 5, 3, 3 cutaneous branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The auriculotemporal skin area greys last",
+     0,
+     "It first turns grey. (Anki)"
+    ],
+    [
+     "Superior and inferior labial arteries anastomose across midline",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The transverse facial arises from the facial artery",
+     0,
+     "From the superficial temporal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Face veins",
+   "y": 1,
+   "s": "Concerning facial veins (Anki deck):",
+   "o": [
+    [
+     "Supraorbital and supratrochlear form the angular vein",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior retromandibular joins EJV",
+     0,
+     "Joins the facial; posterior joins posterior auricular for EJV. (Anki)"
+    ],
+    [
+     "Deep facial vein links facial and pterygoid plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The facial vein joins IJV near the lesser hyoid horn",
+     0,
+     "Near the tip of the greater horn. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalp",
+   "y": 1,
+   "s": "Concerning scalp (Anki deck):",
+   "o": [
+    [
+     "Scalp extends to the highest nuchal lines",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalp arteries bleed little as they retract",
+     0,
+     "Attached to dermis, held open: bleed profusely. (Anki)"
+    ],
+    [
+     "Occipitalis is supplied by the posterior auricular",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Frontalis assists orbicularis oculi orbital part",
+     0,
+     "It opposes it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalp",
+   "y": 1,
+   "s": "Concerning STA (Anki deck):",
+   "o": [
+    [
+     "STA runs behind the TMJ",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Middle temporal artery runs superficial to the fascia",
+     0,
+     "It pierces fascia, deep to temporalis. (Anki)"
+    ],
+    [
+     "Scalp veins receive diploic veins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Supratrochlear supplies forehead to vertex",
+     0,
+     "Supraorbital does; supratrochlear to hairline. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mastication",
+   "y": 1,
+   "s": "Concerning temporalis and masseter (Anki deck):",
+   "o": [
+    [
+     "Temporalis posterior fibres are the only condyle retractors",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Masseter superficial part arises from the posterior arch",
+     0,
+     "Anterior two-thirds of lower border. (Anki)"
+    ],
+    [
+     "Masseter heads fuse anteriorly",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Temporalis arises above the superior temporal line",
+     0,
+     "Between inferior temporal line and infratemporal crest. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Parotid",
+   "y": 1,
+   "s": "Concerning parotid surfaces (Anki deck):",
+   "o": [
+    [
+     "The upper pole adheres to EAM cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lower pole lies in front of the angle",
+     0,
+     "Below and behind it. (Anki)"
+    ],
+    [
+     "STA and maxillary leave the deep part",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Retromandibular vein lies superficial to VII",
+     0,
+     "Immediately deep to it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "PPF",
+   "y": 1,
+   "s": "Concerning PPF (Anki deck):",
+   "o": [
+    [
+     "PPF communicates via pterygomaxillary fissure",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pterygopalatine ganglion relays inferior salivary fibres",
+     0,
+     "Superior salivary. (Anki)"
+    ],
+    [
+     "The ganglion is called the ganglion of hay fever",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Zygomaticotemporal supplies the hairy temple",
+     0,
+     "The hairless temple. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "PPF",
+   "y": 1,
+   "s": "Concerning palatine nerves (Anki deck):",
+   "o": [
+    [
+     "Greater palatine supplies posteroinferior lateral nasal wall",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lesser palatine nerves pass in front of the greater",
+     0,
+     "Behind it. (Anki)"
+    ],
+    [
+     "There are two lesser palatine nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetics reach lacrimal via V3",
+     0,
+     "Via V2, zygomatic and lacrimal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nose",
+   "y": 1,
+   "s": "Concerning nasal anatomy (Anki deck):",
+   "o": [
+    [
+     "Olfactory area lies over but not below superior concha",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior concha is the longest",
+     0,
+     "The inferior. (Anki)"
+    ],
+    [
+     "Upper and middle conchae join in front",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vomer is fixed to the cribriform plate by its alae",
+     0,
+     "To the sphenoid rostrum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nose",
+   "y": 1,
+   "s": "Concerning nasal nerves (Anki deck):",
+   "o": [
+    [
+     "The septum has four nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nasopalatine runs in a groove on the perpendicular plate",
+     0,
+     "On the vomer. (Anki)"
+    ],
+    [
+     "The lateral wall has six nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vestibule is supplied by V1",
+     0,
+     "By the infraorbital nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sinuses",
+   "y": 1,
+   "s": "Concerning sinuses (Anki deck):",
+   "o": [
+    [
+     "Maxillary sinus apex points to the zygoma",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Frontal sinuses are symmetrical",
+     0,
+     "Unequal. (Anki)"
+    ],
+    [
+     "Frontal sinuses are migrated anterior ethmoid cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ICA lies above the sphenoid sinus",
+     0,
+     "Laterally; pituitary above. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mouth",
+   "y": 1,
+   "s": "Concerning gum supply (Anki deck):",
+   "o": [
+    [
+     "Buccal nerve supplies cheek mucosa",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mental nerve supplies molars",
+     0,
+     "Lip; incisive branch canines/incisors. (Anki)"
+    ],
+    [
+     "Lingual nerve supplies lower lingual gum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MSA supplies the canine",
+     0,
+     "PSA molars; MSA premolars; ASA canine/incisors. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tongue",
+   "y": 1,
+   "s": "Concerning tongue muscles (Anki deck):",
+   "o": [
+    [
+     "A midline septum divides the tongue",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Genioglossus arises from the inferior mental spine",
+     0,
+     "Superior; geniohyoid inferior. (Anki)"
+    ],
+    [
+     "Styloglossus arises from the lower styloid front",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX lies superficial on hyoglossus",
+     0,
+     "Deep to hyoglossus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tongue",
+   "y": 1,
+   "s": "Concerning tongue development (Anki deck):",
+   "o": [
+    [
+     "Muscles derive from suboccipital myotomes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Second arch gives tongue mucosa",
+     0,
+     "Overgrown by the third. (Anki)"
+    ],
+    [
+     "Postsulcal mucosa comes from the hypobranchial eminence",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Taste buds lie in fungiform papillae mainly",
+     0,
+     "In vallate papillae. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lingual",
+   "y": 1,
+   "s": "Concerning lingual nerve (Anki deck):",
+   "o": [
+    [
+     "Chorda tympani joins it 2 cm below the skull",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It enters between lateral pterygoid and mandible",
+     0,
+     "Between medial pterygoid and mandible. (Anki)"
+    ],
+    [
+     "It runs on mylohyoid's upper surface",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Submandibular ganglion hangs above the duct",
+     0,
+     "Below it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pharynx",
+   "y": 1,
+   "s": "Concerning pharyngeal wall (Anki deck):",
+   "o": [
+    [
+     "Pharynx is 12 cm long",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pharyngobasilar fascia attaches to the bony auditory tube",
+     0,
+     "To the cartilaginous tube. (Anki)"
+    ],
+    [
+     "Passavant's ridge is at the hard palate level",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior constrictor lies inside pharyngobasilar fascia",
+     0,
+     "Outside it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pharynx",
+   "y": 1,
+   "s": "Concerning pharyngeal muscles (Anki deck):",
+   "o": [
+    [
+     "Stylopharyngeus is supplied by IX",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX curls around stylopharyngeus anterior border",
+     0,
+     "Posterior border. (Anki)"
+    ],
+    [
+     "Salpingopharyngeus arises from tube cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nasopharynx sensory via IX",
+     0,
+     "Via V2 pharyngeal branch through palatovaginal canal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Palate",
+   "y": 1,
+   "s": "Concerning palate (Anki deck):",
+   "o": [
+    [
+     "Tensor palati is supplied by nerve to medial pterygoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levator palati arises from scaphoid fossa",
+     0,
+     "From petrous apex; tensor from scaphoid fossa. (Anki)"
+    ],
+    [
+     "Cough reflex afferents go to tractus solitarius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gag reflex afferent is X",
+     0,
+     "IX. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Larynx",
+   "y": 1,
+   "s": "Concerning laryngeal skeleton (Anki deck):",
+   "o": [
+    [
+     "There are three single and three paired cartilages",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The inferior laryngeal artery is from superior thyroid",
+     0,
+     "From inferior thyroid. (Anki)"
+    ],
+    [
+     "RLN often divides at the thyroid isthmus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX crosses the lower tonsillar fossa",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

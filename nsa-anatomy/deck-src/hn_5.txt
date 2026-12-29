@@ -1,0 +1,144 @@
+## hn
+# Root of neck | Concerning scalenus anterior relations (Anki deck): | 1
+T | The phrenic slides off the medial border of scalenus anterior | (Anki)
+F | The phrenic enters the mediastinum behind the vagus | In front of the vagus. (Anki)
+T | The subclavian vein lies in front of scalenus anterior on the rib | (Anki)
+F | The thoracic duct enters the IJV alone | The angle of confluence of subclavian and IJV. (Anki)
+
+# Root of neck | Concerning the pyramidal space (Anki deck): | 1
+T | The stellate ganglion lies in it | (Anki)
+F | The pyramidal space has a fascial roof | It has none. (Anki)
+T | The internal thoracic arises from the lower subclavian | (Anki)
+F | T1 lies above the subclavian artery on the rib | T1 occupies the groove; artery lies somewhat above. (Anki)
+
+# Scalenes | Concerning scalenus medius and posterior (Anki deck): | 1
+T | Scalenus medius arises from all cervical posterior tubercles | (Anki)
+F | Scalenus posterior inserts on the first rib | Outer border of the 2nd rib. (Anki)
+T | The suprapleural membrane floors the root of the neck | (Anki)
+F | Scalenus posterior is supplied by C3–4 | C6–8. (Anki)
+
+# Face | Concerning buccinator (Anki deck): | 1
+T | Buccinator's upper attachment is the maxilla opposite the molars | (Anki)
+F | The raphe interdigitates with the middle constrictor | With the superior constrictor. (Anki)
+T | The lingual nerve rests between raphe and mylohyoid attachments | (Anki)
+F | Facial orifices are guarded by sphincters only | Sphincters and dilators. (Anki)
+
+# Facial nerve | Concerning VII branches (Anki deck): | 1
+T | Temporal branches supply auricularis anterior and superior | (Anki)
+F | Buccal branch paralysis prevents blinking | Lower zygomatic paralysis does; buccal: cheek pouch. (Anki)
+T | The cervical branch descends behind the mandible | (Anki)
+F | Temporal branches are safe in zygoma fractures | They may be divided. (Anki)
+
+# Face | Concerning facial sensory (Anki deck): | 1
+T | V1, V2, V3 give 5, 3, 3 cutaneous branches | (Anki)
+F | The auriculotemporal skin area greys last | It first turns grey. (Anki)
+T | Superior and inferior labial arteries anastomose across midline | (Anki)
+F | The transverse facial arises from the facial artery | From the superficial temporal. (Anki)
+
+# Face veins | Concerning facial veins (Anki deck): | 1
+T | Supraorbital and supratrochlear form the angular vein | (Anki)
+F | Anterior retromandibular joins EJV | Joins the facial; posterior joins posterior auricular for EJV. (Anki)
+T | Deep facial vein links facial and pterygoid plexus | (Anki)
+F | The facial vein joins IJV near the lesser hyoid horn | Near the tip of the greater horn. (Anki)
+
+# Scalp | Concerning scalp (Anki deck): | 1
+T | Scalp extends to the highest nuchal lines | (Anki)
+F | Scalp arteries bleed little as they retract | Attached to dermis, held open: bleed profusely. (Anki)
+T | Occipitalis is supplied by the posterior auricular | (Anki)
+F | Frontalis assists orbicularis oculi orbital part | It opposes it. (Anki)
+
+# Scalp | Concerning STA (Anki deck): | 1
+T | STA runs behind the TMJ | (Anki)
+F | Middle temporal artery runs superficial to the fascia | It pierces fascia, deep to temporalis. (Anki)
+T | Scalp veins receive diploic veins | (Anki)
+F | Supratrochlear supplies forehead to vertex | Supraorbital does; supratrochlear to hairline. (Anki)
+
+# Mastication | Concerning temporalis and masseter (Anki deck): | 1
+T | Temporalis posterior fibres are the only condyle retractors | (Anki)
+F | Masseter superficial part arises from the posterior arch | Anterior two-thirds of lower border. (Anki)
+T | Masseter heads fuse anteriorly | (Anki)
+F | Temporalis arises above the superior temporal line | Between inferior temporal line and infratemporal crest. (Anki)
+
+# Parotid | Concerning parotid surfaces (Anki deck): | 1
+T | The upper pole adheres to EAM cartilage | (Anki)
+F | The lower pole lies in front of the angle | Below and behind it. (Anki)
+T | STA and maxillary leave the deep part | (Anki)
+F | Retromandibular vein lies superficial to VII | Immediately deep to it. (Anki)
+
+# PPF | Concerning PPF (Anki deck): | 1
+T | PPF communicates via pterygomaxillary fissure | (Anki)
+F | The pterygopalatine ganglion relays inferior salivary fibres | Superior salivary. (Anki)
+T | The ganglion is called the ganglion of hay fever | (Anki)
+F | Zygomaticotemporal supplies the hairy temple | The hairless temple. (Anki)
+
+# PPF | Concerning palatine nerves (Anki deck): | 1
+T | Greater palatine supplies posteroinferior lateral nasal wall | (Anki)
+F | Lesser palatine nerves pass in front of the greater | Behind it. (Anki)
+T | There are two lesser palatine nerves | (Anki)
+F | Parasympathetics reach lacrimal via V3 | Via V2, zygomatic and lacrimal. (Anki)
+
+# Nose | Concerning nasal anatomy (Anki deck): | 1
+T | Olfactory area lies over but not below superior concha | (Anki)
+F | The superior concha is the longest | The inferior. (Anki)
+T | Upper and middle conchae join in front | (Anki)
+F | Vomer is fixed to the cribriform plate by its alae | To the sphenoid rostrum. (Anki)
+
+# Nose | Concerning nasal nerves (Anki deck): | 1
+T | The septum has four nerves | (Anki)
+F | The nasopalatine runs in a groove on the perpendicular plate | On the vomer. (Anki)
+T | The lateral wall has six nerves | (Anki)
+F | The vestibule is supplied by V1 | By the infraorbital nerve. (Anki)
+
+# Sinuses | Concerning sinuses (Anki deck): | 1
+T | Maxillary sinus apex points to the zygoma | (Anki)
+F | Frontal sinuses are symmetrical | Unequal. (Anki)
+T | Frontal sinuses are migrated anterior ethmoid cells | (Anki)
+F | ICA lies above the sphenoid sinus | Laterally; pituitary above. (Anki)
+
+# Mouth | Concerning gum supply (Anki deck): | 1
+T | Buccal nerve supplies cheek mucosa | (Anki)
+F | The mental nerve supplies molars | Lip; incisive branch canines/incisors. (Anki)
+T | Lingual nerve supplies lower lingual gum | (Anki)
+F | MSA supplies the canine | PSA molars; MSA premolars; ASA canine/incisors. (Anki)
+
+# Tongue | Concerning tongue muscles (Anki deck): | 1
+T | A midline septum divides the tongue | (Anki)
+F | Genioglossus arises from the inferior mental spine | Superior; geniohyoid inferior. (Anki)
+T | Styloglossus arises from the lower styloid front | (Anki)
+F | IX lies superficial on hyoglossus | Deep to hyoglossus. (Anki)
+
+# Tongue | Concerning tongue development (Anki deck): | 1
+T | Muscles derive from suboccipital myotomes | (Anki)
+F | Second arch gives tongue mucosa | Overgrown by the third. (Anki)
+T | Postsulcal mucosa comes from the hypobranchial eminence | (Anki)
+F | Taste buds lie in fungiform papillae mainly | In vallate papillae. (Anki)
+
+# Lingual | Concerning lingual nerve (Anki deck): | 1
+T | Chorda tympani joins it 2 cm below the skull | (Anki)
+F | It enters between lateral pterygoid and mandible | Between medial pterygoid and mandible. (Anki)
+T | It runs on mylohyoid's upper surface | (Anki)
+F | Submandibular ganglion hangs above the duct | Below it. (Anki)
+
+# Pharynx | Concerning pharyngeal wall (Anki deck): | 1
+T | Pharynx is 12 cm long | (Anki)
+F | Pharyngobasilar fascia attaches to the bony auditory tube | To the cartilaginous tube. (Anki)
+T | Passavant's ridge is at the hard palate level | (Anki)
+F | Superior constrictor lies inside pharyngobasilar fascia | Outside it. (Anki)
+
+# Pharynx | Concerning pharyngeal muscles (Anki deck): | 1
+T | Stylopharyngeus is supplied by IX | (Anki)
+F | IX curls around stylopharyngeus anterior border | Posterior border. (Anki)
+T | Salpingopharyngeus arises from tube cartilage | (Anki)
+F | Nasopharynx sensory via IX | Via V2 pharyngeal branch through palatovaginal canal. (Anki)
+
+# Palate | Concerning palate (Anki deck): | 1
+T | Tensor palati is supplied by nerve to medial pterygoid | (Anki)
+F | Levator palati arises from scaphoid fossa | From petrous apex; tensor from scaphoid fossa. (Anki)
+T | Cough reflex afferents go to tractus solitarius | (Anki)
+F | Gag reflex afferent is X | IX. (Anki)
+
+# Larynx | Concerning laryngeal skeleton (Anki deck): | 1
+T | There are three single and three paired cartilages | (Anki)
+F | The inferior laryngeal artery is from superior thyroid | From inferior thyroid. (Anki)
+T | RLN often divides at the thyroid isthmus | (Anki)
+T | IX crosses the lower tonsillar fossa | (Anki)

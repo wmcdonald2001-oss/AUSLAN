@@ -1,0 +1,132 @@
+## cn
+# Facial nerve | Concerning the greater petrosal nerve (Anki deck): | 1
+T | It carries taste from the oral surface of the palate | (Anki)
+F | It runs through the petrous bone at a 90° slant | At a 45° slant forwards and medially. (Anki)
+T | It emerges in a groove between the two dural layers | (Anki)
+F | It is secretomotor to the parotid | To lacrimal, palatal, pharyngeal and nasal glands. (Anki)
+
+# Vestibular nerve | Concerning vestibular first-order neurons (Anki deck): | 1
+T | They leave the fundus above and below the horizontal crest | (Anki)
+F | Vestibular ganglion cells lie in the medulla | In the internal acoustic meatus. (Anki)
+T | XI's cranial and spinal roots have nothing to do with each other | (Anki)
+F | XI uses the anterior compartment of the jugular foramen | The middle compartment. (Anki)
+
+# Olfactory nerve | Concerning the olfactory nerve (Anki deck): | 1
+T | About 20 filaments pierce the cribriform plate | (Anki)
+F | Olfactory tract fibres arise from tufted cells only | From mitral cells (second neurons). (Anki)
+T | It is injured by tearing at the cribriform plate in ACF fractures | (Anki)
+F | Olfactory tract fibres end in the posterior perforated substance | Anterior perforated substance and uncus. (Anki)
+
+# Oculomotor | Concerning the oculomotor nerve (Anki deck): | 1
+T | The Edinger–Westphal nucleus lies cranial to the somatic nucleus | (Anki)
+F | III passes above the PCom | Below and lateral to it. (Anki)
+T | III passes between the PCA and SCA | (Anki)
+F | VI lies above III's divisions in the orbit | VI lies below; nasociliary between the divisions. (Anki)
+
+# Trochlear | Concerning the trochlear nerve (Anki deck): | 1
+T | It clings to the under surface of the tentorial free edge | (Anki)
+F | It enters the sinus roof in front of III | Behind III. (Anki)
+T | In the lateral wall it starts below III, then III crosses medially | (Anki)
+F | V1 lies above IV in the lateral wall | V1 lies below IV. (Anki)
+
+# Trigeminal nuclei | Concerning trigeminal nuclei (Anki deck): | 1
+T | The sensory nucleus extends into the upper two or three cervical segments | (Anki)
+F | The spinal nucleus begins in the midbrain | In the lower pons. (Anki)
+T | The spinal nucleus becomes continuous with the substantia gelatinosa | (Anki)
+F | The trigeminal sensory root attaches medially on the pons | Well lateral, just above centre. (Anki)
+
+# Trigeminal cave | Concerning the cave (Anki deck): | 1
+T | The subarachnoid space ends halfway along the ganglion | (Anki)
+F | The motor root joins the ganglion | It remains separate. (Anki)
+T | Three divisions leave the anterior half of the ganglion | (Anki)
+F | The cave passes from the middle into the posterior fossa | From posterior into middle. (Anki)
+
+# V1 | Concerning ophthalmic branches (Anki deck): | 1
+T | The lacrimal nerve passes lateral to the tendinous ring | (Anki)
+F | The supraorbital nerve supplies the central forehead strip | All the forehead except the central strip. (Anki)
+T | The supraorbital nerve reaches the vertex | (Anki)
+F | Nasociliary supplies only the cornea | The whole eyeball, sinuses, nasal mucosa, external nose. (Anki)
+
+# Nasociliary | Concerning nasociliary branches (Anki deck): | 1
+T | The anterior ethmoidal enters the nose beside the crista galli | (Anki)
+F | Infratrochlear leaves after the anterior ethmoidal foramen | Just before it. (Anki)
+T | There are 8–10 short ciliary nerves | (Anki)
+F | The anterior ethmoidal lies below the dura on the cribriform plate | Between the dural layers. (Anki)
+
+# V2 | Concerning maxillary nerve (Anki deck): | 1
+T | It runs below the roof of the pterygopalatine fossa | (Anki)
+F | It supplies the lower teeth | Upper teeth, palate, nasal mucosa, lacrimal gland, mid-face skin. (Anki)
+T | The nasopalatine supplies the posteroinferior septum | (Anki)
+F | Ganglionic branches and ganglion branches are the same | They are not the same. (Anki)
+
+# V2 | Concerning alveolar nerves (Anki deck): | 1
+T | Posterior superior alveolar pierces buccinator for molar gum | (Anki)
+F | Middle superior alveolar supplies canines | Premolars and anterior buccal root of the first molar. (Anki)
+T | Anterior superior alveolar reaches the nasolacrimal duct region | (Anki)
+F | The infraorbital nerve has two facial branch groups | Three groups. (Anki)
+
+# V3 | Concerning mandibular branches (Anki deck): | 1
+T | The nervus spinosus supplies the cartilaginous auditory tube | (Anki)
+F | The buccal nerve supplies skin over the zygomatic arch | A thumb-print of cheek below the zygoma. (Anki)
+T | The auriculotemporal is the main TMJ supply | (Anki)
+F | The auriculotemporal temporal branch runs in front of the vessels | Behind the superficial temporal vessels. (Anki)
+
+# Inferior alveolar | Concerning inferior alveolar nerve (Anki deck): | 1
+T | It passes deep to the lower head of lateral pterygoid | (Anki)
+F | The mylohyoid nerve is sensory only | It is the only motor posterior-division branch. (Anki)
+T | The mental nerve reaches the second premolar gum | (Anki)
+F | Nerve to mylohyoid supplies the posterior digastric | Mylohyoid and anterior digastric. (Anki)
+
+# Abducent | Concerning VI (Anki deck): | 1
+T | The abducent nucleus lies near the midline of the fourth ventricle | (Anki)
+F | VI runs in the lateral wall of the sinus | Within it, lateral to the ICA. (Anki)
+T | VI reaches the medial end of the SOF | (Anki)
+F | The facial colliculus bulge is made by VII fibres | By the abducent nucleus. (Anki)
+
+# Facial nerve | Concerning VII nuclei (Anki deck): | 1
+T | VII has about 7000 motor fibres | (Anki)
+F | VII taste fibres end in the spinal trigeminal nucleus | In the tractus solitarius. (Anki)
+T | Superior salivary nucleus is beside the facial nucleus | (Anki)
+F | Nervus intermedius carries no soft palate taste | It carries taste from the soft palate. (Anki)
+
+# Facial nerve | Concerning VII course (Anki deck): | 1
+T | The geniculum is a sharp posterior bend | (Anki)
+F | VII and VIII enter the meatus through the cisterna magna | Through the pontine cistern. (Anki)
+T | IX's small tympanic branches are sensory | (Anki)
+F | Meninges never fuse with the VII–VIII trunk | They fuse to make a single trunk. (Anki)
+
+# VIII | Concerning VIII (Anki deck): | 1
+T | VIII is special somatic | (Anki)
+F | VIII passes behind the flocculus | In front of the flocculus and lateral aperture. (Anki)
+T | Spiral ganglion fibres pierce dura at the modiolus base | (Anki)
+F | Cochlear nuclei lie medially in the brainstem | Laterally, in the medulla encroaching on pons. (Anki)
+
+# Auditory path | Concerning the auditory pathway (Anki deck): | 1
+T | Trapezoid fibres cross the medial lemniscus | (Anki)
+F | The auditory area lies above the lateral sulcus | Below and within it. (Anki)
+T | The pathway may have more than three neurons | (Anki)
+F | Tectospinal tracts arise from the medial geniculate | From the tectum (colliculi). (Anki)
+
+# IX | Concerning IX (Anki deck): | 1
+T | IX passes behind the jugular tubercle | (Anki)
+F | IX uses the posterior compartment | The anterior compartment. (Anki)
+T | The superior ganglion of IX is a small detached part | (Anki)
+F | IX rootlets join several separate nerves | They join a single nerve. (Anki)
+
+# X | Concerning the vagus (Anki deck): | 1
+T | The vagus lies medial to XI at the foramen | (Anki)
+F | Vagal gut branches carry pain | They do not carry pain fibres. (Anki)
+T | X lies deep between artery and IJV | (Anki)
+F | The right recurrent hooks under the arch | Under the subclavian. (Anki)
+
+# XI | Concerning accessory (Anki deck): | 1
+T | Cranial root comes from nucleus ambiguus | (Anki)
+F | The spinal root enters through the jugular foramen first | Up through the foramen magnum. (Anki)
+T | XI lies caudal to X on the basiocciput | (Anki)
+F | XI in the neck is mixed | Wholly motor and spinal. (Anki)
+
+# XII | Concerning hypoglossal branches (Anki deck): | 1
+T | Its neck branches are all C1 fibres | (Anki)
+F | XII supplies palatoglossus | All tongue muscles except palatoglossus. (Anki)
+T | Nerve to geniohyoid is given above mylohyoid | (Anki)
+T | XII spirals down with lateral convexity | (Anki)

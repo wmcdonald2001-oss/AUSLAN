@@ -1,0 +1,132 @@
+## hn
+# Cochlea | Concerning the cochlear nerve (Anki deck): | 1
+T | Cochlear nerve branches perforate the modiolus base spirally | (Anki)
+F | The bipolar cell bodies lie at the apex of the modiolus | At the base of the bony spiral lamina. (Anki)
+T | The spiral ganglion links the spiral organ to the cochlear nuclei | (Anki)
+F | Medial geniculate fibres run in the retrolentiform capsule | In the sublentiform part. (Anki)
+
+# Investing fascia | Concerning the investing layer (Anki deck): | 1
+T | The suprasternal space contains the anterior jugular veins | (Anki)
+F | Superiorly it attaches to the inferior nuchal line | Superior nuchal line, mandible and zygomatic arch. (Anki)
+T | Its deep parotid layer extends to the styloid | Forming the stylomandibular ligament. (Anki)
+F | Inferiorly it attaches only to the clavicle | To the pectoral girdle including scapular spine and acromion. (Anki)
+
+# Prevertebral and pretracheal | Concerning neck fasciae (Anki deck): | 1
+T | Prevertebral fascia fades out laterally over the scalenes | (Anki)
+F | The third part of the subclavian lies in front of prevertebral fascia | Behind it, with the flexor muscles. (Anki)
+T | Pretracheal fascia lies behind the brachiocephalic veins below | (Anki)
+F | The retropharyngeal space ends at T3 | It extends to the diaphragm; the prevertebral space ends at T3. (Anki)
+
+# Pretracheal | Concerning pretracheal relations (Anki deck): | 1
+T | Thymus and aberrant inferior parathyroids relate to it | (Anki)
+F | The carotid sheath blends with the stylomandibular ligament | With the tympanic plate and deep parotid fascia. (Anki)
+T | The carotid sheath attaches to the inferior tympanic border | (Anki)
+F | Pretracheal fascia lies above the infrahyoid muscles | Beneath them, limited to hyoid and thyroid oblique line. (Anki)
+
+# SCM | Concerning SCM attachments (Anki deck): | 1
+T | Its sternal tendon attaches to the front of the manubrium | (Anki)
+F | Its clavicular head attaches to the lateral third | The medial third. (Anki)
+T | Cleido-occipitalis is the posterior clavicular fibres | (Anki)
+F | The investing fascia draws SCM backward | Its hyoid attachment draws it forward in a convexity. (Anki)
+
+# SCM | Concerning SCM actions (Anki deck): | 1
+T | One SCM contracting gives the wry neck position | (Anki)
+F | Spinal XI fibres come from C5–8 | C1–6, mostly C2–3. (Anki)
+T | Both SCMs' action depends on prior head position | (Anki)
+F | SCM rotation opposes contralateral cortex muscles | It synergises with them. (Anki)
+
+# Posterior triangle | Concerning the posterior triangle (Anki deck): | 1
+T | Scalenus anterior lies below medius in the floor | (Anki)
+F | The first digitation of serratus is above levator scapulae | It is lowest in the floor. (Anki)
+T | The greater occipital nerve appears at its apex | (Anki)
+F | The cervical plexus itself lies in the triangle | Only its cutaneous branches; the plexus is behind SCM. (Anki)
+
+# Cervical plexus | Concerning plexus branches (Anki deck): | 1
+T | It lies on the front of scalenus medius and behind the IJV | (Anki)
+F | C4 supplies the inferior root of the ansa | C2 and C3. (Anki)
+T | C3 supplies SCM, trapezius and the phrenic | (Anki)
+F | The accessory phrenic is from C3 | C5, 6 via nerve to subclavius. (Anki)
+
+# Cervical plexus | Concerning cutaneous branches (Anki deck): | 1
+T | The lesser occipital supplies skin up to the superior nuchal line | (Anki)
+F | Great auricular supplies the superficial parotid fascia only | It also supplies the deep layer. (Anki)
+T | Transverse cervical supplies the midline chin to sternum | (Anki)
+F | The supraclavicular medial group stops at the clavicle | It reaches the sternal angle. (Anki)
+
+# Neck muscles | Concerning hyoid muscles (Anki deck): | 1
+T | Infrahyoid muscles lie in the rectus abdominis plane | (Anki)
+F | Stylohyoid holds the digastric tendon down | Only a fascial sling does; stylohyoid splits around it. (Anki)
+T | The posterior digastric is supplied by VII | (Anki)
+F | Stylohyoid arises low on the styloid | High up near the skull base. (Anki)
+
+# Neck muscles | Concerning mylohyoid and sternohyoid (Anki deck): | 1
+T | The posterior quarter of mylohyoid inserts into the hyoid body | (Anki)
+F | Geniohyoid is visible superficially in the neck | Hidden by mylohyoid. (Anki)
+T | Sternohyoid inserts behind the sternoclavicular joint | (Anki)
+F | Omohyoid arises from the hyoid greater horn | From the lateral inferior hyoid border. (Anki)
+
+# CCA | Concerning the common carotid (Anki deck): | 1
+T | The left CCA lies in front of the subclavian up to the SC joint | (Anki)
+F | The ansa always forms a narrow Y | It may be a wide loop or Y-shaped. (Anki)
+T | The superior root leaves XII below the posterior digastric | (Anki)
+F | The ansa lies behind the carotid sheath | Embedded in its anterior wall. (Anki)
+
+# Submental | Concerning the floor of mouth (Anki deck): | 1
+T | Nerve to mylohyoid runs between mylohyoid and anterior digastric | (Anki)
+F | The submental artery lies deep to mylohyoid | Between mylohyoid and anterior digastric. (Anki)
+T | Platysma arises from fascia over anterior deltoid | (Anki)
+F | Platysma's proprioception is from the cervical branch of VII | From the transverse cervical nerve. (Anki)
+
+# Platysma | Concerning platysma (Anki deck): | 1
+T | The two muscles overlap beneath the chin | (Anki)
+F | Platysma is separated above and joined below | Separated below, converging above. (Anki)
+T | It raises cervical skin ridges in strenuous activity | (Anki)
+F | Platysma inserts only into the mandible | Into the lower border of the mandible and lower lip. (Anki)
+
+# Submandibular | Concerning gland relations (Anki deck): | 1
+T | The superficial part has lateral, inferior and medial surfaces | (Anki)
+F | The marginal mandibular branch always crosses the gland | Only if unusually low. (Anki)
+T | The duct runs between sublingual gland and geniohyoid | (Anki)
+F | The gland overlaps the back of the medial pterygoid insertion | The front of it. (Anki)
+
+# ECA | Concerning ECA relations (Anki deck): | 1
+T | It pierces the deep parotid fascia above stylohyoid | (Anki)
+F | The ECA lies against the pharynx up to the skull base | The ICA soon takes its place there. (Anki)
+T | Its surface marking ends in front of the tragus | (Anki)
+F | XII crosses the carotids deeply | Superficially. (Anki)
+
+# ECA branches | Concerning branches (Anki deck): | 1
+T | The superior thyroid slopes down with its vein to the upper pole | (Anki)
+F | The superior laryngeal pierces the cricothyroid membrane | Thyrohyoid membrane with internal laryngeal. (Anki)
+T | The lingual makes a short upward loop | Crossed by XII. (Anki)
+F | The lingual artery gives the sublingual branch at the back of hyoglossus | At the anterior border. (Anki)
+
+# ECA branches | Concerning facial and occipital (Anki deck): | 1
+T | The facial may arise from a linguofacial trunk | (Anki)
+F | The facial artery runs on the middle constrictor | On the superior constrictor. (Anki)
+T | The lower SCM branch of the occipital holds XII down | (Anki)
+F | The posterior auricular may never arise in the parotid | It sometimes does. (Anki)
+
+# IJV | Concerning IJV relations (Anki deck): | 1
+T | XII emerges between ICA and IJV | (Anki)
+F | The vessels lie on scalenus medius low down | On scalenus anterior. (Anki)
+T | The middle thyroid vein is an IJV tributary | (Anki)
+F | The carotid triangle contains the posterior auricular | It contains all ECA branches except it. (Anki)
+
+# Prevertebral | Concerning prevertebral muscles (Anki deck): | 1
+T | Rectus capitis anterior is covered by prevertebral fascia | (Anki)
+F | Longus capitis is a broad sheet | It is ribbon-shaped. (Anki)
+T | Longus colli central fibres join C2–4 to C5–T3 | (Anki)
+F | C1 runs medial to the atlanto-occipital joint | Lateral to it. (Anki)
+
+# Cervical sympathetic | Concerning the cervical chain (Anki deck): | 1
+T | The middle cervical ganglion is small and inconstant | (Anki)
+F | The trunk lies lateral to the vertebral artery | Medial to it. (Anki)
+T | The internal carotid plexus supplies dilator pupillae | (Anki)
+F | Superior ganglion fibres reach the otic ganglion via the facial artery | Via middle meningeal; submandibular via facial. (Anki)
+
+# Scalenes | Concerning scalenus anterior (Anki deck): | 1
+T | It arises from C3–6 anterior tubercles | (Anki)
+F | Scalenus anterior is supplied by C1–3 | By C4–6. (Anki)
+T | The inferior ganglion lies behind the vertebral artery origin | (Anki)
+T | Each cervical ganglion gives a cardiac branch | (Anki)
