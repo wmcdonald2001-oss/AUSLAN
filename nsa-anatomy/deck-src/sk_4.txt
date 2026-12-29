@@ -1,0 +1,108 @@
+## sk
+# Occipital region | Concerning the occipital region (Anki deck): | 1
+T | The superior nuchal line marks the internal tentorial attachment | (Anki)
+F | Trapezius takes the lateral two-thirds of the superior nuchal line | Medial third; SCM lateral two-thirds. (Anki)
+T | Splenius capitis inserts deep to SCM on the lateral third | (Anki)
+F | Occipitalis arises from the inferior nuchal line | From the highest nuchal line. (Anki)
+
+# Lateral skull | Concerning the lateral skull (Anki deck): | 1
+T | The mastoid emissary foramen perforates the occipitomastoid suture | (Anki)
+F | The coronal suture is straight above the inferior temporal line | Tortuous above, straight below. (Anki)
+T | The pterion is not a single point | (Anki)
+F | The asterion is where frontal, parietal and sphenoid meet | Where parietal, temporal (mastoid) and occipital meet. (Anki)
+
+# Lateral skull | Concerning the mastoid and arch (Anki deck): | 1
+T | The lateral mastoid surface grows down from the squamous part | Incomplete fusion leaves a suture. (Anki)
+F | The suprameatal crest continues as the lower border of the zygomatic process | The upper border. (Anki)
+T | The frontozygomatic suture is a landmark for the pterion | (Anki)
+F | The inferior temporal line runs forward into the supraorbital margin | Into the suprameatal crest. (Anki)
+
+# Temporal fossa | Concerning the temporal fossa (Anki deck): | 1
+T | The infratemporal crest is level with the upper zygomatic border | (Anki)
+F | The vertical squamous groove lodges the middle meningeal vessels | Deep branches of the superficial temporal vessels. (Anki)
+T | The zygomaticotemporal nerve perforates the anterior wall of the fossa | (Anki)
+F | The coronoid lies under the mandibular fossa | Under the temporozygomatic suture. (Anki)
+
+# Zygomatic arch | Concerning the zygomatic arch (Anki deck): | 1
+T | 'Zygoma' should not be used | It is ambiguous. (Anki)
+F | Masseter's deep head arises from the lower arch border | The superficial head; deep from the medial surface. (Anki)
+T | The temporomandibular ligament attaches to the lateral articular tubercle | (Anki)
+F | Division of zygomatic VII branches only affects smiling | It endangers vision from failure of eye closure. (Anki)
+
+# Face bones | Concerning the zygomatic and maxilla (Anki deck): | 1
+T | No zygomaticofacial foramen means multiple small filaments | (Anki)
+F | Zygomaticus minor arises from the zygomatic body | From the zygomaticomaxillary suture; major from the bone. (Anki)
+T | The sphenopalatine foramen opens into the lateral nasal wall | (Anki)
+F | Buccinator's maxillary line starts at the second molar | At the anterior border of the first molar. (Anki)
+
+# Maxilla | Concerning the maxilla (Anki deck): | 1
+T | The small inferior head of medial pterygoid arises from tuberosity and pyramidal process | (Anki)
+F | The zygomatic process of the maxilla is hollowed by the frontal sinus | By the apex of the maxillary sinus. (Anki)
+T | Levator anguli oris arises from the canine fossa | (Anki)
+F | The supraorbital, infraorbital and mental foramina lie in different vertical lines | They lie in one vertical line. (Anki)
+
+# Anterior skull | Concerning the anterior skull (Anki deck): | 1
+T | The frontal bone occupies the upper third of the face view | (Anki)
+F | The nasal bone's lower border is notched by the infratrochlear nerve | By the external nasal nerve. (Anki)
+T | Buccinator and levator anguli oris bisect the maxillary sinus | (Anki)
+F | Levator labii superioris alaeque nasi arises from the orbital margin | From the frontal process of the maxilla. (Anki)
+
+# Base | Concerning the posterior base (Anki deck): | 1
+T | Rectus capitis posterior minor attaches medially beside the foramen magnum | (Anki)
+F | Superior oblique attaches medially between the nuchal lines | Semispinalis medially; superior oblique laterally. (Anki)
+T | Two-thirds of the foramen magnum lies behind the bimastoid line | (Anki)
+F | One-third of the condyle lies in front of the bimastoid line | Two-thirds. (Anki)
+
+# Base | Concerning base landmarks (Anki deck): | 1
+T | The posterior choana equals the foramen magnum diameter | (Anki)
+F | The stylomastoid foramen lies in front of the styloid | Behind its base. (Anki)
+T | Foramen ovale lies anteromedial to foramen spinosum | (Anki)
+F | The pharyngeal tubercle lies halfway from foramen magnum to vomer | One-third of the way. (Anki)
+
+# Foramen magnum | Concerning the foramen magnum (Anki deck): | 1
+T | Its long diameter is anteroposterior | (Anki)
+F | The apex of the petrous bone with levator palati lies outside the pharynx | Wholly in the pharynx. (Anki)
+T | Vertebral meningeal branches lie outside the dura | (Anki)
+F | The tectorial membrane lies in front of the cruciform ligament | Behind it, adherent to dura. (Anki)
+
+# Foramen magnum | Concerning ligaments at the foramen magnum (Anki deck): | 1
+T | Alar ligaments attach medial to the anterior condyle poles | (Anki)
+F | The posterior atlanto-occipital membrane attaches to less than half the margin | More than half. (Anki)
+T | Squamous and jugular occipital parts fuse at about two years | (Anki)
+F | The occipital condyles' anterior poles are farther apart | The anterior poles are much closer. (Anki)
+
+# Occipital condyles | Concerning the condyles (Anki deck): | 1
+T | The atlanto-occipital joint is an egg-shaped ball | Permitting nodding and some lateral flexion. (Anki)
+F | Basiocciput and exocciput fuse at 2 years | At 6 years; may leave two facets. (Anki)
+T | The condylar canal carries a vein from the sigmoid sinus | (Anki)
+F | The hypoglossal flange extends to the anterior aperture | It does not; XII exits as one trunk. (Anki)
+
+# Occipital bone | Concerning the jugular process (Anki deck): | 1
+T | The occipital artery grooves the jugular process–mastoid suture | (Anki)
+F | Rectus capitis anterior attaches to the jugular process | Rectus capitis lateralis does. (Anki)
+T | Basiocciput fuses with basisphenoid 2.5 cm in front of the foramen magnum | (Anki)
+F | The temporal bone ossifies from one centre | Four parts separately ossified. (Anki)
+
+# Temporal bone | Concerning the styloid (Anki deck): | 1
+T | The styloid base lies one-third of the way from mastoid tip to pterygoid tubercle | (Anki)
+F | Styloglossus arises high on the styloid | Low in front; stylopharyngeus high medially. (Anki)
+T | The stylomastoid foramen carries the stylomastoid branch of the posterior auricular | (Anki)
+F | The styloid length is constant | Very variable. (Anki)
+
+# Temporal bone | Concerning the carotid canal (Anki deck): | 1
+T | The carotid sheath attaches to the canal margins | (Anki)
+F | The tympanic nerve of IX passes through the carotid canal | Through the ridge between jugular notch and carotid canal. (Anki)
+T | The bony auditory tube runs downward at about 20° | (Anki)
+F | Levator palati arises from the medial pterygoid plate | From the petrous apex and cartilaginous tube. (Anki)
+
+# Temporal bone | Concerning the tympanic plate (Anki deck): | 1
+T | The stylomandibular ligament might be called the vaginomandibular | (Anki)
+F | The tympanic membrane obstructs the view of the promontory on a dry skull | There is none on a dry skull. (Anki)
+T | The cartilaginous meatus attaches to the everted tympanic margins | (Anki)
+F | The mandibular fossa lies exactly transverse | Slightly oblique, lateral end forward. (Anki)
+
+# Sphenoid | Concerning the infratemporal surface (Anki deck): | 1
+T | The infratemporal surface is about the size of a thumbprint | (Anki)
+F | The sphenomandibular ligament attaches to the hamulus | To the tip of the sphenoid spine. (Anki)
+T | The infratemporal surface ends anteriorly at the inferior orbital fissure | (Anki)
+F | The pterygomandibular raphe attaches to the lateral plate | To the tip of the hamulus. (Anki)

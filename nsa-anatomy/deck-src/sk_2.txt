@@ -1,0 +1,150 @@
+## sk
+# Ethmoid | Concerning the ethmoid (Anki deck): | 1
+T | The frontonasal duct leads to the middle meatus | Via the infundibulum. (Anki)
+F | The lamina papyracea is the medial wall of the labyrinth | It is the lateral (orbital) wall. (Anki)
+T | The superior and middle conchae share a common stem | Diverging posteriorly. (Anki)
+F | The ethmoid labyrinth ossifies in membrane after birth | In cartilage at the 5th month, complete before birth. (Anki)
+
+# Carotid sheath | Concerning the upper carotid sheath (Anki deck): | 1
+T | The vagus always lies between IJV and ICA | (Anki)
+F | IX curves forward between the ICA and IJV | Between the ICA and ECA. (Anki)
+T | The middle meningeal artery supplies the skull bones | (Anki)
+F | The middle meningeal artery is the chief supply of the trigeminal ganglion | The accessory meningeal is. (Anki)
+
+# Infratemporal fossa | Concerning the infratemporal fossa (Anki deck): | 1
+T | Its medial boundary is the lateral pterygoid plate | (Anki)
+F | Lateral pterygoid closes the mouth | It draws condyle and disc forward; active opening. (Anki)
+T | Lateral pterygoid inserts into the pterygoid fovea | (Anki)
+F | Medial pterygoid retracts the mandible | It elevates, protrudes and moves it medially. (Anki)
+
+# Maxillary artery | Concerning the maxillary artery (Anki deck): | 1
+T | It winds deep to the neck of the mandible | Between it and the sphenomandibular ligament. (Anki)
+F | It usually passes above lateral pterygoid | Usually between the heads; rarely above. (Anki)
+T | The deep auricular artery enters via the squamotympanic fissure | (Anki)
+F | The accessory meningeal artery enters through foramen spinosum | Through foramen ovale. (Anki)
+
+# Pterygoid plexus | Concerning the pterygoid plexus (Anki deck): | 1
+T | It acts as a 'peripheral heart' | (Anki)
+F | Maxillary veins join the facial vein to form the retromandibular | They join the superficial temporal vein. (Anki)
+T | The sphenomandibular ligament arises from the sphenoid spine | (Anki)
+F | The mylohyoid groove is made by the mylohyoid nerve | By the mylohyoid vessels. (Anki)
+
+# Mandibular nerve | Concerning V3 in the fossa (Anki deck): | 1
+T | V3 lies 4 cm deep to the articular tubercle | (Anki)
+F | V3 divides into a large anterior and small posterior trunk | Small anterior, large posterior. (Anki)
+T | The anterior V3 division is mainly motor | (Anki)
+F | The buccal nerve supplies the gum of the upper molars | The lower molars to 2nd premolar. (Anki)
+
+# Mandibular nerve | Concerning posterior V3 branches (Anki deck): | 1
+T | Auriculotemporal passes above the maxillary vessels | (Anki)
+F | The inferior alveolar nerve lies behind its vessels | In front of them. (Anki)
+T | The mylohyoid nerve pierces the sphenomandibular ligament | (Anki)
+F | The lingual nerve groove separates mylohyoid above and the raphe below | Raphe above, mylohyoid below. (Anki)
+
+# Otic ganglion | Concerning the otic ganglion (Anki deck): | 1
+T | It lies 2–3 mm below foramen ovale | Between tensor palati and V3. (Anki)
+F | It is round and separate from V3 | Flat and closely applied. (Anki)
+T | It relays lesser petrosal fibres to the parotid | (Anki)
+F | The nerve to medial pterygoid relays in the otic ganglion | Its branch passes through without relay to the tensors. (Anki)
+
+# Styloid | Concerning the styloid apparatus (Anki deck): | 1
+T | IX and the branch to stylopharyngeus pass between ICA and ECA | (Anki)
+F | The superior laryngeal nerve lies superficial to the styloid structures | It lies deep. (Anki)
+T | XII lies superficial to the styloid structures | (Anki)
+F | IX passes around the medial side of stylopharyngeus | Around its lateral side. (Anki)
+
+# Glossopharyngeal | Concerning IX in the neck (Anki deck): | 1
+T | IX reaches the tongue behind the posterior border of hyoglossus | (Anki)
+F | IX lingual branch supplies the anterior two-thirds | The posterior third. (Anki)
+T | The carotid sinus nerve supplies sinus and body | (Anki)
+F | IX motor fibres to stylopharyngeus come from the salivary nucleus | From nucleus ambiguus. (Anki)
+
+# Vagus | Concerning the vagus in the neck (Anki deck): | 1
+T | X lies in the back of the carotid sheath | (Anki)
+F | X supplies tensor palati | All soft palate muscles except tensor palati. (Anki)
+T | The auricular branch supplies the posteroinferior outer drum | (Anki)
+F | The left lower cervical cardiac vagal branch goes to the deep plexus | To the superficial plexus. (Anki)
+
+# Accessory | Concerning XI in the neck (Anki deck): | 1
+T | XI passes deep to styloid and posterior digastric | (Anki)
+F | XI passes superficial to SCM | It pierces SCM. (Anki)
+T | XI is crossed by the upper SCM branch of the occipital artery | (Anki)
+F | The recurrent laryngeal runs under the middle constrictor | Under cricopharyngeus (inferior constrictor). (Anki)
+
+# Hypoglossal | Concerning XII in the neck (Anki deck): | 1
+T | XII runs just above the greater horn of the hyoid | (Anki)
+F | XII flattens at the posterior border of hyoglossus | At the anterior border. (Anki)
+T | XII is accompanied by a vein draining the tongue | (Anki)
+F | XII enters the PCF through the jugular foramen for its meningeal branch | Through the hypoglossal canal. (Anki)
+
+# Meninges | Concerning the pia mater (Anki deck): | 1
+T | Pia invests the CNS as periosteum invests bone | (Anki)
+F | Pia is difficult to strip from the brain | It strips fairly easily. (Anki)
+T | Pia fuses with the epineurium of cranial nerves | (Anki)
+F | Spinal pia forms the filum terminale but not the denticulate ligament | It forms the denticulate ligament laterally. (Anki)
+
+# Meninges | Concerning the arachnoid (Anki deck): | 1
+T | Arachnoid is supported by the inner dura | (Anki)
+F | Vessels run between dura and arachnoid | They pierce both at the same place, never running between. (Anki)
+T | Dura and arachnoid are like parietal and visceral pleura without continuity | (Anki)
+F | The subarachnoid space ends at L2 | At S2. (Anki)
+
+# Meninges | Concerning arachnoid villi (Anki deck): | 1
+T | Villi are most numerous in the superior sagittal sinus | (Anki)
+F | Granulations are discrete in the child | Villi are discrete; granulations form with age. (Anki)
+T | Granulations indent the inner table at the blood lakes | (Anki)
+T | The brain weighs about 50 g in CSF and 1500 g out of it | (Anki)
+
+# Cisterns | Concerning the cisterns (Anki deck): | 1
+T | The cisterna magna is the largest | (Anki)
+F | The cisterna magna receives CSF from the lateral apertures | From the median aperture. (Anki)
+T | The cisterna magna can be tapped through the posterior atlanto-occipital membrane | (Anki)
+F | The pontine cistern contains III to XII | V to XII. (Anki)
+
+# Cisterns | Concerning the cisterns (Anki deck): | 1
+T | The interpeduncular cistern contains the posterior circle of Willis | And the pituitary stalk. (Anki)
+F | The chiasmatic cistern lies below the chiasma | Above it, beneath the rostrum. (Anki)
+T | The chiasmatic cistern contains the anterior communicating artery | (Anki)
+F | The interpeduncular cistern roof is the lamina terminalis | Its roof is the third ventricle floor. (Anki)
+
+# Dura | Concerning the dura mater (Anki deck): | 1
+T | The outer dura is ordinary periosteum | (Anki)
+F | The outer dura continues into the spinal dura | Only the inner layer does. (Anki)
+T | Over the vault the dura strips easily | (Anki)
+F | Over the base the dura strips easily | Only with difficulty. (Anki)
+
+# Dura | Concerning dural folds (Anki deck): | 1
+T | The tentorium roofs the posterior fossa | (Anki)
+F | The free tentorial margin contains a venous sinus | It contains none. (Anki)
+T | The free margin lies higher than the bony attachment | (Anki)
+F | The tentorium stays up if the falx is divided | It falls; the falx suspends it. (Anki)
+
+# Dura | Concerning the falx (Anki deck): | 1
+T | The falx cerebri attaches to the crista galli | (Anki)
+F | The superior sagittal sinus begins at the internal occipital protuberance | Just above the foramen caecum. (Anki)
+T | The falx cerebelli lodges the occipital sinus | (Anki)
+F | The inferior sagittal sinus lies in the attached margin of the falx | In its free lower border. (Anki)
+
+# Dural vessels | Concerning dural arteries (Anki deck): | 1
+T | The inner dura needs very little blood | (Anki)
+F | Posterior fossa meningeal arteries come from the basilar | From the vertebral, before it pierces the dura. (Anki)
+T | The MMA passes between the roots of auriculotemporal | (Anki)
+F | MMA grooves are made by the artery itself | By its accompanying veins. (Anki)
+
+# Middle meningeal | Concerning the MMA (Anki deck): | 1
+T | The frontal branch lies over the precentral gyrus | (Anki)
+F | The parietal branch lies over the precentral gyrus | Over the superior temporal gyrus; may cause deafness. (Anki)
+T | The MMA does not supply the brain | (Anki)
+F | Scalping causes necrosis of vault bones | It does not. (Anki)
+
+# Diploic veins | Concerning diploic veins (Anki deck): | 1
+T | There are one frontal, two parietal and one occipital diploic veins each side | (Anki)
+F | Most middle meningeal veins join the pterygoid plexus | Most join the sphenoparietal sinus. (Anki)
+T | The posterior MMA branch is exposed above the mastoid | (Anki)
+F | Foramen spinosum's surface marking is below the articular eminence | Just above it. (Anki)
+
+# Dural nerves | Concerning dural innervation (Anki deck): | 1
+T | Tentorial nerves supply the falx and upper tentorium | (Anki)
+F | The posterior fossa is supplied by V3 | By IX and X; foramen magnum by C1–3. (Anki)
+T | The anterior middle fossa is supplied by the middle meningeal nerve | (Anki)
+T | Cervical dural supply may explain headache with spondylosis | (Anki)

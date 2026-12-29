@@ -1,0 +1,156 @@
+## sk
+# Venous sinuses | Concerning dural venous sinuses (Anki deck): | 1
+T | The inferior sagittal and straight sinuses are not between the two dural layers | (Anki)
+F | Dural sinuses contain valves | They have none. (Anki)
+T | The sinuses are held open by the unyielding inner dura | (Anki)
+F | The superior sagittal sinus drains the frontal pole | It does not drain the frontal pole. (Anki)
+
+# Venous sinuses | Concerning sagittal and straight sinuses (Anki deck): | 1
+T | The superior sagittal sinus usually turns right at the protuberance | (Anki)
+F | The superior sagittal sinus has seven or eight blood lakes | Three or four. (Anki)
+T | The straight sinus usually turns left | (Anki)
+F | The straight sinus slopes at less than 30° | More steeply than 45°. (Anki)
+
+# Venous sinuses | Concerning transverse and sigmoid sinuses (Anki deck): | 1
+T | The transverse sinus grooves the mastoid angle of the parietal | (Anki)
+F | The transverse sinus marking runs above the superior nuchal line | Along it, lower than commonly thought. (Anki)
+T | The jugular bulb occupies the posterior, largest compartment | (Anki)
+F | The mastoid emissary vein joins the occipital vein | It joins the posterior auricular vein. (Anki)
+
+# Venous sinuses | Concerning other sinuses (Anki deck): | 1
+T | The superior petrosal joins at the start of the sigmoid sinus | (Anki)
+F | The occipital sinus drains into the transverse sinus | Into the sigmoid sinus. (Anki)
+T | The occipital sinus drains the fourth ventricle choroid plexus | (Anki)
+F | The vertebral artery is accompanied by veins in the skull | No veins accompany the vertebral or basilar. (Anki)
+
+# Cavernous sinus | Concerning the cavernous sinus (Anki deck): | 1
+T | It drains by three emissary routes and receives from orbit, vault and hemisphere | (Anki)
+F | Its roof attaches to the posterior clinoids only | To anterior and middle clinoids, and medially to posterior. (Anki)
+T | Its lateral wall fuses at the lateral margin of foramen rotundum | (Anki)
+F | Its lateral wall attaches lateral to foramen ovale | Medial to foramen ovale and Meckel's cave. (Anki)
+
+# Cavernous sinus | Concerning the cavernous sinus (Anki deck): | 1
+T | Its anterior wall plugs the medial end of the SOF | (Anki)
+F | Each sinus holds about 5 ml | About 1.5 ml. (Anki)
+T | It is unique among sinuses for its fibrous septa | (Anki)
+F | The sphenoid sinus lies behind the pituitary fossa in the young | In front and below; it extends back with age. (Anki)
+
+# Cavernous sinus | Concerning cavernous relations (Anki deck): | 1
+T | The uncus lies above and behind the sinus roof | (Anki)
+F | The cerebral peduncle lies in front of the sinus | Behind, at the upper border of the pons. (Anki)
+T | The ICA and VI lie within the sinus cavity | (Anki)
+F | VI leaves the sinus through its roof | Through its anterior wall to the SOF. (Anki)
+
+# Cavernous sinus | Concerning nerves in the sinus (Anki deck): | 1
+T | III picks up sympathetic fibres for levator in the sinus | (Anki)
+F | V3 lies in the lateral wall of the sinus | It does not strictly contact the wall. (Anki)
+T | No nerve lies lateral to V or medial to III | (Anki)
+F | IV crosses medial to III | III crosses medial to IV and V1. (Anki)
+
+# Cavernous sinus | Concerning sinus drainage (Anki deck): | 1
+T | Inferior ophthalmic veins also drain to the pterygoid plexus | (Anki)
+F | The superior petrosal sinus empties most of the cavernous blood | The inferior petrosal is larger and empties the bulk. (Anki)
+T | The petroclinoid ligament may be partly ossified | (Anki)
+F | The inferior petrosal sinus enters the posterior jugular compartment | The anterior compartment, medial to IX. (Anki)
+
+# Cavernous sinus | Concerning cavernous thrombosis (Anki deck): | 1
+T | The inferior petrosal sinus is the first tributary of the IJV | (Anki)
+F | The danger area of the face lies below the deep facial vein | Above it. (Anki)
+T | Ophthalmoplegia from thrombosis is not itself dangerous | (Anki)
+F | The sphenoparietal sinus enters the cavernous floor | It enters the roof. (Anki)
+
+# Haemorrhage | Concerning intracranial haemorrhage (Anki deck): | 1
+T | EDH usually follows rupture of the frontal MMA branch | (Anki)
+F | Subdural haemorrhage is usually arterial | From a superior cerebral vein entering the SSS. (Anki)
+T | Severe EDH may compress the PCA | Causing occipital ischaemia. (Anki)
+F | SDH symptoms develop faster than EDH | Slower, being venous. (Anki)
+
+# Anterior fossa | Concerning the ACF contents (Anki deck): | 1
+T | Up to 20 olfactory filaments pierce the cribriform dura | (Anki)
+F | A patent foramen caecum vein is present in 20% | Only in 1%. (Anki)
+T | The anterior ethmoidal nerve enters near the back of the cribriform plate | (Anki)
+F | The lateral parts of the middle fossa contain the pituitary | The median part does. (Anki)
+
+# Pituitary | Concerning the pituitary (Anki deck): | 1
+T | Intercavernous sinuses lie below the gland | (Anki)
+F | Pituitary tumours first press on the upper posterior chiasma | The lower anterior chiasma, causing bitemporal loss. (Anki)
+T | The chiasma lies above and towards the back of the diaphragma | (Anki)
+F | The stalk joins the anterior lobe | It connects the posterior part. (Anki)
+
+# Pituitary | Concerning pituitary structure (Anki deck): | 1
+T | Rathke's pouch forms the adenohypophysis | (Anki)
+F | The pars intermedia belongs to the neurohypophysis | To the adenohypophysis. (Anki)
+T | The pars distalis is 75% of the gland | (Anki)
+F | Acidophils secrete ACTH and TSH | Growth hormone and prolactin; basophils secrete ACTH, TSH, FSH, LH. (Anki)
+
+# Pituitary | Concerning the neurohypophysis (Anki deck): | 1
+T | The pars nervosa has about 100 000 unmyelinated fibres | (Anki)
+F | Vasopressin comes mainly from paraventricular cells | From supraoptic; oxytocin from paraventricular. (Anki)
+T | Pituicytes resemble astrocytes | (Anki)
+F | Posterior lobe hormones travel via the portal system | Stored in axons; anterior lobe uses portal vessels. (Anki)
+
+# Pituitary | Concerning pituitary access (Anki deck): | 1
+T | The pars intermedia probably secretes MSH | (Anki)
+F | The median eminence has a blood–brain barrier | It has none. (Anki)
+T | The transsphenoidal route is more common than subfrontal | (Anki)
+T | Hypothalamic releasing hormones enter portal vessels in the upper stalk | (Anki)
+
+# ICA | Concerning the ICA in the middle fossa (Anki deck): | 1
+T | It emerges medial to the anterior clinoid | (Anki)
+F | The carotid siphon opens forward | Like a U on its side, opening backwards. (Anki)
+T | The ophthalmic artery arises immediately above the sinus roof | (Anki)
+F | In the optic canal the artery lies above and medial to the nerve | The artery is below and lateral. (Anki)
+
+# Oculomotor | Concerning III in the MCF (Anki deck): | 1
+T | III runs just below the PComm, where aneurysms may damage it | (Anki)
+F | Pupillary fibres lie in the core of III | They lie on its outer part. (Anki)
+T | The optic nerve receives its dura and arachnoid at the optic canal | (Anki)
+F | The intracranial optic nerve is supplied mainly by the PCA | By ACA branches. (Anki)
+
+# Trigeminal ganglion | Concerning the trigeminal ganglion (Anki deck): | 1
+T | The trigeminal groove on the petrous bone is about 5 mm wide | (Anki)
+F | The trigeminal nerve passes above the superior petrosal sinus | Beneath it. (Anki)
+T | The mouth of Meckel's cave opens backward into the posterior fossa | (Anki)
+F | Ganglionic branches of the ICA are the only supply of the ganglion | The accessory meningeal brings appreciable blood. (Anki)
+
+# Trigeminal ganglion | Concerning approaches to the ganglion (Anki deck): | 1
+T | The ganglion's dura is supplied by the nervus spinosus | (Anki)
+F | Extradural approaches enter the subarachnoid space | They avoid it. (Anki)
+T | Facial palsy after extradural approach is from traction on the greater petrosal | (Anki)
+F | The motor root enters Meckel's cave above the sensory root | It spirals to enter below. (Anki)
+
+# Trigeminal root | Concerning the sensory root (Anki deck): | 1
+T | At the pons mandibular fibres lie superior in the sensory root | (Anki)
+F | At the pons ophthalmic fibres lie superior | They lie inferior. (Anki)
+T | The greater petrosal lies beneath Meckel's cave | (Anki)
+F | The Vidian nerve enters the anterior end of the pterygoid canal | The posterior end, in the foramen lacerum. (Anki)
+
+# Posterior fossa | Concerning VI and VII–VIII in the PCF (Anki deck): | 1
+T | VI's long intracranial course makes it vulnerable to raised ICP | (Anki)
+F | The labyrinthine artery never arises from AICA | It often does. (Anki)
+T | The meatal fundus is the lamina cribrosa | Divided by a horizontal crest. (Anki)
+F | The cochlea lies behind the vestibule | In front of it. (Anki)
+
+# Internal meatus | Concerning the internal acoustic meatus (Anki deck): | 1
+T | VII pierces the front of the upper part | (Anki)
+F | The vestibular nerve pierces the front of the plate | It pierces posteriorly. (Anki)
+T | The foramen singulare carries the nerve to the posterior duct | (Anki)
+F | The subarcuate fossa lies medial to the meatus | Lateral to it, below the arcuate eminence. (Anki)
+
+# Posterior fossa | Concerning the petrous bone (Anki deck): | 1
+T | The neonatal subarcuate fossa is as large as the meatus | (Anki)
+F | The endolymphatic sac lies above the dura | Beneath the inner layer of dura. (Anki)
+T | IX, X and XI cross behind the jugular tubercle in that order | (Anki)
+F | The spinal root of XI passes medial to the vertebral artery | Lateral to it. (Anki)
+
+# Posterior fossa | Concerning XII and arteries (Anki deck): | 1
+T | The hypoglossal canal lies at the basiocciput–jugular process junction | (Anki)
+F | The basilar makes the ventral groove of the pons | It does not and is usually curved aside. (Anki)
+T | PICA coils between XII, XI and X rootlets | (Anki)
+F | The vertebral gives meningeal branches after piercing the dura | Before piercing the spinal dura. (Anki)
+
+# Vault | Concerning the vault from above (Anki deck): | 1
+T | The skull vault is asymmetrical from above | (Anki)
+F | The lambda lies below the posterior pole | Above it. (Anki)
+T | The external occipital protuberance lies about 6 cm below the lambda | (Anki)
+T | The superior nuchal line lies at the junction of neck and scalp | (Anki)

@@ -1,0 +1,114 @@
+## sk
+# Pterygoid process | Concerning the pterygoid canal (Anki deck): | 1
+T | The pterygoid tubercle projects back into the foramen lacerum | (Anki)
+F | The pterygoid canal is much smaller than foramen rotundum | It is almost as large. (Anki)
+T | The posterior opening of the canal lies between lingula and pterygoid tubercle | (Anki)
+F | In life the pterygoid canal is easily entered from below | Fibrous tissue floors the foramen lacerum. (Anki)
+
+# Palatine canals | Concerning vomerovaginal and palatovaginal canals (Anki deck): | 1
+T | The palatovaginal canal carries a nerve | The pharyngeal nerve; the vomerovaginal carries an artery. (Anki)
+F | The vomerovaginal canal carries the pharyngeal nerve | It carries an artery. (Anki)
+T | The pharyngeal artery from the third part of the maxillary accompanies the pharyngeal nerve | (Anki)
+F | The lateral plate's medial surface gives the lower head of lateral pterygoid | It gives the upper (deep) head of medial pterygoid. (Anki)
+
+# Palate | Concerning the bony palate (Anki deck): | 1
+T | Two or three lesser palatine foramina lie behind the palatine crest | (Anki)
+F | The pyramidal process was formerly the palatine spine | It was the tubercle of the palatine. (Anki)
+T | Each maxilla carries two incisors, one canine, two premolars and three molars | (Anki)
+F | The palatal processes' concavity arches the palate more than the alveoli | The alveolar processes do. (Anki)
+
+# Cranial interior | Concerning the cranial interior (Anki deck): | 1
+T | Sutures are less tortuous inside than outside | And ossify sooner. (Anki)
+F | The sagittal groove narrows as it is traced back | It widens. (Anki)
+T | The posterior fossa lodges brainstem and cerebellum | (Anki)
+F | The cranial fossae lie at the same level | They form three steps. (Anki)
+
+# ACF | Concerning the ACF (Anki deck): | 1
+T | In many Asiatic skulls the frontal halves fuse behind the cribriform plate | (Anki)
+F | The frontal sinus lies in the posteromedial orbital roof | Anteromedial. (Anki)
+T | The olfactory bulb lies in a fossa at the posterolateral cribriform angle | (Anki)
+F | The orbital roof is concave toward the brain | It is convex, H-ridged. (Anki)
+
+# MCF | Concerning the MCF (Anki deck): | 1
+T | The MCF is butterfly-shaped | (Anki)
+F | The chiasma lies directly in the prechiasmatic groove | At a higher level well behind it. (Anki)
+T | The lingula is the lateral ridge of the carotid groove | (Anki)
+F | The greater petrosal runs below the fibrous floor of the foramen lacerum | Above it, below the ganglion and ICA. (Anki)
+
+# MCF | Concerning the petrous apex (Anki deck): | 1
+T | The petroclinoid ligament reaches halfway up the dorsum sellae | (Anki)
+F | VI grooves the petrous apex lateral to the apical spike | Medial to it, with the inferior petrosal sinus. (Anki)
+T | The lesser petrosal groove points towards foramen ovale | (Anki)
+F | The arcuate eminence lies lateral to the groove at the petrous border | Medial to it. (Anki)
+
+# MCF | Concerning the foramina (Anki deck): | 1
+T | MMA grooves are made by meningeal 'veins', really dural sinuses | (Anki)
+F | Foramen ovale lies behind the trigeminal impression | In front of it. (Anki)
+T | The nervus spinosus often runs with the accessory meningeal artery in foramen ovale | (Anki)
+F | Foramen rotundum opens back into the infratemporal fossa | Forward into the pterygopalatine fossa. (Anki)
+
+# MCF | Concerning the MCF walls (Anki deck): | 1
+T | The nervus spinosus perforates the squamopetrous junction to the mastoid | (Anki)
+F | The sphenoparietal sinus runs on the floor of the MCF | Below the lesser wing, in the roof. (Anki)
+T | The SOF lies between the greater and lesser wings | (Anki)
+F | The lateral MCF wall is mainly petrous bone | Greater wing in front, squamous temporal behind. (Anki)
+
+# PCF | Concerning the PCF (Anki deck): | 1
+T | The transverse groove that starts with the straight sinus is usually the left | (Anki)
+F | The internal occipital protuberance lies above the external | Opposite it. (Anki)
+T | The larger jugular foramen usually receives the superior sagittal flow | (Anki)
+F | The condylar canal runs forward to the hypoglossal canal | Back to open behind the condyle. (Anki)
+
+# PCF | Concerning the clivus (Anki deck): | 1
+T | The jugular tubercle is the line of basiocciput–lateral part fusion | (Anki)
+F | The hypoglossal canal runs almost vertically | Obliquely, almost transversely. (Anki)
+T | IX, X, XI lie in the groove behind the jugular tubercle | (Anki)
+F | The internal occipital crest attaches the tentorium | It attaches the falx cerebelli. (Anki)
+
+# Frontal bone | Concerning the frontal bone (Anki deck): | 1
+T | The trochlear mark lies below the frontal sinus floor | (Anki)
+F | The foramen caecum perforates the frontal bone in 20% | Only 1%; it is a blind pit. (Anki)
+T | The frontal bone ossifies wholly in membrane from two centres | (Anki)
+F | The metopic suture usually unites at 6 years | Usually in the second year. (Anki)
+
+# Sphenoid | Concerning the sphenoid (Anki deck): | 1
+T | The smooth pterygoid process below the foramina is the posterior wall of the pterygopalatine fossa | (Anki)
+F | The sphenoid sinus septum is always midline | It is always deviated. (Anki)
+T | The vomer ala fits under the vaginal process | (Anki)
+F | In the temporal fossa the greater wing overlaps the squamous temporal | The squamous overlaps there; the reverse in the infratemporal fossa. (Anki)
+
+# Sphenoid | Concerning sphenoid ossification (Anki deck): | 1
+T | The sphenoid body and lesser wing ossify in cartilage | (Anki)
+F | The pterygoid plates ossify in cartilage | In membrane. (Anki)
+T | The frontal articulation bridges the SOF between the wings | (Anki)
+F | The ethmoid labyrinth articulates lateral to the optic canal | Medial to it. (Anki)
+
+# Temporal bone | Concerning the petrous bone (Anki deck): | 1
+T | The ICA bends through a right angle in the carotid canal | (Anki)
+F | The jugular bulb lies far from the middle ear floor | Very close to the floor. (Anki)
+T | The vestibular aqueduct opens under a tiny curtain of bone | (Anki)
+F | The styloid process ossifies at the eighth week | At the end of pregnancy; squamous and tympanic at 8 weeks. (Anki)
+
+# Occipital ossification | Concerning occipital ossification (Anki deck): | 1
+T | Only the squamous part above the highest nuchal line ossifies in membrane | (Anki)
+F | Occipital centres appear at the end of the fourth month | At the end of the second month. (Anki)
+T | At birth the occipital is in four parts | (Anki)
+F | Jugular parts fuse with the basiocciput when milk teeth complete | At 6 years as permanent teeth erupt. (Anki)
+
+# Occipital ossification | Concerning skull base growth (Anki deck): | 1
+T | Basiocciput–basisphenoid fusion coincides with completed permanent dentition | (Anki)
+F | Skull base growth narrows the nasopharynx | It keeps the nasopharynx patent. (Anki)
+T | Petromastoid ossifies in cartilage at mid-pregnancy | (Anki)
+F | Squamous occipital and jugular parts fuse at 6 years | At the end of the second year. (Anki)
+
+# Parietal bone | Concerning the parietal bone (Anki deck): | 1
+T | The inferior parietal border is overlapped by the squamous temporal | (Anki)
+F | Sidedness is best told from the sigmoid groove | MMA grooves are more useful. (Anki)
+T | The anteroinferior angle meets the sphenoid | (Anki)
+F | The parietal ossifies in cartilage | In membrane before the 8th week. (Anki)
+
+# Foramen ovale | Concerning foramen ovale contents (Anki deck): | 1
+T | It transmits V3 and the accessory meningeal artery | (Anki)
+F | It transmits the middle meningeal artery | That uses foramen spinosum. (Anki)
+T | It may transmit the lesser petrosal nerve and emissary veins | (Anki)
+T | The otic ganglion lies just below it | (Anki)

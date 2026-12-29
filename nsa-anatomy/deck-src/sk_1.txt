@@ -1,0 +1,138 @@
+## sk
+# Vault | Concerning the skull vault (Anki deck): | 1
+T | The coronal suture joins frontal and parietal bones | (Anki)
+F | The metopic suture is between the parietal bones | It persists when the two frontal halves fail to fuse. (Anki)
+T | The bregma is the site of the anterior fontanelle | (Anki)
+F | The coronal suture is tortuous for 3 cm beside the bregma | It is straight for 3 cm, then tortuous. (Anki)
+
+# Vault | Concerning the sagittal suture and lambda (Anki deck): | 1
+T | The sagittal suture is straight for 3 cm, tortuous for 5 cm, then straight | (Anki)
+F | The parietal foramen transmits an emissary vein from the transverse sinus | From the superior sagittal sinus. (Anki)
+T | The lambda is where both parietals meet the occipital | (Anki)
+F | The lambdoid suture joins the parietals to the basiocciput | To the squamous occipital. (Anki)
+
+# Vault | Concerning sutural bones (Anki deck): | 1
+T | Wormian bones are commonest along the lambdoid suture | (Anki)
+F | The interparietal bone is a true Wormian bone | It is commonly mistaken for one; it is unfused occipital. (Anki)
+T | Temporalis fascia attaches to the superior temporal line | And the strip between the lines. (Anki)
+F | The pterygomaxillary ligament runs from maxillary tuberosity to lateral pterygoid plate | To the tip of the hamulus; buccinator arises from it. (Anki)
+
+# Base | Concerning the external base (Anki deck): | 1
+T | The intermaxillary suture projects forward as the anterior nasal spine | (Anki)
+F | The foramen spinosum lies in the pterygoid tubercle | It perforates the base of the sphenoid spine. (Anki)
+T | The scaphoid fossa lies lateral to the pterygoid tubercle | (Anki)
+F | The pharyngeal tubercle attaches the buccopharyngeal fascia only | Prevertebral and pharyngobasilar fascia. (Anki)
+
+# Temporal bone | Concerning the temporal bone (Anki deck): | 1
+T | The jugular process articulates with the mastoid temporal | (Anki)
+F | The temporal bone has three parts | Four: petrous, squamous, tympanic, styloid. (Anki)
+T | The foramen lacerum transmits only minute emissary veins | (Anki)
+F | The foramen lacerum lies between petrous apex and lesser wing | Between basiocciput and greater wing. (Anki)
+
+# Jugular foramen | Concerning the jugular foramen (Anki deck): | 1
+T | It is divided by two dural septa into three compartments | (Anki)
+F | IX passes through the posterior compartment | The anterior; the bulb is posterior. (Anki)
+T | IX and XI lie more lateral than X | (Anki)
+F | The cochlear canaliculus opens in the hypoglossal canal | In the jugular foramen at the glossopharyngeal notch. (Anki)
+
+# Tympanic part | Concerning the tympanic part (Anki deck): | 1
+T | It is a C-shaped scroll at 45° anteromedially, open above | (Anki)
+F | The vaginal process is indented by the mastoid | By the styloid process. (Anki)
+T | The stylomandibular ligament runs from vaginal process to mandibular angle | (Anki)
+F | The deep parotid fascia attaches as far medially as the jugular foramen | As far as the carotid canal. (Anki)
+
+# Tympanic part | Concerning the tympanic part (Anki deck): | 1
+T | The auricular branch of X emerges between tympanic and mastoid parts | (Anki)
+F | The postglenoid tubercle is an official term | It is the 'unofficial' name for a squamous flange. (Anki)
+T | The suprameatal spine completes the bony meatal ring | (Anki)
+F | The mastoid antrum lies 5 mm deep to the suprameatal triangle | About 15 mm. (Anki)
+
+# Squamotympanic fissure | Concerning the squamotympanic fissure (Anki deck): | 1
+T | It runs through the mandibular fossa | (Anki)
+F | The tegmen tympani arises from the squamous part | From the petrous part. (Anki)
+T | The petrosquamous fissure lies in front of the tegmen | For the jaw joint capsule. (Anki)
+F | The chorda tympani uses the petrosquamous fissure | The petrotympanic fissure. (Anki)
+
+# Tegmen tympani | Concerning the tegmen and mandibular fossa (Anki deck): | 1
+T | The tegmen flange forms the lateral boundary of the bony auditory tube | (Anki)
+F | The mandibular fossa is part of the tympanic bone | Squamous part. (Anki)
+T | The articular tubercle lies at the front of the mandibular fossa | (Anki)
+F | The TMJ capsule attaches behind the articular tubercle | Along a line in front of it. (Anki)
+
+# Infratemporal surface | Concerning the infratemporal surface (Anki deck): | 1
+T | The upper head of lateral pterygoid arises from the infratemporal surface | (Anki)
+F | The foramen of Vesalius lies lateral to foramen ovale | Medial; it joins cavernous sinus to pterygoid plexus. (Anki)
+T | The petrosal foramen transmits the lesser petrosal nerve | Behind foramen ovale. (Anki)
+F | Without these inconstant foramina their contents use foramen spinosum | They use foramen ovale. (Anki)
+
+# Pterygoid plates | Concerning the pterygoid plates (Anki deck): | 1
+T | Tensor palati arises between scaphoid fossa and sphenoid spine | And the cartilaginous auditory tube. (Anki)
+F | The lateral pterygoid plate bounds the nose posteriorly | The medial plate does. (Anki)
+T | The hamulus is the lower end of the medial plate | (Anki)
+F | Tensor palati arises from the hamulus | It turns round the hamulus; it arises from the scaphoid fossa. (Anki)
+
+# Pterygoid plates | Concerning the hamulus (Anki deck): | 1
+T | Buccinator and superior constrictor relate to the hamulus | With tensor palati. (Anki)
+F | The pterygoid canal lies in line with the lateral pterygoid plate | In line with the medial plate. (Anki)
+T | The medial plate articulates with the vomer and palatine | (Anki)
+F | The vomerovaginal canal lies in the floor of the nose | In the roof. (Anki)
+
+# Pterygoid plates | Concerning canals near the plates (Anki deck): | 1
+T | The vomerovaginal canal carries a pharyngeal branch of the sphenopalatine artery | (Anki)
+F | The palatovaginal canal opens 2 cm in front of the posterior vault | About half a centimetre in front. (Anki)
+T | The palatovaginal canal connects the pterygopalatine region and nose | (Anki)
+F | The lateral pterygoid plate attaches at the posterior pole of foramen ovale | At the anterior pole. (Anki)
+
+# Palate | Concerning the palate (Anki deck): | 1
+T | The lateral plate gives the lower head of lateral pterygoid laterally | Medial pterygoid medially. (Anki)
+F | The pterygoid notch is filled by the maxillary tuberosity | By the pyramidal process of the palatine. (Anki)
+T | The greater palatine foramen lies between palatine and maxilla | (Anki)
+F | The palatine crest ends in the anterior nasal spine | In the posterior nasal spine. (Anki)
+
+# Cranial vault interior | Concerning the vault interior (Anki deck): | 1
+T | Sutures ossify from within outward | About age 40. (Anki)
+F | Pits lateral to the sagittal groove are for emissary veins | For arachnoid granulations. (Anki)
+T | The anterior cranial fossa is level with the upper orbital margin | (Anki)
+F | The middle cranial fossa is level with the lower zygomatic border | With the upper border of the arch. (Anki)
+
+# Anterior cranial fossa | Concerning the ACF (Anki deck): | 1
+T | The tentorium's surface marking follows the superior nuchal line | (Anki)
+F | The ACF posterior border is the greater wing | The lesser wing. (Anki)
+T | The anterior MMA branch tunnels briefly at the pterion | (Anki)
+F | The optic canal lies in the anterior cranial fossa | In the middle fossa. (Anki)
+
+# Anterior cranial fossa | Concerning the jugum (Anki deck): | 1
+T | The anterior margin of the prechiasmatic groove divides ACF from MCF centrally | (Anki)
+F | The jugum joins the greater wings | It joins the lesser wings. (Anki)
+T | The jugum articulates anteriorly with the cribriform plate | (Anki)
+F | The squamous frontal is the largest ACF contributor | The orbital part is. (Anki)
+
+# Anterior cranial fossa | Concerning the foramen caecum (Anki deck): | 1
+T | The falx plugs the foramen caecum | Like a huge Sharpey fibre. (Anki)
+F | The crista galli lies on the lesser wing | On the cribriform plate midline. (Anki)
+T | The dorsum sellae ends in the posterior clinoid processes | (Anki)
+F | The diaphragma sellae roofs only the pituitary fossa | It roofs the fossa and cavernous sinuses. (Anki)
+
+# Sella | Concerning the sella (Anki deck): | 1
+T | The diaphragma sellae is pierced by the stalk and ICA | (Anki)
+F | The carotid groove lies on the posterior clinoid | On the medial edge of the anterior clinoid. (Anki)
+T | The middle clinoid lies at the lateral end of the tuberculum | (Anki)
+F | The pterygoid canal lies higher and more lateral than foramen rotundum | Lower and more medial. (Anki)
+
+# Pterygopalatine fossa | Concerning the pterygopalatine fossa (Anki deck): | 1
+T | Its posterior boundary is the pterygoid process | (Anki)
+F | Its medial wall is the lateral pterygoid plate | The perpendicular plate of the palatine. (Anki)
+T | Its lateral boundary is the pterygomaxillary fissure | (Anki)
+F | The spheno-occipital synchondrosis ossifies at 15 years | At about 25 years. (Anki)
+
+# Ossification | Concerning skull ossification (Anki deck): | 1
+T | Middle and posterior fossa floors ossify in cartilage | (Anki)
+F | The cranial vault ossifies in cartilage | In membrane. (Anki)
+T | The parietal centre appears in the 8th week at the eminence | (Anki)
+F | Basiocciput fuses with the jugular parts at 2 years | At 6 years; jugular with squamous at 2. (Anki)
+
+# Ethmoid | Concerning the ethmoid (Anki deck): | 1
+T | The musculotubular upper semicanal is for tensor tympani | (Anki)
+F | The ethmoid labyrinth roof is the cribriform plate | The orbital frontal bone. (Anki)
+T | The lacrimal bone completes the labyrinth anteriorly | (Anki)
+F | The sphenoid rostrum articulates with the vomer at the upper septum | With the perpendicular plate of the ethmoid. (Anki)
