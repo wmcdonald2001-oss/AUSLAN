@@ -1,0 +1,138 @@
+## cn
+# Hypoglossal | Concerning XII roots (Anki deck): | 1
+T | XII fibres pass through the inferior olivary nucleus | (Anki)
+F | XII rootlets emerge lateral to the olive | Between pyramid and olive. (Anki)
+T | A dural flange separating XII roots sometimes ossifies | (Anki)
+F | IV, V and VIII are the nerves most often injured by head trauma | I, II, III, VI and VII are. (Anki)
+
+# Olfactory | Concerning olfactory pathway (Anki deck): | 1
+T | The olfactory arrangement is unique and 'primitive' | (Anki)
+F | Olfaction has no visceral reflex pathways | Polysynaptic paths reach hypothalamic and brainstem nuclei. (Anki)
+T | Retinal ganglion cells lie on the vitreous surface | (Anki)
+F | LGB fibres pass through the sublentiform capsule | Retrolentiform. (Anki)
+
+# Oculomotor | Concerning III fibres (Anki deck): | 1
+T | III has about 24000 fibres | (Anki)
+F | III fibres pass medial to the red nucleus | Through red nucleus and substantia nigra. (Anki)
+T | In the cavernous sinus III lies above VI | (Anki)
+F | III enters the ring at its lateral end | Medial end of the SOF. (Anki)
+
+# Oculomotor | Concerning divisions (Anki deck): | 1
+T | Inferior division breaks into three branches | (Anki)
+F | Edinger–Westphal fibres lie in the distal nerve to inferior oblique | The proximal part. (Anki)
+T | Some afferent corneal fibres traverse the ciliary ganglion | (Anki)
+F | Loss of III sympathetic fibres causes mydriasis | Partial ptosis. (Anki)
+
+# Trochlear | Concerning IV (Anki deck): | 1
+T | IV nucleus lies near midline in the aqueduct floor | (Anki)
+F | IV becomes lowest in the SOF | Uppermost after III crosses medially. (Anki)
+T | IV runs between PCA and SCA | (Anki)
+F | IV's dorsal exit significance is known | Not understood. (Anki)
+
+# Trigeminal | Concerning sensory nuclei (Anki deck): | 1
+T | Mesencephalic nucleus handles proprioception of eye and facial muscles too | (Anki)
+F | Main sensory nucleus mediates pain | Touch. (Anki)
+T | Pain is classically 'upside-down' in the spinal nucleus | V1 lowest. (Anki)
+F | Fibres to the main nucleus come from mesencephalic cells | From the trigeminal ganglion. (Anki)
+
+# Trigeminal | Concerning divisions (Anki deck): | 1
+T | V3 passes straight down to the foramen ovale | (Anki)
+F | V1 and V3 run in the cavernous lateral wall | V1 and V2. (Anki)
+T | V1 breaks into three branches at the SOF | (Anki)
+F | V2 leaves the lower ganglion | The middle part. (Anki)
+
+# Ophthalmic | Concerning lacrimal and frontal (Anki deck): | 1
+T | Lacrimal supplies a fingertip area of lateral upper lid | (Anki)
+F | Frontal nerve passes inside the tendinous ring | Just lateral to it. (Anki)
+T | Supratrochlear supplies a narrow midline forehead strip | (Anki)
+F | Frontal divides behind the orbital apex | Just behind the supraorbital margin. (Anki)
+
+# Nasociliary | Concerning nasociliary (Anki deck): | 1
+T | It becomes anterior ethmoidal then external nasal | (Anki)
+F | It passes below the optic nerve | Above it. (Anki)
+T | Posterior ethmoidal arises proximal to infratrochlear | (Anki)
+F | Long ciliary nerves usually number eight | Usually two. (Anki)
+
+# Maxillary | Concerning V2 (Anki deck): | 1
+T | V2 is the nerve of the maxillary process of arch 1 | (Anki)
+F | Ganglionic branches are many thin twigs | A single stout trunk. (Anki)
+T | Nasopalatine supplies gum behind the incisors | (Anki)
+F | Greater palatine canal lies between maxilla and pterygoid | Palatine perpendicular plate and maxilla. (Anki)
+
+# Maxillary | Concerning zygomatic and PSA (Anki deck): | 1
+T | Zygomaticotemporal pierces temporalis fascia | (Anki)
+F | All three PSA branches enter the maxilla | Two enter; third pierces buccinator for gum. (Anki)
+T | Infraorbital communications with VII are proprioceptive | (Anki)
+F | Labial branches supply only lip skin | Skin, mucosa and gum to second premolar. (Anki)
+
+# Mandibular | Concerning V3 trunk (Anki deck): | 1
+T | Nervus spinosus supplies the posterior half of MCF dura | (Anki)
+F | Nerve to medial pterygoid supplies tensor veli palati only | Both tensors. (Anki)
+T | Masseteric nerve passes behind temporalis | (Anki)
+F | Middle temporal nerve always exists | Sometimes. (Anki)
+
+# Inferior alveolar | Concerning IAN (Anki deck): | 1
+T | IAN supplies the posterior five teeth | (Anki)
+F | Incisive branch stays strictly ipsilateral | Overlaps to opposite central incisor. (Anki)
+T | Submental vessels accompany nerve to mylohyoid | (Anki)
+F | Mylohyoid nerve groove is behind its vessels | Made by accompanying vessels. (Anki)
+
+# Lingual | Concerning lingual (Anki deck): | 1
+T | Lingual grooves the mandible below the last molar | (Anki)
+F | Lingual passes above superior constrictor | Under its free lower border. (Anki)
+T | Chorda secretomotor fibres relay in submandibular ganglion | (Anki)
+F | Lingual gingival branch supplies buccal gum | Lingual gum. (Anki)
+
+# Abducent | Concerning VI course (Anki deck): | 1
+T | VI turns up between AICA and pons | (Anki)
+F | VI enters the superior petrosal sinus | Inferior petrosal sinus at petrous apex. (Anki)
+T | VI enters lateral rectus one-third along | (Anki)
+F | Facial nucleus lies superficially | Deep in lower pontine reticular formation. (Anki)
+
+# Facial | Concerning VII course (Anki deck): | 1
+T | VII runs above the vestibule in the petrous bone | (Anki)
+F | Greater petrosal traction causes bleeding at stylomastoid foramen | At the geniculate ganglion. (Anki)
+T | Greater and deep petrosal pass through the pterygoid canal | (Anki)
+F | Taste fibres synapse in pterygopalatine ganglion | Pass straight through. (Anki)
+
+# Chorda | Concerning chorda tympani (Anki deck): | 1
+T | It grooves the medial side of the sphenoid spine | (Anki)
+F | It joins lingual 5 cm below skull | Just above / about 2 cm. (Anki)
+T | Pterygopalatine ganglion has five territories | (Anki)
+F | Lacrimal fibres pass up the medial orbital wall | Lateral wall. (Anki)
+
+# Cochlear | Concerning cochlear nerve (Anki deck): | 1
+T | It has about 30000 fibres | (Anki)
+F | Cochlear nuclei lie in the superior peduncle | Inferior peduncle. (Anki)
+T | Some lateral lemniscus fibres relay in inferior colliculus | (Anki)
+F | Vestibular nerve has 30000 fibres | About 18000. (Anki)
+
+# Vestibular | Concerning vestibular (Anki deck): | 1
+T | Posterior ampulla nerve uses the foramen singulare | (Anki)
+F | Maculae serve kinetic balance | Static; ampullae kinetic. (Anki)
+T | Lateral vestibulospinal is a key extrapyramidal tract | (Anki)
+F | IX secretomotor nucleus is in the upper pons | Lowest pons, rostral to dorsal vagal. (Anki)
+
+# IX | Concerning IX (Anki deck): | 1
+T | A dural septum separates IX from X and XI | (Anki)
+F | Lesser petrosal reaches otic ganglion via rotundum | Ovale or petrosal foramen. (Anki)
+T | Tonsillar branch is afferent | (Anki)
+F | Carotid sinus nerve links with cerebellum | With reticular autonomic groups. (Anki)
+
+# X | Concerning X roots (Anki deck): | 1
+T | X crosses below IX and above XI rootlets | (Anki)
+F | NTS gets taste from the anterior tongue via X | Epiglottic taste via X. (Anki)
+T | Inferior ganglion distends X below the skull | (Anki)
+F | Left RLN has a shorter course | Longer, round ligamentum. (Anki)
+
+# XI | Concerning XI roots (Anki deck): | 1
+T | Spinal accessory nucleus lies in C1–5/6 anterior horn | (Anki)
+F | Spinal root passes under denticulate teeth | Over the upper tooth. (Anki)
+T | Cranial root really belongs to X | (Anki)
+F | XI in neck passes over scalenus anterior | Over levator scapulae. (Anki)
+
+# XII | Concerning XII course (Anki deck): | 1
+T | XII spirals outside arteries but deep to veins | (Anki)
+F | XII lies on ICA, ECA and facial arteries | Occipital, ECA, lingual. (Anki)
+T | XII meningeal branch supplies dura around foramen magnum | (Anki)
+T | XII nucleus fibres supply nothing outside the tongue | (Anki)
