@@ -1,0 +1,120 @@
+## cns
+# General plan | Concerning brain divisions (Anki deck): | 1
+T | The midbrain's cavity is the aqueduct | (Anki)
+F | The hindbrain comprises midbrain, pons and medulla | Pons, medulla and cerebellum. (Anki)
+T | The orbital frontal surface is slightly concave | (Anki)
+F | Lobes are named after adjacent sulci | After adjacent cranial bones. (Anki)
+
+# Sulci | Concerning lateral surface (Anki deck): | 1
+T | The lateral surface part of the Sylvian fissure is its posterior ramus | (Anki)
+F | The opercula overlie the claustrum | They overlie the insula. (Anki)
+T | Superior, middle and inferior frontal gyri lie in front of precentral | (Anki)
+F | Gyral patterns are identical between brains | No two are identical, but similar. (Anki)
+
+# Medial surface | Concerning medial surface (Anki deck): | 1
+T | Medial frontal gyrus reaches the superior border | (Anki)
+F | Parieto-occipital sulcus is confined to the medial surface | It extends onto the superolateral surface. (Anki)
+T | The calcarine sulcus matters for the visual area | (Anki)
+F | Much medial temporal surface is hidden from below | Much is seen from the inferior view. (Anki)
+
+# Basal nuclei | Concerning basal nuclei (Anki deck): | 1
+T | Caudate and putamen are universally linked | (Anki)
+F | The lentiform nucleus is visible on the brain surface | It is completely buried. (Anki)
+T | The amygdala connects to the caudate tail tip | (Anki)
+F | The claustrum lies medial to the putamen | Lateral. (Anki)
+
+# Basal nuclei | Concerning function (Anki deck): | 1
+T | Basal nuclei control rate, range and coordination | (Anki)
+F | Striatum is the output side | It is the input side. (Anki)
+T | Subthalamic fasciculus crosses the internal capsule | (Anki)
+F | Parkinsonism shows increased nigrostriatal dopamine | Decreased. (Anki)
+
+# White matter | Concerning fibres (Anki deck): | 1
+T | Most commissural fibres are in the corpus callosum | (Anki)
+F | Internal capsule lies medial to the thalamus | Lateral to thalamus and caudate head. (Anki)
+T | Corona radiata is the fan from the capsule | (Anki)
+F | Anterior limb carries corticospinal fibres | Frontopontine. (Anki)
+
+# Internal capsule | Concerning capsule (Anki deck): | 1
+T | Genu carries corticonuclear fibres | (Anki)
+F | Corticospinal fibres decussate in the pons | In the lower medulla. (Anki)
+T | Corticopontine fibres (~20 million) are the largest group | (Anki)
+F | Capsular lesions give flaccid paralysis permanently | Spastic UMN signs. (Anki)
+
+# Corpus callosum | Concerning callosum (Anki deck): | 1
+T | It has about 100 million fibres | (Anki)
+F | Forceps major goes to the frontal lobes | Occipital; forceps minor frontal. (Anki)
+T | Genu bends sharply backward | (Anki)
+F | Splenium is thin | Thick rounded end. (Anki)
+
+# Cortex | Concerning sensorimotor areas (Anki deck): | 1
+T | MsI includes motor and premotor regions | (Anki)
+F | All motor fibres arise in precentral cortex | Many arise elsewhere. (Anki)
+T | SmI includes areas 3, 1, 2 | (Anki)
+F | Broca's areas are 41 and 42 | 44 and 45. (Anki)
+
+# Visual | Concerning visual cortex (Anki deck): | 1
+T | Stria of Gennari marks the striate cortex | (Anki)
+F | Visual association cortex has the stria | It lacks it. (Anki)
+T | SmI and SmII get large thalamic input | (Anki)
+F | Field and retinal halves are the same | Don't confuse them. (Anki)
+
+# Visual path | Concerning optic nerve (Anki deck): | 1
+T | The optic nerve is a CNS tract | (Anki)
+F | The left tract carries right retinal halves | Left halves of each retina. (Anki)
+T | Ganglion cells correspond to second neurons | (Anki)
+F | LGB has three layers | Six layers. (Anki)
+
+# Optic tract | Concerning tract (Anki deck): | 1
+T | The tract curls round the cerebral peduncle | (Anki)
+F | Distal orbital optic nerve has no central artery supply | Distally it does. (Anki)
+T | Superior colliculus sends tectobulbar fibres | (Anki)
+F | Optic radiation runs to the frontal pole | To calcarine cortex. (Anki)
+
+# Limbic | Concerning limbic system (Anki deck): | 1
+T | Some include the hypothalamus | (Anki)
+F | Olfactory tract axons are from tufted cells only | From mitral cells. (Anki)
+T | Fornix crura join at commissure of fornix | (Anki)
+F | Olfactory bulb lies at the posterior end of tract | Anterior. (Anki)
+
+# Ventricles | Concerning choroid plexus (Anki deck): | 1
+T | Ependyma contacts pia to allow plexus invagination | (Anki)
+F | The ventricle opens onto the surface | Without opening. (Anki)
+T | Fourth ventricle lies in pons and medulla | (Anki)
+F | CT replaced only MRI | They replaced ventriculography. (Anki)
+
+# Lateral ventricle | Concerning shape (Anki deck): | 1
+T | Skulls and ventricles are asymmetric | (Anki)
+F | The lateral ventricle lies wholly in white matter | Medially against pia. (Anki)
+T | Choroid fissure lips meet around the plexus | (Anki)
+F | Caudate head lies in the roof | In the floor. (Anki)
+
+# Lateral ventricle | Concerning horns (Anki deck): | 1
+T | Fornix lies on the thalamus with plexus between | (Anki)
+F | Inferior horn floor laterally is hippocampus | Medially hippocampus; laterally collateral eminence. (Anki)
+T | Collateral trigone is at the posterior junction | (Anki)
+F | Lamina terminalis is white matter | Thin grey plate. (Anki)
+
+# Diencephalon | Concerning third ventricle (Anki deck): | 1
+T | Floor and roof converge posteriorly | (Anki)
+F | Septum pellucidum has a known function | Unknown. (Anki)
+T | Interthalamic adhesion occurs in 60% | (Anki)
+F | Subthalamus is rostral hypothalamus | Caudal part merging with midbrain. (Anki)
+
+# Hypothalamus | Concerning hypothalamus (Anki deck): | 1
+T | Supraoptic axons run in the stalk | (Anki)
+F | Hypothalamic sympathetic axons go to anterior horns | Lateral grey columns. (Anki)
+T | Medullary stria lies on thalamus | (Anki)
+F | Pial roof reaches back to the posterior commissure | Habenular commissure. (Anki)
+
+# Pineal | Concerning pineal (Anki deck): | 1
+T | It lacks a blood–brain barrier | (Anki)
+F | It is over 1 cm long | Under half a centimetre. (Anki)
+T | Brain sand also occurs in choroid plexus | (Anki)
+F | Pineal lies below inferior colliculi | Above superior colliculi. (Anki)
+
+# Thalamus | Concerning thalamus (Anki deck): | 1
+T | It is part of the diencephalon, not hemisphere | (Anki)
+F | MGB lies on the thalamus surface above | On the midbrain. (Anki)
+T | Pulvinar is on the external surface | (Anki)
+T | Thalamus is roughly wedge-shaped | (Anki)

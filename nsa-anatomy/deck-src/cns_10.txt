@@ -1,0 +1,96 @@
+## cns
+# Cord grey | Concerning horns (Anki deck): | 1
+T | Grey matter is H-shaped, especially thoracic | (Anki)
+F | The lateral horn spans C8–L3 | T1–L2. (Anki)
+T | S2–4 have parasympathetic lateral cell groups | (Anki)
+F | Rexed laminae were defined in primates first | In the cat. (Anki)
+
+# Cord white | Concerning columns (Anki deck): | 1
+T | Lamina II is the gelatinous substance | (Anki)
+F | Posterior column contains corticospinal fibres | Wholly gracile and cuneate. (Anki)
+T | Anterior roots divide lateral and anterior columns | (Anki)
+F | Cord tracts are sharply circumscribed | Much intermingling. (Anki)
+
+# Pathways | Concerning neurons (Anki deck): | 1
+T | First sensory neurons lie outside the CNS | (Anki)
+F | Lower motor neurons are cortical | Anterior horn cells. (Anki)
+T | Brainstem nuclei can be driven by light and sound reflexes | (Anki)
+F | Corticopontocerebellar path is direct corticospinal | It is indirect. (Anki)
+
+# Dorsal columns | Concerning posterior columns (Anki deck): | 1
+T | Lowest segments lie nearest midline | (Anki)
+F | Dorsal column fibres enter laterally | Medial side of root. (Anki)
+T | Romberg's sign tests posterior columns | (Anki)
+F | Cerebellar ataxia worsens greatly with eyes shut | Little difference. (Anki)
+
+# Dorsal columns | Concerning tests (Anki deck): | 1
+T | Two-point threshold on finger pads is 3 mm | (Anki)
+F | Two-point test spares the cortex | It involves cortex. (Anki)
+T | Stereognosis involves cortex | (Anki)
+F | Third neurons project to MsI | To SmI. (Anki)
+
+# Anterolateral | Concerning pain tract (Anki deck): | 1
+T | It lies in front of the denticulate attachment | (Anki)
+F | Slow pain uses A-delta fibres | C fibres. (Anki)
+T | Lissauer fibres run one or two segments | (Anki)
+F | It arises from laminae II and III | I and V. (Anki)
+
+# Anterolateral | Concerning crossing (Anki deck): | 1
+T | Crossing grows more oblique higher up | (Anki)
+F | Sacral fibres lie deepest | Most lateral; cervical deepest. (Anki)
+T | 90% of fibres end in the reticular formation | (Anki)
+F | Ia fibres facilitate pain cells | They inhibit. (Anki)
+
+# Pain | Concerning pain modulation (Anki deck): | 1
+T | Supraspinal inhibition comes via reticular formation | (Anki)
+F | Pinch tests superficial pain | Deep pain; pinprick superficial. (Anki)
+T | Cordotomy cuts lateral anterolateral tract | (Anki)
+F | Cordotomy relief is permanent | Rarely beyond months to 2 years. (Anki)
+
+# Spinocerebellar | Concerning tracts (Anki deck): | 1
+T | Posterior spinocerebellar comes from Clarke's column | (Anki)
+F | Anterior spinocerebellar uses the inferior peduncle | Superior peduncle via midbrain. (Anki)
+T | Anterior tract cells are mainly lamina VII | (Anki)
+F | Clarke's column extends to C1 | Not above T1. (Anki)
+
+# Corticospinal | Concerning terminations (Anki deck): | 1
+T | 98% end on interneurons | (Anki)
+F | 2% direct fibres are from granule cells | Betz cells. (Anki)
+T | About 55% end on cervical segments | (Anki)
+F | Lateral tract grows larger descending | Smaller. (Anki)
+
+# UMN | Concerning UMN signs (Anki deck): | 1
+T | Pure pyramidal lesion gives flaccid paralysis | (Anki)
+F | Spasticity is due to pyramidal loss alone | Concomitant extrapyramidal involvement. (Anki)
+T | Extensor plantar indicates UMN lesion | (Anki)
+F | Hemisphere tracts lie close so lesions are bilateral | Brainstem/cord tracts lie close. (Anki)
+
+# Cord blood | Concerning spinal arteries (Anki deck): | 1
+T | Posterior spinal arteries are often double | (Anki)
+F | Every segment keeps radicular arteries in adults | Most disappear. (Anki)
+T | Adamkiewicz usually is T10/T11 | (Anki)
+F | Surface anastomoses are large | Very small. (Anki)
+
+# Cord veins | Concerning veins (Anki deck): | 1
+T | Spinal veins anastomose freely | (Anki)
+F | Veins drain via the anterior spinal artery | Along nerve roots. (Anki)
+T | Sacral fibres lie nearest the surface | (Anki)
+F | Radicular feeders are constant | Very variable. (Anki)
+
+# Cord injury | Concerning syndromes (Anki deck): | 1
+T | Transection flaccidity becomes spastic in weeks | (Anki)
+F | Brown-Séquard loses pain on the same side | Contralateral. (Anki)
+T | Central cord follows hyperextension | (Anki)
+F | Anterior spinal syndrome loses touch | Touch intact. (Anki)
+
+# Brainstem plan | Concerning nuclei columns (Anki deck): | 1
+T | Branchial cells supply arch derivatives | (Anki)
+F | Somatic motor nuclei lie laterally | Near the midline. (Anki)
+T | Neurobiotaxis alters cell group positions | (Anki)
+F | Edinger–Westphal migrated caudally | Cranially and medially. (Anki)
+
+# Brainstem plan | Concerning afferent order (Anki deck): | 1
+T | Afferents run visceral, branchial, somatic medial to lateral | (Anki)
+F | NTS receives taste only | Taste and visceral afferents. (Anki)
+T | Ambiguus is laminated craniocaudally | (Anki)
+T | Branchial motor nuclei lie more lateral than somatic | (Anki)

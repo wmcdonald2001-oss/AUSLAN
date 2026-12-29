@@ -612,6 +612,470 @@
    "src": "Your Anki deck (every card)"
   },
   {
+   "t": "Cord grey",
+   "y": 1,
+   "s": "Concerning horns (Anki deck):",
+   "o": [
+    [
+     "Grey matter is H-shaped, especially thoracic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral horn spans C8–L3",
+     0,
+     "T1–L2. (Anki)"
+    ],
+    [
+     "S2–4 have parasympathetic lateral cell groups",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rexed laminae were defined in primates first",
+     0,
+     "In the cat. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cord white",
+   "y": 1,
+   "s": "Concerning columns (Anki deck):",
+   "o": [
+    [
+     "Lamina II is the gelatinous substance",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior column contains corticospinal fibres",
+     0,
+     "Wholly gracile and cuneate. (Anki)"
+    ],
+    [
+     "Anterior roots divide lateral and anterior columns",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cord tracts are sharply circumscribed",
+     0,
+     "Much intermingling. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pathways",
+   "y": 1,
+   "s": "Concerning neurons (Anki deck):",
+   "o": [
+    [
+     "First sensory neurons lie outside the CNS",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower motor neurons are cortical",
+     0,
+     "Anterior horn cells. (Anki)"
+    ],
+    [
+     "Brainstem nuclei can be driven by light and sound reflexes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Corticopontocerebellar path is direct corticospinal",
+     0,
+     "It is indirect. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dorsal columns",
+   "y": 1,
+   "s": "Concerning posterior columns (Anki deck):",
+   "o": [
+    [
+     "Lowest segments lie nearest midline",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dorsal column fibres enter laterally",
+     0,
+     "Medial side of root. (Anki)"
+    ],
+    [
+     "Romberg's sign tests posterior columns",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cerebellar ataxia worsens greatly with eyes shut",
+     0,
+     "Little difference. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dorsal columns",
+   "y": 1,
+   "s": "Concerning tests (Anki deck):",
+   "o": [
+    [
+     "Two-point threshold on finger pads is 3 mm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Two-point test spares the cortex",
+     0,
+     "It involves cortex. (Anki)"
+    ],
+    [
+     "Stereognosis involves cortex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Third neurons project to MsI",
+     0,
+     "To SmI. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Anterolateral",
+   "y": 1,
+   "s": "Concerning pain tract (Anki deck):",
+   "o": [
+    [
+     "It lies in front of the denticulate attachment",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Slow pain uses A-delta fibres",
+     0,
+     "C fibres. (Anki)"
+    ],
+    [
+     "Lissauer fibres run one or two segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It arises from laminae II and III",
+     0,
+     "I and V. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Anterolateral",
+   "y": 1,
+   "s": "Concerning crossing (Anki deck):",
+   "o": [
+    [
+     "Crossing grows more oblique higher up",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacral fibres lie deepest",
+     0,
+     "Most lateral; cervical deepest. (Anki)"
+    ],
+    [
+     "90% of fibres end in the reticular formation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ia fibres facilitate pain cells",
+     0,
+     "They inhibit. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pain",
+   "y": 1,
+   "s": "Concerning pain modulation (Anki deck):",
+   "o": [
+    [
+     "Supraspinal inhibition comes via reticular formation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pinch tests superficial pain",
+     0,
+     "Deep pain; pinprick superficial. (Anki)"
+    ],
+    [
+     "Cordotomy cuts lateral anterolateral tract",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cordotomy relief is permanent",
+     0,
+     "Rarely beyond months to 2 years. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinocerebellar",
+   "y": 1,
+   "s": "Concerning tracts (Anki deck):",
+   "o": [
+    [
+     "Posterior spinocerebellar comes from Clarke's column",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior spinocerebellar uses the inferior peduncle",
+     0,
+     "Superior peduncle via midbrain. (Anki)"
+    ],
+    [
+     "Anterior tract cells are mainly lamina VII",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Clarke's column extends to C1",
+     0,
+     "Not above T1. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Corticospinal",
+   "y": 1,
+   "s": "Concerning terminations (Anki deck):",
+   "o": [
+    [
+     "98% end on interneurons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "2% direct fibres are from granule cells",
+     0,
+     "Betz cells. (Anki)"
+    ],
+    [
+     "About 55% end on cervical segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral tract grows larger descending",
+     0,
+     "Smaller. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "UMN",
+   "y": 1,
+   "s": "Concerning UMN signs (Anki deck):",
+   "o": [
+    [
+     "Pure pyramidal lesion gives flaccid paralysis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spasticity is due to pyramidal loss alone",
+     0,
+     "Concomitant extrapyramidal involvement. (Anki)"
+    ],
+    [
+     "Extensor plantar indicates UMN lesion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hemisphere tracts lie close so lesions are bilateral",
+     0,
+     "Brainstem/cord tracts lie close. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cord blood",
+   "y": 1,
+   "s": "Concerning spinal arteries (Anki deck):",
+   "o": [
+    [
+     "Posterior spinal arteries are often double",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Every segment keeps radicular arteries in adults",
+     0,
+     "Most disappear. (Anki)"
+    ],
+    [
+     "Adamkiewicz usually is T10/T11",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Surface anastomoses are large",
+     0,
+     "Very small. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cord veins",
+   "y": 1,
+   "s": "Concerning veins (Anki deck):",
+   "o": [
+    [
+     "Spinal veins anastomose freely",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Veins drain via the anterior spinal artery",
+     0,
+     "Along nerve roots. (Anki)"
+    ],
+    [
+     "Sacral fibres lie nearest the surface",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Radicular feeders are constant",
+     0,
+     "Very variable. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cord injury",
+   "y": 1,
+   "s": "Concerning syndromes (Anki deck):",
+   "o": [
+    [
+     "Transection flaccidity becomes spastic in weeks",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Brown-Séquard loses pain on the same side",
+     0,
+     "Contralateral. (Anki)"
+    ],
+    [
+     "Central cord follows hyperextension",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior spinal syndrome loses touch",
+     0,
+     "Touch intact. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brainstem plan",
+   "y": 1,
+   "s": "Concerning nuclei columns (Anki deck):",
+   "o": [
+    [
+     "Branchial cells supply arch derivatives",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Somatic motor nuclei lie laterally",
+     0,
+     "Near the midline. (Anki)"
+    ],
+    [
+     "Neurobiotaxis alters cell group positions",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Edinger–Westphal migrated caudally",
+     0,
+     "Cranially and medially. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brainstem plan",
+   "y": 1,
+   "s": "Concerning afferent order (Anki deck):",
+   "o": [
+    [
+     "Afferents run visceral, branchial, somatic medial to lateral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "NTS receives taste only",
+     0,
+     "Taste and visceral afferents. (Anki)"
+    ],
+    [
+     "Ambiguus is laminated craniocaudally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Branchial motor nuclei lie more lateral than somatic",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
    "t": "Speech areas",
    "y": 1,
    "s": "Concerning the speech areas (Anki deck):",
@@ -3997,6 +4461,1804 @@
     ],
     [
      "The main sensory V nucleus in the pons serves touch",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "General plan",
+   "y": 1,
+   "s": "Concerning brain divisions (Anki deck):",
+   "o": [
+    [
+     "The midbrain's cavity is the aqueduct",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The hindbrain comprises midbrain, pons and medulla",
+     0,
+     "Pons, medulla and cerebellum. (Anki)"
+    ],
+    [
+     "The orbital frontal surface is slightly concave",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lobes are named after adjacent sulci",
+     0,
+     "After adjacent cranial bones. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sulci",
+   "y": 1,
+   "s": "Concerning lateral surface (Anki deck):",
+   "o": [
+    [
+     "The lateral surface part of the Sylvian fissure is its posterior ramus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The opercula overlie the claustrum",
+     0,
+     "They overlie the insula. (Anki)"
+    ],
+    [
+     "Superior, middle and inferior frontal gyri lie in front of precentral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gyral patterns are identical between brains",
+     0,
+     "No two are identical, but similar. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Medial surface",
+   "y": 1,
+   "s": "Concerning medial surface (Anki deck):",
+   "o": [
+    [
+     "Medial frontal gyrus reaches the superior border",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parieto-occipital sulcus is confined to the medial surface",
+     0,
+     "It extends onto the superolateral surface. (Anki)"
+    ],
+    [
+     "The calcarine sulcus matters for the visual area",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Much medial temporal surface is hidden from below",
+     0,
+     "Much is seen from the inferior view. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Basal nuclei",
+   "y": 1,
+   "s": "Concerning basal nuclei (Anki deck):",
+   "o": [
+    [
+     "Caudate and putamen are universally linked",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lentiform nucleus is visible on the brain surface",
+     0,
+     "It is completely buried. (Anki)"
+    ],
+    [
+     "The amygdala connects to the caudate tail tip",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The claustrum lies medial to the putamen",
+     0,
+     "Lateral. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Basal nuclei",
+   "y": 1,
+   "s": "Concerning function (Anki deck):",
+   "o": [
+    [
+     "Basal nuclei control rate, range and coordination",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Striatum is the output side",
+     0,
+     "It is the input side. (Anki)"
+    ],
+    [
+     "Subthalamic fasciculus crosses the internal capsule",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parkinsonism shows increased nigrostriatal dopamine",
+     0,
+     "Decreased. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "White matter",
+   "y": 1,
+   "s": "Concerning fibres (Anki deck):",
+   "o": [
+    [
+     "Most commissural fibres are in the corpus callosum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Internal capsule lies medial to the thalamus",
+     0,
+     "Lateral to thalamus and caudate head. (Anki)"
+    ],
+    [
+     "Corona radiata is the fan from the capsule",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior limb carries corticospinal fibres",
+     0,
+     "Frontopontine. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Internal capsule",
+   "y": 1,
+   "s": "Concerning capsule (Anki deck):",
+   "o": [
+    [
+     "Genu carries corticonuclear fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Corticospinal fibres decussate in the pons",
+     0,
+     "In the lower medulla. (Anki)"
+    ],
+    [
+     "Corticopontine fibres (~20 million) are the largest group",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Capsular lesions give flaccid paralysis permanently",
+     0,
+     "Spastic UMN signs. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Corpus callosum",
+   "y": 1,
+   "s": "Concerning callosum (Anki deck):",
+   "o": [
+    [
+     "It has about 100 million fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Forceps major goes to the frontal lobes",
+     0,
+     "Occipital; forceps minor frontal. (Anki)"
+    ],
+    [
+     "Genu bends sharply backward",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Splenium is thin",
+     0,
+     "Thick rounded end. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cortex",
+   "y": 1,
+   "s": "Concerning sensorimotor areas (Anki deck):",
+   "o": [
+    [
+     "MsI includes motor and premotor regions",
+     1,
+     "(Anki)"
+    ],
+    [
+     "All motor fibres arise in precentral cortex",
+     0,
+     "Many arise elsewhere. (Anki)"
+    ],
+    [
+     "SmI includes areas 3, 1, 2",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Broca's areas are 41 and 42",
+     0,
+     "44 and 45. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Visual",
+   "y": 1,
+   "s": "Concerning visual cortex (Anki deck):",
+   "o": [
+    [
+     "Stria of Gennari marks the striate cortex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Visual association cortex has the stria",
+     0,
+     "It lacks it. (Anki)"
+    ],
+    [
+     "SmI and SmII get large thalamic input",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Field and retinal halves are the same",
+     0,
+     "Don't confuse them. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Visual path",
+   "y": 1,
+   "s": "Concerning optic nerve (Anki deck):",
+   "o": [
+    [
+     "The optic nerve is a CNS tract",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left tract carries right retinal halves",
+     0,
+     "Left halves of each retina. (Anki)"
+    ],
+    [
+     "Ganglion cells correspond to second neurons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "LGB has three layers",
+     0,
+     "Six layers. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Optic tract",
+   "y": 1,
+   "s": "Concerning tract (Anki deck):",
+   "o": [
+    [
+     "The tract curls round the cerebral peduncle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Distal orbital optic nerve has no central artery supply",
+     0,
+     "Distally it does. (Anki)"
+    ],
+    [
+     "Superior colliculus sends tectobulbar fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Optic radiation runs to the frontal pole",
+     0,
+     "To calcarine cortex. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Limbic",
+   "y": 1,
+   "s": "Concerning limbic system (Anki deck):",
+   "o": [
+    [
+     "Some include the hypothalamus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Olfactory tract axons are from tufted cells only",
+     0,
+     "From mitral cells. (Anki)"
+    ],
+    [
+     "Fornix crura join at commissure of fornix",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Olfactory bulb lies at the posterior end of tract",
+     0,
+     "Anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ventricles",
+   "y": 1,
+   "s": "Concerning choroid plexus (Anki deck):",
+   "o": [
+    [
+     "Ependyma contacts pia to allow plexus invagination",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ventricle opens onto the surface",
+     0,
+     "Without opening. (Anki)"
+    ],
+    [
+     "Fourth ventricle lies in pons and medulla",
+     1,
+     "(Anki)"
+    ],
+    [
+     "CT replaced only MRI",
+     0,
+     "They replaced ventriculography. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lateral ventricle",
+   "y": 1,
+   "s": "Concerning shape (Anki deck):",
+   "o": [
+    [
+     "Skulls and ventricles are asymmetric",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral ventricle lies wholly in white matter",
+     0,
+     "Medially against pia. (Anki)"
+    ],
+    [
+     "Choroid fissure lips meet around the plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Caudate head lies in the roof",
+     0,
+     "In the floor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lateral ventricle",
+   "y": 1,
+   "s": "Concerning horns (Anki deck):",
+   "o": [
+    [
+     "Fornix lies on the thalamus with plexus between",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior horn floor laterally is hippocampus",
+     0,
+     "Medially hippocampus; laterally collateral eminence. (Anki)"
+    ],
+    [
+     "Collateral trigone is at the posterior junction",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lamina terminalis is white matter",
+     0,
+     "Thin grey plate. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Diencephalon",
+   "y": 1,
+   "s": "Concerning third ventricle (Anki deck):",
+   "o": [
+    [
+     "Floor and roof converge posteriorly",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Septum pellucidum has a known function",
+     0,
+     "Unknown. (Anki)"
+    ],
+    [
+     "Interthalamic adhesion occurs in 60%",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Subthalamus is rostral hypothalamus",
+     0,
+     "Caudal part merging with midbrain. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypothalamus",
+   "y": 1,
+   "s": "Concerning hypothalamus (Anki deck):",
+   "o": [
+    [
+     "Supraoptic axons run in the stalk",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hypothalamic sympathetic axons go to anterior horns",
+     0,
+     "Lateral grey columns. (Anki)"
+    ],
+    [
+     "Medullary stria lies on thalamus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pial roof reaches back to the posterior commissure",
+     0,
+     "Habenular commissure. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pineal",
+   "y": 1,
+   "s": "Concerning pineal (Anki deck):",
+   "o": [
+    [
+     "It lacks a blood–brain barrier",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It is over 1 cm long",
+     0,
+     "Under half a centimetre. (Anki)"
+    ],
+    [
+     "Brain sand also occurs in choroid plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pineal lies below inferior colliculi",
+     0,
+     "Above superior colliculi. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thalamus",
+   "y": 1,
+   "s": "Concerning thalamus (Anki deck):",
+   "o": [
+    [
+     "It is part of the diencephalon, not hemisphere",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MGB lies on the thalamus surface above",
+     0,
+     "On the midbrain. (Anki)"
+    ],
+    [
+     "Pulvinar is on the external surface",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thalamus is roughly wedge-shaped",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thalamus",
+   "y": 1,
+   "s": "Concerning thalamic nuclei (Anki deck):",
+   "o": [
+    [
+     "All four thalamic surfaces converge on the anterior pole",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VP nucleus receives dentate input",
+     0,
+     "Lemnisci; other lateral parts get dentate and pallidal input. (Anki)"
+    ],
+    [
+     "Striate arteries and thalamic veins pass beside it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thalamic lateral nuclei project only to limbic cortex",
+     0,
+     "Some project to motor areas. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tela choroidea",
+   "y": 1,
+   "s": "Concerning pia folding (Anki deck):",
+   "o": [
+    [
+     "Pia folds back on itself from the interventricular foramina",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The tela follows the stria terminalis",
+     0,
+     "It follows the body of the fornix. (Anki)"
+    ],
+    [
+     "Pia is reflected around the splenium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral ventricle plexus is pushed into the fourth ventricle",
+     0,
+     "Into the lateral ventricle via choroid fissure. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning forebrain development (Anki deck):",
+   "o": [
+    [
+     "The lamina terminalis remains in the adult",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Forebrain roof contains neurons",
+     0,
+     "Devoid of nervous tissue. (Anki)"
+    ],
+    [
+     "Anterior choroidal feeds the primitive plexus laterally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hemispheres grow by white-matter multiplication",
+     0,
+     "By grey matter cell multiplication. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning callosum growth (Anki deck):",
+   "o": [
+    [
+     "Corpus callosum grows first forward then backward",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Fornix is commissural",
+     0,
+     "Association fibres. (Anki)"
+    ],
+    [
+     "Thalamus becomes buried by capsule fusion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Insula is neopallium",
+     0,
+     "It is a primitive remnant. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Blood supply",
+   "y": 1,
+   "s": "Concerning cerebral arteries (Anki deck):",
+   "o": [
+    [
+     "Grey matter needs more blood than white",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Brain penetrating arteries anastomose",
+     0,
+     "They are end arteries. (Anki)"
+    ],
+    [
+     "Perivascular spaces follow entering arteries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Aneurysms are more common on the basilar part",
+     0,
+     "Carotid part, at branch points. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "BBB",
+   "y": 1,
+   "s": "Concerning BBB (Anki deck):",
+   "o": [
+    [
+     "Astrocytic foot processes assist the BBB",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Capillary basal lamina is thinner in brain",
+     0,
+     "Thicker. (Anki)"
+    ],
+    [
+     "ICA divides at the anterior perforated substance",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MCA branches appear on surface gyri crowns",
+     0,
+     "Mostly deep in sulci. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "MCA ACA",
+   "y": 1,
+   "s": "Concerning territories (Anki deck):",
+   "o": [
+    [
+     "MCA spares leg and perineum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ACA cannot be supplied from opposite side",
+     0,
+     "Via AComm it usually can. (Anki)"
+    ],
+    [
+     "ICA occlusion may be silent",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ACA covers only the medial surface",
+     0,
+     "It extends over the superior border. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "PCA",
+   "y": 1,
+   "s": "Concerning PCA (Anki deck):",
+   "o": [
+    [
+     "PCA supplies the inferior temporal gyrus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Macular sparing is due to ACA overlap",
+     0,
+     "MCA overlap. (Anki)"
+    ],
+    [
+     "Fetal PCA arises from ICA",
+     1,
+     "(Anki)"
+    ],
+    [
+     "PCA supplies cerebral peduncle not optic tract",
+     0,
+     "It supplies both. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Perforators",
+   "y": 1,
+   "s": "Concerning striate arteries (Anki deck):",
+   "o": [
+    [
+     "Lateral striates come from MCA and anterior choroidal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Artery of cerebral haemorrhage is from ACA",
+     0,
+     "MCA. (Anki)"
+    ],
+    [
+     "PCA perforators enter posterior perforated substance",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior perforated substance gets PCA branches",
+     0,
+     "ACA and MCA. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Veins",
+   "y": 1,
+   "s": "Concerning cerebral veins (Anki deck):",
+   "o": [
+    [
+     "Superficial veins adhere to arachnoid, keeping them open",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Veins enter sinuses with the bloodstream",
+     0,
+     "Obliquely against it. (Anki)"
+    ],
+    [
+     "Superficial middle cerebral vein lies in the lateral sulcus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior cerebral vein runs round the splenium",
+     0,
+     "Around the genu. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Deep veins",
+   "y": 1,
+   "s": "Concerning internal cerebral vein (Anki deck):",
+   "o": [
+    [
+     "Choroidal and thalamostriate veins form it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Septal veins drain to the basal vein",
+     0,
+     "They usually join the internal cerebral. (Anki)"
+    ],
+    [
+     "Posterior perforated veins drain lower thalamus to basal vein",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Galen forms above the splenium",
+     0,
+     "Just beneath it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cortex",
+   "y": 1,
+   "s": "Concerning cortical layers (Anki deck):",
+   "o": [
+    [
+     "Six layers are numbered from the surface",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sensory cortex is agranular",
+     0,
+     "Granular cells predominate. (Anki)"
+    ],
+    [
+     "Layer changes are greatest in motor and sensory areas",
+     1,
+     "(Anki)"
+    ],
+    [
+     "White matter fibres are unmyelinated",
+     0,
+     "Myelinated, bound by glia. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brainstem",
+   "y": 1,
+   "s": "Concerning brainstem (Anki deck):",
+   "o": [
+    [
+     "Brainstem extends to C1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vital centres are distinct anatomical nuclei",
+     0,
+     "Not demonstrable as nuclei. (Anki)"
+    ],
+    [
+     "III and IV nuclei are in the midbrain",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VI nucleus is in the medulla",
+     0,
+     "Pons. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Midbrain",
+   "y": 1,
+   "s": "Concerning midbrain surface (Anki deck):",
+   "o": [
+    [
+     "Crura converge like ropes to the pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior colliculi lie above the pineal",
+     0,
+     "Below it. (Anki)"
+    ],
+    [
+     "IV curls round the peduncle lateral to III",
+     1,
+     "(Anki)"
+    ],
+    [
+     "III leaves the lateral crus surface",
+     0,
+     "Medial. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Midbrain",
+   "y": 1,
+   "s": "Concerning internal structure (Anki deck):",
+   "o": [
+    [
+     "III fibres sweep through the red nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Substantia nigra darkness is from melatonin",
+     0,
+     "From melanin (the card's 'melatonin' is a typo). (Anki)"
+    ],
+    [
+     "Nigrostriatal fibres are dopaminergic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IV decussates ventral to the aqueduct",
+     0,
+     "Dorsal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Midbrain",
+   "y": 1,
+   "s": "Concerning colliculi (Anki deck):",
+   "o": [
+    [
+     "Inferior colliculus handles sound reflexes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Edinger–Westphal lies in the caudal part of III nucleus",
+     0,
+     "Cranial part. (Anki)"
+    ],
+    [
+     "Reticular formation looks like a network",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MGB lies at inferior colliculus level",
+     0,
+     "Superior colliculus level. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pons",
+   "y": 1,
+   "s": "Concerning ventral pons (Anki deck):",
+   "o": [
+    [
+     "Pontine bulge is due to pontine nuclei",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pons lies on the dorsum sellae",
+     0,
+     "On the clivus. (Anki)"
+    ],
+    [
+     "Flocculus lies beside the lower pons laterally",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Basilar runs in the cisterna magna",
+     0,
+     "Pontine cistern. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pons",
+   "y": 1,
+   "s": "Concerning fourth ventricle roof (Anki deck):",
+   "o": [
+    [
+     "Superior medullary velum forms the pontine roof",
+     1,
+     "(Anki)"
+    ],
+    [
+     "V motor root emerges medial to the sensory root at the middle peduncle",
+     0,
+     "It emerges at pons/peduncle junction as small motor root. (Anki)"
+    ],
+    [
+     "Facial colliculus is abducent nucleus plus VII fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior salivary axons reach the otic ganglion",
+     0,
+     "Pterygopalatine and submandibular. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pons",
+   "y": 1,
+   "s": "Concerning VIII nuclei (Anki deck):",
+   "o": [
+    [
+     "Vestibular nuclei lie under the vestibular area",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Trapezoid body comes from vestibular nuclei",
+     0,
+     "From cochlear nuclei. (Anki)"
+    ],
+    [
+     "Vestibular fibres join the MLF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "NTS belongs essentially to the pons",
+     0,
+     "To the medulla. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Medulla",
+   "y": 1,
+   "s": "Concerning medulla surface (Anki deck):",
+   "o": [
+    [
+     "VI emerges between pons and pyramid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX–XI rootlets are medial to olive",
+     0,
+     "Lateral (behind) to olive. (Anki)"
+    ],
+    [
+     "Obex is 10–12 mm above the foramen magnum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Obex lies below foramen magnum in Chiari 2",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Medulla",
+   "y": 1,
+   "s": "Concerning medullary sections (Anki deck):",
+   "o": [
+    [
+     "Lower medulla shows gracile and cuneate tubercles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sensory decussation lies below the pyramidal decussation",
+     0,
+     "Slightly above. (Anki)"
+    ],
+    [
+     "XII fibres emerge between pyramid and olive",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dorsal vagal nucleus is now thought mixed sensory–motor",
+     0,
+     "Recent view: purely motor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "NTS",
+   "y": 1,
+   "s": "Concerning tractus solitarius (Anki deck):",
+   "o": [
+    [
+     "The two nuclei meet in a V shape",
+     1,
+     "(Anki)"
+    ],
+    [
+     "NTS is unrelated to the cough reflex",
+     0,
+     "An important component. (Anki)"
+    ],
+    [
+     "Nucleus ambiguus supplies upper oesophageal skeletal muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior olive opens towards the same-side peduncle",
+     0,
+     "Toward the opposite inferior peduncle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Dorsal columns",
+   "y": 1,
+   "s": "Concerning gracile and cuneate (Anki deck):",
+   "o": [
+    [
+     "Accessory cuneate fibres carry upper limb proprioception",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Area postrema lies lateral to gracile nuclei",
+     0,
+     "Medial. (Anki)"
+    ],
+    [
+     "Vital centres lie near the vagal nucleus and NTS",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Reticular formation stops at the medulla",
+     0,
+     "It continues into the cord. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Reticular",
+   "y": 1,
+   "s": "Concerning reticular formation (Anki deck):",
+   "o": [
+    [
+     "It maintains the alert state",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It has no motor role",
+     0,
+     "It is part of the extrapyramidal system. (Anki)"
+    ],
+    [
+     "Reticulospinal tracts arise from it",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral medullary syndrome is AICA syndrome",
+     0,
+     "PICA syndrome. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Corticospinal",
+   "y": 1,
+   "s": "Concerning pyramidal fibres (Anki deck):",
+   "o": [
+    [
+     "Layer 5 of MsI gives corticospinal fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "All corticospinal fibres come from MsI",
+     0,
+     "Only 40%. (Anki)"
+    ],
+    [
+     "Cranial motor nuclei are mostly bilaterally innervated",
+     1,
+     "(Anki)"
+    ],
+    [
+     "95% decussate at the pyramids",
+     0,
+     "85%. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Corticospinal",
+   "y": 1,
+   "s": "Concerning brainstem course (Anki deck):",
+   "o": [
+    [
+     "They occupy the central three-fifths of the crus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pontine fibres form one compact bundle",
+     0,
+     "Broken into small bundles. (Anki)"
+    ],
+    [
+     "Superior peduncles decussate at inferior colliculus level",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MLF lies dorsal to the aqueductal grey",
+     0,
+     "Immediately ventral. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Extrapyramidal",
+   "y": 1,
+   "s": "Concerning descending tracts (Anki deck):",
+   "o": [
+    [
+     "Lateral vestibulospinal arises from the lateral vestibular nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Descending sympathetic tract is well defined",
+     0,
+     "Ill-defined. (Anki)"
+    ],
+    [
+     "Medial lemniscus begins in the lower medulla",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal lemniscus carries touch",
+     0,
+     "Pain and temperature. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fourth ventricle",
+   "y": 1,
+   "s": "Concerning apertures (Anki deck):",
+   "o": [
+    [
+     "Luschka opens just behind VIII",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are four exits",
+     0,
+     "Three: one median, two lateral. (Anki)"
+    ],
+    [
+     "Fourth ventricle plexus is T-shaped",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Plexus indents the pontine roof",
+     0,
+     "Medullary part. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fourth ventricle",
+   "y": 1,
+   "s": "Concerning floor (Anki deck):",
+   "o": [
+    [
+     "Floor is the rhomboid fossa",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial eminence is clinically crucial",
+     0,
+     "Of no importance. (Anki)"
+    ],
+    [
+     "Locus caeruleus is bluish from pigment",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior cerebellar peduncles form the lower boundaries",
+     0,
+     "Upper boundaries. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "CSF",
+   "y": 1,
+   "s": "Concerning CSF (Anki deck):",
+   "o": [
+    [
+     "About 30% of CSF is extrachoroidal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Total CSF is about 500 ml",
+     0,
+     "About 130 ml; 500 ml/day produced. (Anki)"
+    ],
+    [
+     "Some CSF drains through the cribriform plate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ventricles hold 100 ml",
+     0,
+     "30 ml; subarachnoid 100 ml. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "CSF",
+   "y": 1,
+   "s": "Concerning CSF roles (Anki deck):",
+   "o": [
+    [
+     "Leaking LP site keeps pressure low",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There is a brain–CSF barrier",
+     0,
+     "There is none. (Anki)"
+    ],
+    [
+     "CSF reduces effective brain weight",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sensory nuclei are first neuron cell bodies",
+     0,
+     "Second neurons, except mesencephalic V. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "CN nuclei",
+   "y": 1,
+   "s": "Concerning nuclei (Anki deck):",
+   "o": [
+    [
+     "Mesencephalic V holds first-neuron proprioceptive cell bodies",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior salivary lies in the upper medulla next to ambiguus",
+     0,
+     "Lower pons by facial nucleus. (Anki)"
+    ],
+    [
+     "V motor nucleus supplies mylohyoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Oculomotor nucleus is at inferior colliculus level",
+     0,
+     "Superior colliculus level. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brain death",
+   "y": 1,
+   "s": "Concerning tests (Anki deck):",
+   "o": [
+    [
+     "Fixed pupils test the midbrain",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Corneal reflex tests medulla",
+     0,
+     "Pontine V–VII links. (Anki)"
+    ],
+    [
+     "Gag tests medullary vagal connections",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Apnoea testing doesn't need CO2 rise",
+     0,
+     "CO2 must exceed threshold. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellum",
+   "y": 1,
+   "s": "Concerning surfaces (Anki deck):",
+   "o": [
+    [
+     "Vallecula lodges inferior vermis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Horizontal fissure is functionally key",
+     0,
+     "No functional significance. (Anki)"
+    ],
+    [
+     "Horizontal fissure is the deepest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Folia lie mainly sagittally",
+     0,
+     "Transversely. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellum",
+   "y": 1,
+   "s": "Concerning lobes (Anki deck):",
+   "o": [
+    [
+     "Anterior lobe lies in front of the primary fissure",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Paraflocculus is large in humans",
+     0,
+     "Slender in man; big in marine mammals. (Anki)"
+    ],
+    [
+     "Paraflocculus attaches mainly to pyramid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Archaeocerebellar lesions alter spinal reflexes",
+     0,
+     "No alteration. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellum",
+   "y": 1,
+   "s": "Concerning evolution (Anki deck):",
+   "o": [
+    [
+     "Palaeocerebellum includes pyramid, uvula, paraflocculus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Neocerebellum split the archaeocerebellum",
+     0,
+     "It split the palaeocerebellum. (Anki)"
+    ],
+    [
+     "Neocerebellar lesions give pendular jerks",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dentate efferents go to ipsilateral red nucleus",
+     0,
+     "Contralateral. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellar cortex",
+   "y": 1,
+   "s": "Concerning layers (Anki deck):",
+   "o": [
+    [
+     "Cortex is identical everywhere",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Molecular layer is cell-dense",
+     0,
+     "Mostly fibres. (Anki)"
+    ],
+    [
+     "Purkinje dendrites lie in one plane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Granule axons bifurcate in the granular layer",
+     0,
+     "In the molecular layer, T-shaped. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellar connections",
+   "y": 1,
+   "s": "Concerning peduncles (Anki deck):",
+   "o": [
+    [
+     "Climbing fibres weave around Purkinje dendrites",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Olivocerebellar fibres are ipsilateral",
+     0,
+     "From the opposite olive. (Anki)"
+    ],
+    [
+     "Cerebellovestibular tract goes to same-side vestibular nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior peduncle has the greatest fibre mixture",
+     0,
+     "The inferior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cerebellar arteries",
+   "y": 1,
+   "s": "Concerning supply (Anki deck):",
+   "o": [
+    [
+     "PICA spirals below hypoglossal rootlets",
+     1,
+     "(Anki)"
+    ],
+    [
+     "SCA winds round the peduncle above IV",
+     0,
+     "Below IV. (Anki)"
+    ],
+    [
+     "AICA arises from the lower basilar",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cerebellar perforators anastomose",
+     0,
+     "End arteries. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal cord",
+   "y": 1,
+   "s": "Concerning cord level (Anki deck):",
+   "o": [
+    [
+     "At birth conus lies at L3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Conus reaches adult level by age 2",
+     0,
+     "About 20. (Anki)"
+    ],
+    [
+     "Cervical enlargement is C5–T1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbosacral enlargement is T12–L5",
+     0,
+     "L2–S3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Roots",
+   "y": 1,
+   "s": "Concerning nerve roots (Anki deck):",
+   "o": [
+    [
+     "Anterior root has three or four rootlets",
+     1,
+     "(Anki)"
+    ],
+    [
+     "DRG lies outside the dural sleeve",
+     0,
+     "Within it, proximal to union. (Anki)"
+    ],
+    [
+     "Upper thoracic roots kink upward",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cauda equina is spinal nerves",
+     0,
+     "Nerve roots only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cord structure",
+   "y": 1,
+   "s": "Concerning grey matter (Anki deck):",
+   "o": [
+    [
+     "Central canal continues the fourth ventricle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior septum reaches the central canal",
+     0,
+     "To the grey commissure. (Anki)"
+    ],
+    [
+     "Enlargements are due to anterior horn cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal XI rootlets lie behind the denticulate ligament",
      1,
      "(Anki)"
     ]

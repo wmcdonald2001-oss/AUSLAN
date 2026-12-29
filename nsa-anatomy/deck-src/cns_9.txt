@@ -1,0 +1,132 @@
+## cns
+# Medulla | Concerning medullary sections (Anki deck): | 1
+T | Lower medulla shows gracile and cuneate tubercles | (Anki)
+F | Sensory decussation lies below the pyramidal decussation | Slightly above. (Anki)
+T | XII fibres emerge between pyramid and olive | (Anki)
+F | Dorsal vagal nucleus is now thought mixed sensory–motor | Recent view: purely motor. (Anki)
+
+# NTS | Concerning tractus solitarius (Anki deck): | 1
+T | The two nuclei meet in a V shape | (Anki)
+F | NTS is unrelated to the cough reflex | An important component. (Anki)
+T | Nucleus ambiguus supplies upper oesophageal skeletal muscle | (Anki)
+F | Inferior olive opens towards the same-side peduncle | Toward the opposite inferior peduncle. (Anki)
+
+# Dorsal columns | Concerning gracile and cuneate (Anki deck): | 1
+T | Accessory cuneate fibres carry upper limb proprioception | (Anki)
+F | Area postrema lies lateral to gracile nuclei | Medial. (Anki)
+T | Vital centres lie near the vagal nucleus and NTS | (Anki)
+F | Reticular formation stops at the medulla | It continues into the cord. (Anki)
+
+# Reticular | Concerning reticular formation (Anki deck): | 1
+T | It maintains the alert state | (Anki)
+F | It has no motor role | It is part of the extrapyramidal system. (Anki)
+T | Reticulospinal tracts arise from it | (Anki)
+F | Lateral medullary syndrome is AICA syndrome | PICA syndrome. (Anki)
+
+# Corticospinal | Concerning pyramidal fibres (Anki deck): | 1
+T | Layer 5 of MsI gives corticospinal fibres | (Anki)
+F | All corticospinal fibres come from MsI | Only 40%. (Anki)
+T | Cranial motor nuclei are mostly bilaterally innervated | (Anki)
+F | 95% decussate at the pyramids | 85%. (Anki)
+
+# Corticospinal | Concerning brainstem course (Anki deck): | 1
+T | They occupy the central three-fifths of the crus | (Anki)
+F | Pontine fibres form one compact bundle | Broken into small bundles. (Anki)
+T | Superior peduncles decussate at inferior colliculus level | (Anki)
+F | MLF lies dorsal to the aqueductal grey | Immediately ventral. (Anki)
+
+# Extrapyramidal | Concerning descending tracts (Anki deck): | 1
+T | Lateral vestibulospinal arises from the lateral vestibular nucleus | (Anki)
+F | Descending sympathetic tract is well defined | Ill-defined. (Anki)
+T | Medial lemniscus begins in the lower medulla | (Anki)
+F | Spinal lemniscus carries touch | Pain and temperature. (Anki)
+
+# Fourth ventricle | Concerning apertures (Anki deck): | 1
+T | Luschka opens just behind VIII | (Anki)
+F | There are four exits | Three: one median, two lateral. (Anki)
+T | Fourth ventricle plexus is T-shaped | (Anki)
+F | Plexus indents the pontine roof | Medullary part. (Anki)
+
+# Fourth ventricle | Concerning floor (Anki deck): | 1
+T | Floor is the rhomboid fossa | (Anki)
+F | Medial eminence is clinically crucial | Of no importance. (Anki)
+T | Locus caeruleus is bluish from pigment | (Anki)
+F | Superior cerebellar peduncles form the lower boundaries | Upper boundaries. (Anki)
+
+# CSF | Concerning CSF (Anki deck): | 1
+T | About 30% of CSF is extrachoroidal | (Anki)
+F | Total CSF is about 500 ml | About 130 ml; 500 ml/day produced. (Anki)
+T | Some CSF drains through the cribriform plate | (Anki)
+F | Ventricles hold 100 ml | 30 ml; subarachnoid 100 ml. (Anki)
+
+# CSF | Concerning CSF roles (Anki deck): | 1
+T | Leaking LP site keeps pressure low | (Anki)
+F | There is a brain–CSF barrier | There is none. (Anki)
+T | CSF reduces effective brain weight | (Anki)
+F | Sensory nuclei are first neuron cell bodies | Second neurons, except mesencephalic V. (Anki)
+
+# CN nuclei | Concerning nuclei (Anki deck): | 1
+T | Mesencephalic V holds first-neuron proprioceptive cell bodies | (Anki)
+F | Inferior salivary lies in the upper medulla next to ambiguus | Lower pons by facial nucleus. (Anki)
+T | V motor nucleus supplies mylohyoid | (Anki)
+F | Oculomotor nucleus is at inferior colliculus level | Superior colliculus level. (Anki)
+
+# Brain death | Concerning tests (Anki deck): | 1
+T | Fixed pupils test the midbrain | (Anki)
+F | Corneal reflex tests medulla | Pontine V–VII links. (Anki)
+T | Gag tests medullary vagal connections | (Anki)
+F | Apnoea testing doesn't need CO2 rise | CO2 must exceed threshold. (Anki)
+
+# Cerebellum | Concerning surfaces (Anki deck): | 1
+T | Vallecula lodges inferior vermis | (Anki)
+F | Horizontal fissure is functionally key | No functional significance. (Anki)
+T | Horizontal fissure is the deepest | (Anki)
+F | Folia lie mainly sagittally | Transversely. (Anki)
+
+# Cerebellum | Concerning lobes (Anki deck): | 1
+T | Anterior lobe lies in front of the primary fissure | (Anki)
+F | Paraflocculus is large in humans | Slender in man; big in marine mammals. (Anki)
+T | Paraflocculus attaches mainly to pyramid | (Anki)
+F | Archaeocerebellar lesions alter spinal reflexes | No alteration. (Anki)
+
+# Cerebellum | Concerning evolution (Anki deck): | 1
+T | Palaeocerebellum includes pyramid, uvula, paraflocculus | (Anki)
+F | Neocerebellum split the archaeocerebellum | It split the palaeocerebellum. (Anki)
+T | Neocerebellar lesions give pendular jerks | (Anki)
+F | Dentate efferents go to ipsilateral red nucleus | Contralateral. (Anki)
+
+# Cerebellar cortex | Concerning layers (Anki deck): | 1
+T | Cortex is identical everywhere | (Anki)
+F | Molecular layer is cell-dense | Mostly fibres. (Anki)
+T | Purkinje dendrites lie in one plane | (Anki)
+F | Granule axons bifurcate in the granular layer | In the molecular layer, T-shaped. (Anki)
+
+# Cerebellar connections | Concerning peduncles (Anki deck): | 1
+T | Climbing fibres weave around Purkinje dendrites | (Anki)
+F | Olivocerebellar fibres are ipsilateral | From the opposite olive. (Anki)
+T | Cerebellovestibular tract goes to same-side vestibular nucleus | (Anki)
+F | The superior peduncle has the greatest fibre mixture | The inferior. (Anki)
+
+# Cerebellar arteries | Concerning supply (Anki deck): | 1
+T | PICA spirals below hypoglossal rootlets | (Anki)
+F | SCA winds round the peduncle above IV | Below IV. (Anki)
+T | AICA arises from the lower basilar | (Anki)
+F | Cerebellar perforators anastomose | End arteries. (Anki)
+
+# Spinal cord | Concerning cord level (Anki deck): | 1
+T | At birth conus lies at L3 | (Anki)
+F | Conus reaches adult level by age 2 | About 20. (Anki)
+T | Cervical enlargement is C5–T1 | (Anki)
+F | Lumbosacral enlargement is T12–L5 | L2–S3. (Anki)
+
+# Roots | Concerning nerve roots (Anki deck): | 1
+T | Anterior root has three or four rootlets | (Anki)
+F | DRG lies outside the dural sleeve | Within it, proximal to union. (Anki)
+T | Upper thoracic roots kink upward | (Anki)
+F | Cauda equina is spinal nerves | Nerve roots only. (Anki)
+
+# Cord structure | Concerning grey matter (Anki deck): | 1
+T | Central canal continues the fourth ventricle | (Anki)
+F | Posterior septum reaches the central canal | To the grey commissure. (Anki)
+T | Enlargements are due to anterior horn cells | (Anki)
+T | Spinal XI rootlets lie behind the denticulate ligament | (Anki)

@@ -1,0 +1,120 @@
+## cns
+# Thalamus | Concerning thalamic nuclei (Anki deck): | 1
+T | All four thalamic surfaces converge on the anterior pole | (Anki)
+F | VP nucleus receives dentate input | Lemnisci; other lateral parts get dentate and pallidal input. (Anki)
+T | Striate arteries and thalamic veins pass beside it | (Anki)
+F | Thalamic lateral nuclei project only to limbic cortex | Some project to motor areas. (Anki)
+
+# Tela choroidea | Concerning pia folding (Anki deck): | 1
+T | Pia folds back on itself from the interventricular foramina | (Anki)
+F | The tela follows the stria terminalis | It follows the body of the fornix. (Anki)
+T | Pia is reflected around the splenium | (Anki)
+F | Lateral ventricle plexus is pushed into the fourth ventricle | Into the lateral ventricle via choroid fissure. (Anki)
+
+# Development | Concerning forebrain development (Anki deck): | 1
+T | The lamina terminalis remains in the adult | (Anki)
+F | Forebrain roof contains neurons | Devoid of nervous tissue. (Anki)
+T | Anterior choroidal feeds the primitive plexus laterally | (Anki)
+F | Hemispheres grow by white-matter multiplication | By grey matter cell multiplication. (Anki)
+
+# Development | Concerning callosum growth (Anki deck): | 1
+T | Corpus callosum grows first forward then backward | (Anki)
+F | Fornix is commissural | Association fibres. (Anki)
+T | Thalamus becomes buried by capsule fusion | (Anki)
+F | Insula is neopallium | It is a primitive remnant. (Anki)
+
+# Blood supply | Concerning cerebral arteries (Anki deck): | 1
+T | Grey matter needs more blood than white | (Anki)
+F | Brain penetrating arteries anastomose | They are end arteries. (Anki)
+T | Perivascular spaces follow entering arteries | (Anki)
+F | Aneurysms are more common on the basilar part | Carotid part, at branch points. (Anki)
+
+# BBB | Concerning BBB (Anki deck): | 1
+T | Astrocytic foot processes assist the BBB | (Anki)
+F | Capillary basal lamina is thinner in brain | Thicker. (Anki)
+T | ICA divides at the anterior perforated substance | (Anki)
+F | MCA branches appear on surface gyri crowns | Mostly deep in sulci. (Anki)
+
+# MCA ACA | Concerning territories (Anki deck): | 1
+T | MCA spares leg and perineum | (Anki)
+F | ACA cannot be supplied from opposite side | Via AComm it usually can. (Anki)
+T | ICA occlusion may be silent | (Anki)
+F | ACA covers only the medial surface | It extends over the superior border. (Anki)
+
+# PCA | Concerning PCA (Anki deck): | 1
+T | PCA supplies the inferior temporal gyrus | (Anki)
+F | Macular sparing is due to ACA overlap | MCA overlap. (Anki)
+T | Fetal PCA arises from ICA | (Anki)
+F | PCA supplies cerebral peduncle not optic tract | It supplies both. (Anki)
+
+# Perforators | Concerning striate arteries (Anki deck): | 1
+T | Lateral striates come from MCA and anterior choroidal | (Anki)
+F | Artery of cerebral haemorrhage is from ACA | MCA. (Anki)
+T | PCA perforators enter posterior perforated substance | (Anki)
+F | Anterior perforated substance gets PCA branches | ACA and MCA. (Anki)
+
+# Veins | Concerning cerebral veins (Anki deck): | 1
+T | Superficial veins adhere to arachnoid, keeping them open | (Anki)
+F | Veins enter sinuses with the bloodstream | Obliquely against it. (Anki)
+T | Superficial middle cerebral vein lies in the lateral sulcus | (Anki)
+F | Anterior cerebral vein runs round the splenium | Around the genu. (Anki)
+
+# Deep veins | Concerning internal cerebral vein (Anki deck): | 1
+T | Choroidal and thalamostriate veins form it | (Anki)
+F | Septal veins drain to the basal vein | They usually join the internal cerebral. (Anki)
+T | Posterior perforated veins drain lower thalamus to basal vein | (Anki)
+F | Galen forms above the splenium | Just beneath it. (Anki)
+
+# Cortex | Concerning cortical layers (Anki deck): | 1
+T | Six layers are numbered from the surface | (Anki)
+F | Sensory cortex is agranular | Granular cells predominate. (Anki)
+T | Layer changes are greatest in motor and sensory areas | (Anki)
+F | White matter fibres are unmyelinated | Myelinated, bound by glia. (Anki)
+
+# Brainstem | Concerning brainstem (Anki deck): | 1
+T | Brainstem extends to C1 | (Anki)
+F | Vital centres are distinct anatomical nuclei | Not demonstrable as nuclei. (Anki)
+T | III and IV nuclei are in the midbrain | (Anki)
+F | VI nucleus is in the medulla | Pons. (Anki)
+
+# Midbrain | Concerning midbrain surface (Anki deck): | 1
+T | Crura converge like ropes to the pons | (Anki)
+F | Superior colliculi lie above the pineal | Below it. (Anki)
+T | IV curls round the peduncle lateral to III | (Anki)
+F | III leaves the lateral crus surface | Medial. (Anki)
+
+# Midbrain | Concerning internal structure (Anki deck): | 1
+T | III fibres sweep through the red nucleus | (Anki)
+F | Substantia nigra darkness is from melatonin | From melanin (the card's 'melatonin' is a typo). (Anki)
+T | Nigrostriatal fibres are dopaminergic | (Anki)
+F | IV decussates ventral to the aqueduct | Dorsal. (Anki)
+
+# Midbrain | Concerning colliculi (Anki deck): | 1
+T | Inferior colliculus handles sound reflexes | (Anki)
+F | Edinger–Westphal lies in the caudal part of III nucleus | Cranial part. (Anki)
+T | Reticular formation looks like a network | (Anki)
+F | MGB lies at inferior colliculus level | Superior colliculus level. (Anki)
+
+# Pons | Concerning ventral pons (Anki deck): | 1
+T | Pontine bulge is due to pontine nuclei | (Anki)
+F | Pons lies on the dorsum sellae | On the clivus. (Anki)
+T | Flocculus lies beside the lower pons laterally | (Anki)
+F | Basilar runs in the cisterna magna | Pontine cistern. (Anki)
+
+# Pons | Concerning fourth ventricle roof (Anki deck): | 1
+T | Superior medullary velum forms the pontine roof | (Anki)
+F | V motor root emerges medial to the sensory root at the middle peduncle | It emerges at pons/peduncle junction as small motor root. (Anki)
+T | Facial colliculus is abducent nucleus plus VII fibres | (Anki)
+F | Superior salivary axons reach the otic ganglion | Pterygopalatine and submandibular. (Anki)
+
+# Pons | Concerning VIII nuclei (Anki deck): | 1
+T | Vestibular nuclei lie under the vestibular area | (Anki)
+F | Trapezoid body comes from vestibular nuclei | From cochlear nuclei. (Anki)
+T | Vestibular fibres join the MLF | (Anki)
+F | NTS belongs essentially to the pons | To the medulla. (Anki)
+
+# Medulla | Concerning medulla surface (Anki deck): | 1
+T | VI emerges between pons and pyramid | (Anki)
+F | IX–XI rootlets are medial to olive | Lateral (behind) to olive. (Anki)
+T | Obex is 10–12 mm above the foramen magnum | (Anki)
+T | Obex lies below foramen magnum in Chiari 2 | (Anki)
