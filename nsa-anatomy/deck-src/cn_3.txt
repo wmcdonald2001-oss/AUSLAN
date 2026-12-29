@@ -1,0 +1,138 @@
+## cn
+# Facial nerve | Concerning the components of VII (Anki deck): | 1
+T | "Sensory root" is not entirely appropriate for nervus intermedius | It also contains visceral efferents. (Anki)
+F | The principal component of VII is its visceral efferent fibres | Its branchial motor fibres to second arch muscles. (Anki)
+T | The facial nucleus lies deep in the reticular formation of the lower pons | (Anki)
+F | VII contains about 30 000 fibres | About 7000. (Anki)
+
+# Facial nerve | Concerning VII in the brainstem (Anki deck): | 1
+T | The abducent nucleus, not the facial fibres, makes the facial colliculus | (Anki)
+F | The superior salivary nucleus lies far from the facial nucleus | It lies adjacent to it. (Anki)
+T | The tractus solitarius nucleus lies mostly in the medulla | (Anki)
+F | Nervus intermedius emerges between the pons and the pyramid | Between the pons and the inferior cerebellar peduncle, near VIII. (Anki)
+
+# Facial nerve | Concerning VII in the meatus and petrous bone (Anki deck): | 1
+T | In the meatus the motor root lies on the upper surface of VIII | Nervus intermedius between. (Anki)
+F | VII runs laterally in the petrous bone below the vestibule | Above the vestibule. (Anki)
+T | The geniculum is a sharp posterior bend near the middle ear | (Anki)
+F | VII runs in the medial wall of the middle ear below the promontory | Above the promontory, below the lateral canal bulge. (Anki)
+
+# Greater petrosal nerve | Concerning the greater petrosal nerve (Anki deck): | 1
+T | It travels through the petrous bone at a 45° slant | (Anki)
+F | It runs above the dura in the middle cranial fossa | Between the two layers of dura. (Anki)
+T | Traction in extradural surgery may cause temporary facial paresis | (Anki)
+F | It passes above the trigeminal ganglion | Beneath the ganglion in Meckel's cave. (Anki)
+
+# Greater petrosal nerve | Concerning the nerve of the pterygoid canal (Anki deck): | 1
+T | Deep petrosal cell bodies lie in the superior cervical ganglion | (Anki)
+F | Taste fibres relay in the pterygopalatine ganglion | Only secretomotor fibres relay; taste passes through. (Anki)
+T | Lacrimal fibres reach the orbit in the zygomatic branch of V2 | (Anki)
+F | Lacrimal fibres reach the gland via the frontal nerve | Via the lacrimal nerve. (Anki)
+
+# Facial nerve | Concerning tympanic branches and stapedius (Anki deck): | 1
+T | Tympanic branches of VII are sensory | (Anki)
+F | Herpes of the geniculate ganglion spares the tympanic membrane | Vesicles appear including on the drum. (Anki)
+T | The nerve to stapedius reaches it by a minute canaliculus | (Anki)
+F | The chorda tympani's secretomotor fibres relay in the otic ganglion | In the submandibular ganglion. (Anki)
+
+# Cochlear nerve | Concerning VIII (Anki deck): | 1
+T | VIII is wholly sensory (special somatic) | (Anki)
+F | The first cochlear neuron's cell body lies in the modiolus | In the base of the bony spiral lamina. (Anki)
+T | Cochlear nerves pierce the dura in a spiral at the base of the modiolus | (Anki)
+F | In the cerebellopontine angle VIII lies in front of VII | VII and nervus intermedius lie in front. (Anki)
+
+# Cochlear nerve | Concerning the auditory pathway (Anki deck): | 1
+T | VIII passes in front of the flocculus and lateral aperture | (Anki)
+F | There are about 18 000 cochlear fibres | About 30 000; 18 000 is vestibular. (Anki)
+T | Cochlear representation is largely bilateral | (Anki)
+F | The lateral lemniscus relays wholly in the inferior colliculus | Some relay there; the rest in the medial geniculate body. (Anki)
+
+# Cochlear nerve | Concerning the auditory pathway (Anki deck): | 1
+T | The medial geniculate body is a displaced thalamic nucleus | (Anki)
+F | The auditory radiation runs in the retrolentiform capsule | In the sublentiform part. (Anki)
+T | The trapezoid body and lateral lemniscus contain relay cells | (Anki)
+F | The extra auditory relays are of great clinical importance | Academic rather than clinical interest. (Anki)
+
+# Vestibular nerve | Concerning the vestibular nerve (Anki deck): | 1
+T | The posterosuperior fundus quadrant transmits nerves from utricle, anterior and lateral ducts | (Anki)
+F | The saccular nerve passes through the foramen singulare | The posterior ampullary nerve does; the saccule uses the posteroinferior quadrant. (Anki)
+T | The vestibular nerve has about 18 000 fibres | (Anki)
+F | The vestibular ganglia lie outside the meatus | They lie in the internal acoustic meatus. (Anki)
+
+# Vestibular nerve | Concerning vestibular connections (Anki deck): | 1
+T | There are four vestibular nuclei in pons and medulla | Lateral, medial, superior, inferior. (Anki)
+F | The vestibulospinal tract arises from the medial vestibular nucleus | From the lateral vestibular nucleus. (Anki)
+T | The medial longitudinal bundle links vestibular nuclei with brainstem motor nuclei | (Anki)
+T | Vestibular cortical connexions relay bilaterally in the thalamus | Via the medial geniculate body. (Anki)
+
+# Glossopharyngeal nerve | Concerning IX nuclei (Anki deck): | 1
+T | IX has nuclei in the medulla and lowest pons | (Anki)
+F | IX branchial motor fibres supply the pharyngeal constrictors | Only stylopharyngeus. (Anki)
+T | IX secretomotor fibres come from the inferior salivary nucleus | (Anki)
+F | IX ordinary sensation enters the tractus solitarius nucleus | It enters the trigeminal sensory nuclei; taste and carotid afferents enter the tractus. (Anki)
+
+# Glossopharyngeal nerve | Concerning IX in the jugular foramen (Anki deck): | 1
+T | IX runs behind the jugular tubercle | (Anki)
+F | IX lies medial to the inferior petrosal sinus | It lies lateral to it. (Anki)
+T | IX notches the inferior border of the petrous bone below the meatus | (Anki)
+F | The superior IX ganglion is the larger | It is a small detached part of the inferior. (Anki)
+
+# Glossopharyngeal nerve | Concerning IX branches (Anki deck): | 1
+T | The lesser petrosal nerve emerges from the tympanic plexus | (Anki)
+F | The lesser petrosal nerve reaches the submandibular ganglion | It reaches the otic ganglion for the parotid. (Anki)
+T | IX pharyngeal branches are afferent, not motor | (Anki)
+T | The lingual branch of IX carries some secretomotor fibres to lingual glands | (Anki)
+
+# Vagus nerve | Concerning vagal nuclei (Anki deck): | 1
+T | The vagus has somatic afferents as well as branchial and visceral fibres | (Anki)
+F | The dorsal motor nucleus supplies pharyngeal muscle | It supplies cardiac and smooth muscle. (Anki)
+T | The tractus solitarius receives a few taste fibres from the epiglottis | (Anki)
+F | The auricular branch skin lies over the parotid | Over the mastoid and in the external meatus. (Anki)
+
+# Vagus nerve | Concerning vagal ganglia (Anki deck): | 1
+T | The vagus crosses the basiocciput below IX and above XI | (Anki)
+F | The inferior vagal ganglion serves the meningeal and auricular branches | The superior ganglion does; the inferior all other sensory fibres. (Anki)
+T | Accessory fibres joining the vagus resemble a motor root joining distal to a ganglion | (Anki)
+F | In the neck the vagus lies superficial between artery and IJV | It lies deep in the gutter between them. (Anki)
+
+# Vagus nerve | Concerning vagal branches (Anki deck): | 1
+T | The meningeal, auricular and carotid body branches are all afferent | (Anki)
+F | The internal laryngeal nerve supplies cricothyroid | It supplies mucosa; the external supplies cricothyroid. (Anki)
+T | The right recurrent passes under the inferior constrictor just behind the cricothyroid joint | (Anki)
+F | The vagal branches to the gut carry pain fibres | They do not; abdominal pain runs with sympathetics. (Anki)
+
+# Vagus nerve | Concerning vagal distribution (Anki deck): | 1
+T | The vagal trunks mainly supply stomach muscle and glands via the lesser omentum | (Anki)
+F | The vagus is not sensory to thoracic viscera | It is sensory to oesophagus, trachea and lungs. (Anki)
+T | The oesophageal plexuses form behind the oesophagus | (Anki)
+F | The left recurrent course is shorter than the right | It is longer. (Anki)
+
+# Accessory nerve | Concerning XI roots (Anki deck): | 1
+T | The cranial root of XI really belongs to the vagus | (Anki)
+F | The spinal root enters the skull through the jugular foramen | Through the foramen magnum. (Anki)
+T | The spinal accessory nucleus is mainly C2, 3 and 4 | (Anki)
+F | The two roots of XI travel together to trapezius | They part company after the jugular foramen. (Anki)
+
+# Accessory nerve | Concerning XI (Anki deck): | 1
+T | XI passes over the upper tooth of the denticulate ligament | (Anki)
+F | In the neck XI still contains nucleus ambiguus fibres | It is wholly motor and wholly spinal. (Anki)
+T | The cranial root is analogous to the motor root of V | (Anki)
+F | The pathway of the spinal accessory fibres is well explained | The deck calls it a mystery. (Anki)
+
+# Hypoglossal nerve | Concerning XII (Anki deck): | 1
+T | XII is somatic and lies against the midline | (Anki)
+F | The non-lingual branches of XII come from the hypoglossal nucleus | They are all C1 fibres. (Anki)
+T | The spiral of XII is the migration path of the suboccipital myotomes | (Anki)
+F | Below digastric XII lies deep, far from the skin | It is very near the skin, covered only by the facial vein and fascia. (Anki)
+
+# Hypoglossal nerve | Concerning branches of XII (Anki deck): | 1
+T | Its meningeal branch supplies dura around the foramen magnum | (Anki)
+F | The lower root of the ansa comes from C1 | From C2 and 3. (Anki)
+T | The ansa lies on the IJV in the anterior wall of the carotid sheath | (Anki)
+F | Sternothyroid is supplied by C1, 2, 3 | C2, 3; sternohyoid and omohyoid are C1–3. (Anki)
+
+# Hypoglossal nerve | Concerning C1 branches of XII (Anki deck): | 1
+T | The nerve to thyrohyoid arises as XII lies on the lingual artery | (Anki)
+F | The nerve to geniohyoid arises below mylohyoid | In the mouth, above mylohyoid. (Anki)
+T | The nerve to geniohyoid carries the last C1 fibres | (Anki)
+T | The upper root of the ansa leaves XII between ICA and IJV | (Anki)

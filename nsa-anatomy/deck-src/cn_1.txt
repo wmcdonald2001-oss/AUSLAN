@@ -1,0 +1,144 @@
+## cn
+# Abducent nerve | Concerning the abducent nerve (Anki deck): | 1
+T | It exits the brainstem at the lower border of the pons, above the pyramid | (Anki: abducent nerve exit)
+F | Its nucleus lies in the upper pons | The abducent nucleus is in the lower pons. (Anki)
+T | Its nucleus lies beneath the facial colliculus | (Anki)
+F | It runs through the interpeduncular cistern | It runs through the pontine cistern. (Anki)
+
+# Abducent nerve | Concerning the abducent nerve (Anki deck): | 1
+T | It passes through the inferior petrosal sinus and the cavernous sinus | (Anki)
+F | It runs along half of lateral rectus before entering it | It enters the ocular surface of lateral rectus one-third of the way along. (Anki)
+T | It contains about 6600 fibres | (Anki: Abducent nerve summary)
+F | It pierces the dura on the clivus below the level of the jugular tubercle | It pierces arachnoid and dura on the clivus above the level of the jugular tubercle. (Anki)
+
+# Abducent nerve | Concerning the course of VI (Anki deck): | 1
+T | In the pontine cistern it turns upwards between AICA and the pons | (Anki)
+F | It enters the cavernous sinus by passing above the petroclinoid ligament | It bends forwards under the petroclinoid ligament. (Anki)
+T | In the cavernous sinus it lies lateral to the S-bend of the internal carotid | (Anki)
+F | It enters the tendinous ring above the inferior division of III | It enters below the inferior division of the oculomotor nerve. (Anki)
+
+# Facial nerve | Concerning the facial nerve (Anki deck): | 1
+T | It is the nerve of the second pharyngeal arch | (Anki)
+F | Its visceral efferents supply the parotid gland | They supply submandibular, sublingual, lacrimal, nose, palate and pharyngeal glands. (Anki)
+T | Its somatic sensory part supplies skin of the external acoustic meatus and tympanic membrane | (Anki)
+F | It exits the brainstem at the lower border of the pons below the olive | It exits at the lower border of the pons, above the olive. (Anki)
+
+# Facial nerve | Concerning the nuclei of VII (Anki deck): | 1
+T | Its visceral motor fibres come from the superior salivary nucleus | (Anki)
+F | Its taste fibres end in the trigeminal sensory nuclei | They end in the nucleus of the tractus solitarius. (Anki)
+T | Taste from the soft palate travels in the greater petrosal nerve | Tongue taste via the chorda tympani. (Anki)
+F | Its somatic sensory fibres end in the tractus solitarius nucleus | They end in the trigeminal sensory nuclei. (Anki)
+
+# Facial nerve | Concerning VII in the temporal bone (Anki deck): | 1
+T | In the internal acoustic meatus it lies in the anterosuperior quadrant | (Anki)
+F | As it curves down behind the middle ear it lies superficial to the aditus | It lies deep to the aditus to the antrum. (Anki)
+T | Its intracranial branches are greater petrosal, tympanic, nerve to stapedius and chorda tympani | (Anki)
+F | The greater petrosal nerve is a branch of the main motor root | It comes from the geniculate ganglion, a branch of nervus intermedius. (Anki)
+
+# Greater petrosal nerve | Concerning the greater petrosal nerve (Anki deck): | 1
+T | It is the nerve of tear secretion | (Anki)
+F | It carries taste from the anterior two-thirds of the tongue | It carries taste from the oral surface of the palate. (Anki)
+T | It is joined by the deep petrosal nerve at the foramen lacerum | (Anki)
+F | Its taste cell bodies lie in the pterygopalatine ganglion | They lie in the geniculate ganglion. (Anki)
+
+# Chorda tympani | Concerning the chorda tympani (Anki deck): | 1
+T | The tympanic branches of VII give somatic sensation to the tympanic membrane via the tympanic plexus | (Anki)
+F | The chorda tympani enters the middle ear through its anterior wall | It enters through the posterior wall and leaves through the anterior wall. (Anki)
+T | It runs over the pars flaccida and the neck of the malleus | (Anki)
+F | It emerges from the petrous bone through the squamotympanic fissure | It emerges at the petrotympanic fissure. (Anki)
+
+# Chorda tympani | Concerning the chorda tympani (Anki deck): | 1
+T | It passes deep to the spine of the sphenoid, grooving its medial side | (Anki)
+F | It joins the lingual nerve about 5 cm below the skull | About 2 cm below the skull, just above the lower border of lateral pterygoid. (Anki)
+T | It leaves the facial nerve 6 mm above the stylomastoid foramen | (Anki)
+F | Some of its fibres belong to the motor root of VII | All its fibres belong to the nervus intermedius. (Anki)
+
+# Facial nerve | Concerning extracranial VII (Anki deck): | 1
+T | Its extracranial branches include posterior auricular, digastric and stylohyoid nerves | Plus five groups for the face and platysma. (Anki)
+F | The posterior auricular nerve supplies frontalis | It supplies the occipital belly of occipitofrontalis. (Anki)
+T | It emerges from the stylomastoid foramen as a purely branchial motor nerve | (Anki)
+F | Facial muscle proprioception travels in VII | It travels in the trigeminal cutaneous nerves of the overlying skin. (Anki)
+
+# Vestibulocochlear nerve | Concerning VIII (Anki deck): | 1
+T | The cochlear nerve occupies the anteroinferior quadrant of the meatal fundus | (Anki)
+F | VIII enters the brainstem through the middle cerebellar peduncle | It enters the inferior cerebellar peduncle at the lower border of the pons. (Anki)
+T | The decussating cochlear nucleus axons form the trapezoid body | (Anki)
+F | The first-order vestibular neurons are the ganglion cells of Scarpa | The deck gives the hair cells as the first-order neurons. (Anki)
+
+# Vestibular nerve | Concerning the vestibular nerve (Anki deck): | 1
+T | The maculae of utricle and saccule serve static balance | (Anki)
+F | The ampullae serve static balance | They serve kinetic balance. (Anki)
+T | Vestibular fibres emerge above and below the horizontal crest | (Anki)
+F | The vestibular nerve synapses with the neocerebellum | With the archaeocerebellum. (Anki)
+
+# Glossopharyngeal nerve | Concerning IX (Anki deck): | 1
+T | It supplies the third branchial arch | (Anki)
+F | It has only visceral fibres | It has visceral and branchial, sensory and motor fibres. (Anki)
+T | Its branches include tympanic, carotid sinus, tonsillar and lingual branches | And meningeal, stylopharyngeal and pharyngeal. (Anki)
+F | Its only muscular branch supplies palatoglossus | The nerve to stylopharyngeus is the only muscular branch. (Anki)
+
+# Vagus nerve | Concerning the vagus nuclei (Anki deck): | 1
+T | The vagal nuclei lie in the upper medulla | (Anki)
+F | The nucleus ambiguus forms the vagal trigone | The dorsal motor nucleus of the vagus forms it. (Anki)
+T | The trigeminal nuclei contribute to the vagus | With nucleus ambiguus, dorsal motor nucleus and tractus solitarius. (Anki)
+F | The vagal rootlets emerge above those of IX | They emerge below IX, between olive and inferior cerebellar peduncle. (Anki)
+
+# Vagus nerve | Concerning X in the jugular foramen (Anki deck): | 1
+T | The accessory nerve accompanies it through the jugular foramen | (Anki)
+F | It passes through the anterior compartment | It passes through the middle compartment. (Anki)
+T | It lies medial to the accessory nerve | (Anki)
+F | The accessory nerve gives its fibres to the vagus at the superior vagal ganglion | At the inferior vagal ganglion. (Anki)
+
+# Vagus nerve | Concerning cervical branches of X (Anki deck): | 1
+T | The accessory fibres given to the vagus come from nucleus ambiguus | (Anki)
+F | The smallest cervical branches are pharyngeal, laryngeal and cardiac | They are meningeal, auricular and carotid body. (Anki)
+T | The pharyngeal branch carries motor and sensory fibres to the pharyngeal plexus | (Anki)
+F | The pharyngeal branch passes superficial to both carotids | It passes between the internal and external carotids. (Anki)
+
+# Vagus nerve | Concerning laryngeal branches of X (Anki deck): | 1
+T | The superior laryngeal nerve divides deep to the carotids | (Anki)
+F | The external laryngeal nerve pierces the thyrohyoid membrane | The internal laryngeal does; the external runs to cricothyroid. (Anki)
+T | The right recurrent hooks under the subclavian artery | The left under the ligamentum arteriosum. (Anki)
+F | The recurrent laryngeal nerves pass under the middle constrictor | They pass under the inferior constrictor. (Anki)
+
+# Recurrent laryngeal | Concerning the recurrent laryngeal nerves (Anki deck): | 1
+T | They supply all laryngeal muscles except cricothyroid | (Anki)
+F | They supply laryngeal mucosa above the vocal folds | They supply mucosa below the vocal folds. (Anki)
+T | The left inferior cervical cardiac branch of X supplies the superficial cardiac plexus | (Anki)
+F | The left superior cervical sympathetic ganglion supplies the deep cardiac plexus | It supplies the superficial plexus; all others go to the deep plexus. (Anki)
+
+# Accessory nerve | Concerning XI (Anki deck): | 1
+T | Its two nuclei are nucleus ambiguus and the spinal accessory nucleus | (Anki)
+F | The spinal accessory nucleus spans C1 to C2 only | It spans the upper five or six cervical segments. (Anki)
+T | Spinal accessory axons leave behind the denticulate ligament | Unlike other anterior horn axons. (Anki)
+F | XI passes through the anterior compartment of the jugular foramen | The middle compartment, where it pierces arachnoid and dura. (Anki)
+
+# Accessory nerve | Concerning XI (Anki deck): | 1
+T | In the jugular foramen XI lies lateral to the vagus, in front of the jugular bulb | (Anki)
+F | XI gives its fibres to the vagus inside the skull | Outside the skull, at the inferior vagal ganglion. (Anki)
+T | The fibres given to the vagus are branchial efferent | For striated muscle of palate, pharynx, oesophagus and larynx. (Anki)
+F | XI lies on the IJV over the lateral mass of the axis | Over the lateral mass of the atlas. (Anki)
+
+# Hypoglossal nerve | Concerning XII (Anki deck): | 1
+T | The hypoglossal nucleus lies in the medulla, forming the hypoglossal trigone | (Anki)
+F | XII fibres pass dorsal to the inferior olivary nucleus | They pass ventrally through it. (Anki)
+T | XII emerges between pyramid and olive | (Anki)
+F | The hypoglossal canal is also called the posterior condylar canal | It is the anterior condylar canal. (Anki)
+
+# Hypoglossal nerve | Concerning XII (Anki deck): | 1
+T | The two roots of XII are separated in the canal by a dural flange that may ossify | (Anki)
+F | The two roots of XII join outside the skull | They join inside the canal above the atlanto-occipital joint. (Anki)
+T | XII pierces arachnoid and dura in the hypoglossal canal | (Anki)
+F | The hypoglossal canal exit lies lateral to the jugular foramen | It lies medial and posterior (deep) to it. (Anki)
+
+# Hypoglossal nerve | Concerning the course of XII (Anki deck): | 1
+T | XII spirals behind the inferior ganglion of the vagus | (Anki)
+F | Below digastric XII lies on the ICA, ECA and lingual arteries | On the occipital, external carotid and lingual arteries. (Anki)
+T | XII runs superficial to arteries but deep to veins | (Anki)
+F | XII supplies palatoglossus | It supplies all tongue muscles except palatoglossus. (Anki)
+
+# Cranial nerve injury | Concerning cranial nerve injury (Anki deck): | 1
+T | I, II, III, VI and VII are most commonly affected by trauma | (Anki)
+F | Most smell deficiencies follow cribriform plate fractures | Most are caused by affections of the nasal mucosa. (Anki)
+T | Facial nerve paralysis is the commonest cranial nerve lesion | (Anki)
+T | Olfactory injury in trauma tears filaments passing through the cribriform plate | (Anki)

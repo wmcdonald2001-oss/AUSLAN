@@ -1,0 +1,2239 @@
+{
+ "code": "cn",
+ "region": "Cranial nerves",
+ "questions": [
+  {
+   "t": "Abducent nerve",
+   "y": 1,
+   "s": "Concerning the abducent nerve (Anki deck):",
+   "o": [
+    [
+     "It exits the brainstem at the lower border of the pons, above the pyramid",
+     1,
+     "(Anki: abducent nerve exit)"
+    ],
+    [
+     "Its nucleus lies in the upper pons",
+     0,
+     "The abducent nucleus is in the lower pons. (Anki)"
+    ],
+    [
+     "Its nucleus lies beneath the facial colliculus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs through the interpeduncular cistern",
+     0,
+     "It runs through the pontine cistern. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Abducent nerve",
+   "y": 1,
+   "s": "Concerning the abducent nerve (Anki deck):",
+   "o": [
+    [
+     "It passes through the inferior petrosal sinus and the cavernous sinus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs along half of lateral rectus before entering it",
+     0,
+     "It enters the ocular surface of lateral rectus one-third of the way along. (Anki)"
+    ],
+    [
+     "It contains about 6600 fibres",
+     1,
+     "(Anki: Abducent nerve summary)"
+    ],
+    [
+     "It pierces the dura on the clivus below the level of the jugular tubercle",
+     0,
+     "It pierces arachnoid and dura on the clivus above the level of the jugular tubercle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Abducent nerve",
+   "y": 1,
+   "s": "Concerning the course of VI (Anki deck):",
+   "o": [
+    [
+     "In the pontine cistern it turns upwards between AICA and the pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It enters the cavernous sinus by passing above the petroclinoid ligament",
+     0,
+     "It bends forwards under the petroclinoid ligament. (Anki)"
+    ],
+    [
+     "In the cavernous sinus it lies lateral to the S-bend of the internal carotid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It enters the tendinous ring above the inferior division of III",
+     0,
+     "It enters below the inferior division of the oculomotor nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning the facial nerve (Anki deck):",
+   "o": [
+    [
+     "It is the nerve of the second pharyngeal arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its visceral efferents supply the parotid gland",
+     0,
+     "They supply submandibular, sublingual, lacrimal, nose, palate and pharyngeal glands. (Anki)"
+    ],
+    [
+     "Its somatic sensory part supplies skin of the external acoustic meatus and tympanic membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It exits the brainstem at the lower border of the pons below the olive",
+     0,
+     "It exits at the lower border of the pons, above the olive. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning the nuclei of VII (Anki deck):",
+   "o": [
+    [
+     "Its visceral motor fibres come from the superior salivary nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its taste fibres end in the trigeminal sensory nuclei",
+     0,
+     "They end in the nucleus of the tractus solitarius. (Anki)"
+    ],
+    [
+     "Taste from the soft palate travels in the greater petrosal nerve",
+     1,
+     "Tongue taste via the chorda tympani. (Anki)"
+    ],
+    [
+     "Its somatic sensory fibres end in the tractus solitarius nucleus",
+     0,
+     "They end in the trigeminal sensory nuclei. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning VII in the temporal bone (Anki deck):",
+   "o": [
+    [
+     "In the internal acoustic meatus it lies in the anterosuperior quadrant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "As it curves down behind the middle ear it lies superficial to the aditus",
+     0,
+     "It lies deep to the aditus to the antrum. (Anki)"
+    ],
+    [
+     "Its intracranial branches are greater petrosal, tympanic, nerve to stapedius and chorda tympani",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The greater petrosal nerve is a branch of the main motor root",
+     0,
+     "It comes from the geniculate ganglion, a branch of nervus intermedius. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Greater petrosal nerve",
+   "y": 1,
+   "s": "Concerning the greater petrosal nerve (Anki deck):",
+   "o": [
+    [
+     "It is the nerve of tear secretion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It carries taste from the anterior two-thirds of the tongue",
+     0,
+     "It carries taste from the oral surface of the palate. (Anki)"
+    ],
+    [
+     "It is joined by the deep petrosal nerve at the foramen lacerum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its taste cell bodies lie in the pterygopalatine ganglion",
+     0,
+     "They lie in the geniculate ganglion. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Chorda tympani",
+   "y": 1,
+   "s": "Concerning the chorda tympani (Anki deck):",
+   "o": [
+    [
+     "The tympanic branches of VII give somatic sensation to the tympanic membrane via the tympanic plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The chorda tympani enters the middle ear through its anterior wall",
+     0,
+     "It enters through the posterior wall and leaves through the anterior wall. (Anki)"
+    ],
+    [
+     "It runs over the pars flaccida and the neck of the malleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It emerges from the petrous bone through the squamotympanic fissure",
+     0,
+     "It emerges at the petrotympanic fissure. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Chorda tympani",
+   "y": 1,
+   "s": "Concerning the chorda tympani (Anki deck):",
+   "o": [
+    [
+     "It passes deep to the spine of the sphenoid, grooving its medial side",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It joins the lingual nerve about 5 cm below the skull",
+     0,
+     "About 2 cm below the skull, just above the lower border of lateral pterygoid. (Anki)"
+    ],
+    [
+     "It leaves the facial nerve 6 mm above the stylomastoid foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Some of its fibres belong to the motor root of VII",
+     0,
+     "All its fibres belong to the nervus intermedius. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning extracranial VII (Anki deck):",
+   "o": [
+    [
+     "Its extracranial branches include posterior auricular, digastric and stylohyoid nerves",
+     1,
+     "Plus five groups for the face and platysma. (Anki)"
+    ],
+    [
+     "The posterior auricular nerve supplies frontalis",
+     0,
+     "It supplies the occipital belly of occipitofrontalis. (Anki)"
+    ],
+    [
+     "It emerges from the stylomastoid foramen as a purely branchial motor nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facial muscle proprioception travels in VII",
+     0,
+     "It travels in the trigeminal cutaneous nerves of the overlying skin. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vestibulocochlear nerve",
+   "y": 1,
+   "s": "Concerning VIII (Anki deck):",
+   "o": [
+    [
+     "The cochlear nerve occupies the anteroinferior quadrant of the meatal fundus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VIII enters the brainstem through the middle cerebellar peduncle",
+     0,
+     "It enters the inferior cerebellar peduncle at the lower border of the pons. (Anki)"
+    ],
+    [
+     "The decussating cochlear nucleus axons form the trapezoid body",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first-order vestibular neurons are the ganglion cells of Scarpa",
+     0,
+     "The deck gives the hair cells as the first-order neurons. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vestibular nerve",
+   "y": 1,
+   "s": "Concerning the vestibular nerve (Anki deck):",
+   "o": [
+    [
+     "The maculae of utricle and saccule serve static balance",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ampullae serve static balance",
+     0,
+     "They serve kinetic balance. (Anki)"
+    ],
+    [
+     "Vestibular fibres emerge above and below the horizontal crest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vestibular nerve synapses with the neocerebellum",
+     0,
+     "With the archaeocerebellum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Glossopharyngeal nerve",
+   "y": 1,
+   "s": "Concerning IX (Anki deck):",
+   "o": [
+    [
+     "It supplies the third branchial arch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It has only visceral fibres",
+     0,
+     "It has visceral and branchial, sensory and motor fibres. (Anki)"
+    ],
+    [
+     "Its branches include tympanic, carotid sinus, tonsillar and lingual branches",
+     1,
+     "And meningeal, stylopharyngeal and pharyngeal. (Anki)"
+    ],
+    [
+     "Its only muscular branch supplies palatoglossus",
+     0,
+     "The nerve to stylopharyngeus is the only muscular branch. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning the vagus nuclei (Anki deck):",
+   "o": [
+    [
+     "The vagal nuclei lie in the upper medulla",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nucleus ambiguus forms the vagal trigone",
+     0,
+     "The dorsal motor nucleus of the vagus forms it. (Anki)"
+    ],
+    [
+     "The trigeminal nuclei contribute to the vagus",
+     1,
+     "With nucleus ambiguus, dorsal motor nucleus and tractus solitarius. (Anki)"
+    ],
+    [
+     "The vagal rootlets emerge above those of IX",
+     0,
+     "They emerge below IX, between olive and inferior cerebellar peduncle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning X in the jugular foramen (Anki deck):",
+   "o": [
+    [
+     "The accessory nerve accompanies it through the jugular foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It passes through the anterior compartment",
+     0,
+     "It passes through the middle compartment. (Anki)"
+    ],
+    [
+     "It lies medial to the accessory nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The accessory nerve gives its fibres to the vagus at the superior vagal ganglion",
+     0,
+     "At the inferior vagal ganglion. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning cervical branches of X (Anki deck):",
+   "o": [
+    [
+     "The accessory fibres given to the vagus come from nucleus ambiguus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The smallest cervical branches are pharyngeal, laryngeal and cardiac",
+     0,
+     "They are meningeal, auricular and carotid body. (Anki)"
+    ],
+    [
+     "The pharyngeal branch carries motor and sensory fibres to the pharyngeal plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pharyngeal branch passes superficial to both carotids",
+     0,
+     "It passes between the internal and external carotids. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning laryngeal branches of X (Anki deck):",
+   "o": [
+    [
+     "The superior laryngeal nerve divides deep to the carotids",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The external laryngeal nerve pierces the thyrohyoid membrane",
+     0,
+     "The internal laryngeal does; the external runs to cricothyroid. (Anki)"
+    ],
+    [
+     "The right recurrent hooks under the subclavian artery",
+     1,
+     "The left under the ligamentum arteriosum. (Anki)"
+    ],
+    [
+     "The recurrent laryngeal nerves pass under the middle constrictor",
+     0,
+     "They pass under the inferior constrictor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Recurrent laryngeal",
+   "y": 1,
+   "s": "Concerning the recurrent laryngeal nerves (Anki deck):",
+   "o": [
+    [
+     "They supply all laryngeal muscles except cricothyroid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "They supply laryngeal mucosa above the vocal folds",
+     0,
+     "They supply mucosa below the vocal folds. (Anki)"
+    ],
+    [
+     "The left inferior cervical cardiac branch of X supplies the superficial cardiac plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left superior cervical sympathetic ganglion supplies the deep cardiac plexus",
+     0,
+     "It supplies the superficial plexus; all others go to the deep plexus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Accessory nerve",
+   "y": 1,
+   "s": "Concerning XI (Anki deck):",
+   "o": [
+    [
+     "Its two nuclei are nucleus ambiguus and the spinal accessory nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The spinal accessory nucleus spans C1 to C2 only",
+     0,
+     "It spans the upper five or six cervical segments. (Anki)"
+    ],
+    [
+     "Spinal accessory axons leave behind the denticulate ligament",
+     1,
+     "Unlike other anterior horn axons. (Anki)"
+    ],
+    [
+     "XI passes through the anterior compartment of the jugular foramen",
+     0,
+     "The middle compartment, where it pierces arachnoid and dura. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Accessory nerve",
+   "y": 1,
+   "s": "Concerning XI (Anki deck):",
+   "o": [
+    [
+     "In the jugular foramen XI lies lateral to the vagus, in front of the jugular bulb",
+     1,
+     "(Anki)"
+    ],
+    [
+     "XI gives its fibres to the vagus inside the skull",
+     0,
+     "Outside the skull, at the inferior vagal ganglion. (Anki)"
+    ],
+    [
+     "The fibres given to the vagus are branchial efferent",
+     1,
+     "For striated muscle of palate, pharynx, oesophagus and larynx. (Anki)"
+    ],
+    [
+     "XI lies on the IJV over the lateral mass of the axis",
+     0,
+     "Over the lateral mass of the atlas. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning XII (Anki deck):",
+   "o": [
+    [
+     "The hypoglossal nucleus lies in the medulla, forming the hypoglossal trigone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "XII fibres pass dorsal to the inferior olivary nucleus",
+     0,
+     "They pass ventrally through it. (Anki)"
+    ],
+    [
+     "XII emerges between pyramid and olive",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The hypoglossal canal is also called the posterior condylar canal",
+     0,
+     "It is the anterior condylar canal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning XII (Anki deck):",
+   "o": [
+    [
+     "The two roots of XII are separated in the canal by a dural flange that may ossify",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The two roots of XII join outside the skull",
+     0,
+     "They join inside the canal above the atlanto-occipital joint. (Anki)"
+    ],
+    [
+     "XII pierces arachnoid and dura in the hypoglossal canal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The hypoglossal canal exit lies lateral to the jugular foramen",
+     0,
+     "It lies medial and posterior (deep) to it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning the course of XII (Anki deck):",
+   "o": [
+    [
+     "XII spirals behind the inferior ganglion of the vagus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Below digastric XII lies on the ICA, ECA and lingual arteries",
+     0,
+     "On the occipital, external carotid and lingual arteries. (Anki)"
+    ],
+    [
+     "XII runs superficial to arteries but deep to veins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "XII supplies palatoglossus",
+     0,
+     "It supplies all tongue muscles except palatoglossus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial nerve injury",
+   "y": 1,
+   "s": "Concerning cranial nerve injury (Anki deck):",
+   "o": [
+    [
+     "I, II, III, VI and VII are most commonly affected by trauma",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Most smell deficiencies follow cribriform plate fractures",
+     0,
+     "Most are caused by affections of the nasal mucosa. (Anki)"
+    ],
+    [
+     "Facial nerve paralysis is the commonest cranial nerve lesion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Olfactory injury in trauma tears filaments passing through the cribriform plate",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Olfactory nerve",
+   "y": 1,
+   "s": "Concerning the olfactory pathway (Anki deck):",
+   "o": [
+    [
+     "The first olfactory neurons are scattered bipolar cells in the neuroepithelium",
+     1,
+     "A unique occurrence. (Anki)"
+    ],
+    [
+     "About 40 olfactory filaments pass through the cribriform plate",
+     0,
+     "Nearly 20. (Anki)"
+    ],
+    [
+     "Mitral cells are the second olfactory neurons",
+     1,
+     "They lie in the olfactory bulb. (Anki)"
+    ],
+    [
+     "The olfactory second-order neuron relays in the thalamus",
+     0,
+     "It directly activates the cortex, by-passing the thalamus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Optic pathway",
+   "y": 1,
+   "s": "Concerning the visual pathway summary (Anki deck):",
+   "o": [
+    [
+     "The bipolar cells of the retina are the first sensory neurons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ganglion cells lie on the choroidal surface of the retina",
+     0,
+     "They lie on the vitreous surface; rods and cones are near the choroid. (Anki)"
+    ],
+    [
+     "At the chiasma the nasal fibres from each retina decussate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The optic tract passes to two destinations",
+     0,
+     "Three: lateral geniculate body, pretectal nuclei and superior colliculus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Optic pathway",
+   "y": 1,
+   "s": "Concerning the visual pathway summary (Anki deck):",
+   "o": [
+    [
+     "Pretectal nuclei mediate pupil constriction to light",
+     1,
+     "The superior colliculus mediates body reflexes. (Anki)"
+    ],
+    [
+     "Crossed nasal fibres relay in layers 2, 3 and 5 of the LGB",
+     0,
+     "Temporal fibres use 2, 3, 5; nasal fibres 1, 4, 6. (Anki)"
+    ],
+    [
+     "Optic radiation fibres pass through the retrolentiform internal capsule",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The macula is represented anteriorly in the visual cortex",
+     0,
+     "Posteriorly; peripheral retina more anteriorly. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oculomotor nerve",
+   "y": 1,
+   "s": "Concerning the oculomotor nucleus (Anki deck):",
+   "o": [
+    [
+     "It lies at the level of the superior colliculi, near the midline",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The Edinger–Westphal nucleus lies caudal to the somatic nucleus",
+     0,
+     "It lies cranial to it. (Anki)"
+    ],
+    [
+     "III contains about 24 000 fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "III fibres pass medial to the red nucleus without traversing it",
+     0,
+     "They pass through the red nucleus and substantia nigra. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oculomotor nerve",
+   "y": 1,
+   "s": "Concerning the course of III (Anki deck):",
+   "o": [
+    [
+     "III attaches to the medial surface of the base of the peduncle",
+     1,
+     "Just above the pons. (Anki)"
+    ],
+    [
+     "III passes below the superior cerebellar artery",
+     0,
+     "It passes between the posterior cerebral and superior cerebellar arteries. (Anki)"
+    ],
+    [
+     "III lies below and lateral to the posterior communicating artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "III pierces the cavernous sinus roof in front of the ICA bend",
+     0,
+     "Just behind the upward bend of the ICA. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oculomotor nerve",
+   "y": 1,
+   "s": "Concerning III in the sinus and orbit (Anki deck):",
+   "o": [
+    [
+     "In the lateral wall of the sinus III lies above the abducent nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "III slants down lateral to IV and V1",
+     0,
+     "It slants down medial to them. (Anki)"
+    ],
+    [
+     "III divides at the anterior pole of the cavernous sinus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nasociliary nerve lies below both divisions of III in the ring",
+     0,
+     "It lies between the divisions; VI lies below. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oculomotor nerve",
+   "y": 1,
+   "s": "Concerning branches of III (Anki deck):",
+   "o": [
+    [
+     "The superior division enters superior rectus one-third of the way along",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Loss of the sympathetic fibres in levator causes complete ptosis",
+     0,
+     "It causes partial ptosis, as in Horner's syndrome. (Anki)"
+    ],
+    [
+     "The nerve to inferior oblique carries all the Edinger–Westphal fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Corneal afferents relay in the ciliary ganglion",
+     0,
+     "They pass through without relay. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trochlear nerve",
+   "y": 1,
+   "s": "Concerning IV (Anki deck):",
+   "o": [
+    [
+     "The trochlear nucleus lies at the level of the inferior colliculi",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IV contains about 24 000 fibres",
+     0,
+     "About 3400. (Anki)"
+    ],
+    [
+     "IV fibres decussate completely dorsal to the aqueduct",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IV emerges ventrally beside the oculomotor nerve",
+     0,
+     "It emerges dorsally through the apex of the superior medullary velum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trochlear nerve",
+   "y": 1,
+   "s": "Concerning the course of IV (Anki deck):",
+   "o": [
+    [
+     "IV clings to the under surface of the free edge of the tentorium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IV pierces the sinus roof in front of III",
+     0,
+     "Behind III, where free and attached margins cross. (Anki)"
+    ],
+    [
+     "IV becomes the uppermost nerve at the front of the cavernous sinus",
+     1,
+     "III crosses medially. (Anki)"
+    ],
+    [
+     "IV enters the superior orbital fissure within the tendinous ring",
+     0,
+     "Lateral to the ring, passing over levator. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trigeminal nerve",
+   "y": 1,
+   "s": "Concerning the trigeminal nuclei (Anki deck):",
+   "o": [
+    [
+     "The trigeminal motor nucleus lies in the upper pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The trigeminal motor nucleus lies near the midline",
+     0,
+     "It is branchial, off centre, deep beneath the floor. (Anki)"
+    ],
+    [
+     "The sensory nucleus extends into the upper two or three cervical segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mesencephalic nucleus lies medial to the aqueduct",
+     0,
+     "It lies lateral to the aqueduct in the central grey. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trigeminal nerve",
+   "y": 1,
+   "s": "Concerning the trigeminal nuclei (Anki deck):",
+   "o": [
+    [
+     "Mesencephalic cell bodies are first-order neurons",
+     1,
+     "Their peripheral processes pass through the ganglion. (Anki)"
+    ],
+    [
+     "The mesencephalic nucleus serves only V muscles",
+     0,
+     "Also III, IV, VI, VII and probably XII. (Anki)"
+    ],
+    [
+     "The main sensory nucleus lies ventral to the superior cerebellar peduncle",
+     1,
+     "Lateral to the motor nucleus. (Anki)"
+    ],
+    [
+     "The spinal nucleus mediates touch",
+     0,
+     "It mediates pain and temperature; touch is the main nucleus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trigeminal nerve",
+   "y": 1,
+   "s": "Concerning the trigeminal roots (Anki deck):",
+   "o": [
+    [
+     "The spinal nucleus is continuous with the gelatinous substance to C3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Clinical evidence supports a strict upside-down divisional map in the spinal nucleus",
+     0,
+     "Observations suggest an onion-skin pattern working back from the mouth. (Anki)"
+    ],
+    [
+     "The motor root emerges cranial and medial to the sensory root",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The roots pass above the tentorium to the trigeminal cave",
+     0,
+     "They pass below the tentorium. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Trigeminal nerve",
+   "y": 1,
+   "s": "Concerning the trigeminal cave (Anki deck):",
+   "o": [
+    [
+     "The trigeminal cave crosses the upper border of the petrous bone near its apex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The dural sheath fuses with the pia at the posterior end of the ganglion",
+     0,
+     "It fuses halfway along the ganglion. (Anki)"
+    ],
+    [
+     "The posterior half of the ganglion is bathed in CSF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mandibular division joins the motor root inside the cave",
+     0,
+     "At the foramen ovale. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ophthalmic nerve",
+   "y": 1,
+   "s": "Concerning V1 (Anki deck):",
+   "o": [
+    [
+     "V1 is the nerve of the frontonasal process",
+     1,
+     "(Anki)"
+    ],
+    [
+     "V1 runs above IV in the lateral wall of the sinus",
+     0,
+     "Below the trochlear nerve. (Anki)"
+    ],
+    [
+     "V1 picks up sympathetic fibres for dilator pupillae in the sinus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The tentorial nerves supply the dura of the middle fossa floor",
+     0,
+     "All supratentorial dura except the middle fossa floor. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ophthalmic nerve",
+   "y": 1,
+   "s": "Concerning the lacrimal and frontal nerves (Anki deck):",
+   "o": [
+    [
+     "The lacrimal nerve passes lateral to the tendinous ring",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lacrimal nerve receives secretomotor fibres from the nasociliary nerve",
+     0,
+     "From the zygomatic nerve. (Anki)"
+    ],
+    [
+     "The frontal nerve runs above levator palpebrae superioris",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The supratrochlear is the larger frontal branch",
+     0,
+     "The supraorbital is large, the supratrochlear small. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ophthalmic nerve",
+   "y": 1,
+   "s": "Concerning frontal nerve branches (Anki deck):",
+   "o": [
+    [
+     "The supraorbital nerve supplies the frontal sinus",
+     1,
+     "And scalp up to the vertex. (Anki)"
+    ],
+    [
+     "The supratrochlear nerve supplies scalp to the vertex",
+     0,
+     "It scarcely extends beyond the hairline. (Anki)"
+    ],
+    [
+     "The trochlea is a fibrocartilaginous loop on the frontal bone",
+     1,
+     "Upper-inner side of the orbit. (Anki)"
+    ],
+    [
+     "The frontal nerve passes within the tendinous ring",
+     0,
+     "Just lateral to it, between lacrimal and trochlear nerves. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nasociliary nerve",
+   "y": 1,
+   "s": "Concerning the nasociliary nerve (Anki deck):",
+   "o": [
+    [
+     "It is sensory to the whole eyeball",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It changes its name once",
+     0,
+     "Twice: anterior ethmoidal, then external nasal. (Anki)"
+    ],
+    [
+     "It enters the ring between the two divisions of III",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs below the medial rectus",
+     0,
+     "Below superior oblique and above medial rectus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nasociliary nerve",
+   "y": 1,
+   "s": "Concerning the anterior ethmoidal nerve (Anki deck):",
+   "o": [
+    [
+     "It runs in the roof of the middle and anterior ethmoidal cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It enters the nose through the foramen caecum",
+     0,
+     "Through the slit beside the crista galli. (Anki)"
+    ],
+    [
+     "It supplies the anterosuperior half of the septum",
+     1,
+     "And anterosuperior quadrant of the lateral wall. (Anki)"
+    ],
+    [
+     "The external nasal nerve supplies skin over the nasal bones only",
+     0,
+     "It supplies skin over the nasal cartilages down to the tip. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nasociliary nerve",
+   "y": 1,
+   "s": "Concerning nasociliary branches (Anki deck):",
+   "o": [
+    [
+     "The infratrochlear nerve ends on the skin over the bridge of the nose",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The posterior ethmoidal nerve reaches the nasal cavity",
+     0,
+     "It does not, and is often small or absent. (Anki)"
+    ],
+    [
+     "The deck gives 8–10 short ciliary nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The ciliary nerves supply the conjunctiva",
+     0,
+     "They supply the eye and cornea but not the conjunctiva. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Maxillary nerve",
+   "y": 1,
+   "s": "Concerning V2 (Anki deck):",
+   "o": [
+    [
+     "The long ciliary nerves are usually two",
+     1,
+     "Carrying sympathetic fibres to dilator pupillae. (Anki)"
+    ],
+    [
+     "V2 leaves the upper part of the trigeminal ganglion",
+     0,
+     "It leaves the middle part. (Anki)"
+    ],
+    [
+     "V2 runs below the ophthalmic nerve in the sinus wall",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The middle meningeal nerve supplies the posterior half of the middle fossa",
+     0,
+     "The anterior half. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pterygopalatine ganglion",
+   "y": 1,
+   "s": "Concerning the pterygopalatine ganglion (Anki deck):",
+   "o": [
+    [
+     "The ganglionic branches of V2 are a single stout trunk",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nasopalatine nerve supplies the anterosuperior septum",
+     0,
+     "It supplies the posteroinferior half of the septum. (Anki)"
+    ],
+    [
+     "The nasopalatine nerve supplies the gum behind the two incisors",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The greater palatine nerve supplies the incisor gum",
+     0,
+     "All the hard palate except the incisor gum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pterygopalatine ganglion",
+   "y": 1,
+   "s": "Concerning palatine and pharyngeal branches (Anki deck):",
+   "o": [
+    [
+     "The lesser palatine nerves supply both surfaces of the soft palate and the tonsil",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pharyngeal branch passes through the pterygoid canal",
+     0,
+     "Through the palatovaginal canal. (Anki)"
+    ],
+    [
+     "The zygomatic nerve carries lacrimal secretomotor fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The zygomaticofacial nerve supplies the hairless temple",
+     0,
+     "The zygomaticotemporal does. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Maxillary nerve",
+   "y": 1,
+   "s": "Concerning alveolar nerves (Anki deck):",
+   "o": [
+    [
+     "The posterior superior alveolar nerve divides into three",
+     1,
+     "Through the pterygomaxillary fissure. (Anki)"
+    ],
+    [
+     "The PSA nerve supplies the anterior buccal root of the first molar",
+     0,
+     "That root is the middle superior alveolar's. (Anki)"
+    ],
+    [
+     "The middle superior alveolar arises in the infraorbital groove",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The anterior superior alveolar nerve ends on the lateral nasal wall",
+     0,
+     "It ends on the nasal septum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Infraorbital nerve",
+   "y": 1,
+   "s": "Concerning the infraorbital nerve (Anki deck):",
+   "o": [
+    [
+     "It emerges between levator labii superioris and levator anguli oris",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its labial branches reach the first premolar gum",
+     0,
+     "Up to the second premolar gum. (Anki)"
+    ],
+    [
+     "It communicates with VII for facial muscle proprioception",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its palpebral branches supply skin and conjunctiva of the lower lid",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mandibular nerve",
+   "y": 1,
+   "s": "Concerning V3 (Anki deck):",
+   "o": [
+    [
+     "V3 is a very short nerve",
+     1,
+     "Soon dividing into a sheaf of branches. (Anki)"
+    ],
+    [
+     "V3 passes between the lower head of lateral pterygoid and tensor palati",
+     0,
+     "Between the upper head and tensor palati. (Anki)"
+    ],
+    [
+     "V3 divides after 4 or 5 mm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The anterior group of V3 branches is all sensory except one",
+     0,
+     "All motor except one (buccal). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mandibular nerve",
+   "y": 1,
+   "s": "Concerning V3 trunk branches (Anki deck):",
+   "o": [
+    [
+     "The nervus spinosus supplies the cartilaginous auditory tube",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nervus spinosus supplies the anterior half of the middle fossa dura",
+     0,
+     "The posterior half. (Anki)"
+    ],
+    [
+     "The nervus spinosus is the nerve of the first pharyngeal pouch",
+     1,
+     "And supplies the mastoid antrum. (Anki)"
+    ],
+    [
+     "The nerve to medial pterygoid supplies tensor palati but not tensor tympani",
+     0,
+     "It supplies both tensors. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mandibular nerve",
+   "y": 1,
+   "s": "Concerning anterior V3 branches (Anki deck):",
+   "o": [
+    [
+     "The deep temporal nerves pass above the upper head of lateral pterygoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The masseteric nerve passes in front of temporalis",
+     0,
+     "Behind temporalis, through the mandibular notch. (Anki)"
+    ],
+    [
+     "The buccal nerve is the only nerve between the heads of lateral pterygoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The buccal nerve supplies the vestibular gum of the upper molars",
+     0,
+     "The three mandibular molars. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mandibular nerve",
+   "y": 1,
+   "s": "Concerning posterior V3 branches (Anki deck):",
+   "o": [
+    [
+     "The buccal nerve carries otic secretomotor fibres to molar and buccal glands",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The auriculotemporal nerve passes superficial to the neck of the mandible",
+     0,
+     "Deep to the neck. (Anki)"
+    ],
+    [
+     "The auriculotemporal nerve is the major sensory supply to the TMJ",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The temporal branch of auriculotemporal runs in front of the superficial temporal vessels",
+     0,
+     "Behind them. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Mandibular nerve",
+   "y": 1,
+   "s": "Concerning the inferior alveolar nerve (Anki deck):",
+   "o": [
+    [
+     "It enters the mandibular foramen in front of its vessels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The mylohyoid nerve runs above mylohyoid",
+     0,
+     "Below it, in the neck. (Anki)"
+    ],
+    [
+     "The mylohyoid nerve is the only motor part of the posterior V3 branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The incisive nerve supplies the premolars",
+     0,
+     "Canine and incisors; the main nerve supplies molars and premolars. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lingual nerve",
+   "y": 1,
+   "s": "Concerning the lingual nerve (Anki deck):",
+   "o": [
+    [
+     "The mental nerve carries otic fibres to lower lip glands",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lingual nerve lies 1 cm behind the inferior alveolar",
+     0,
+     "About 1 cm in front of it. (Anki)"
+    ],
+    [
+     "The lingual nerve dips below the submandibular duct",
+     1,
+     "Then ascends on hyoglossus. (Anki)"
+    ],
+    [
+     "The lingual nerve alone supplies all the floor-of-mouth mucosa",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning the components of VII (Anki deck):",
+   "o": [
+    [
+     "\"Sensory root\" is not entirely appropriate for nervus intermedius",
+     1,
+     "It also contains visceral efferents. (Anki)"
+    ],
+    [
+     "The principal component of VII is its visceral efferent fibres",
+     0,
+     "Its branchial motor fibres to second arch muscles. (Anki)"
+    ],
+    [
+     "The facial nucleus lies deep in the reticular formation of the lower pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VII contains about 30 000 fibres",
+     0,
+     "About 7000. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning VII in the brainstem (Anki deck):",
+   "o": [
+    [
+     "The abducent nucleus, not the facial fibres, makes the facial colliculus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior salivary nucleus lies far from the facial nucleus",
+     0,
+     "It lies adjacent to it. (Anki)"
+    ],
+    [
+     "The tractus solitarius nucleus lies mostly in the medulla",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nervus intermedius emerges between the pons and the pyramid",
+     0,
+     "Between the pons and the inferior cerebellar peduncle, near VIII. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning VII in the meatus and petrous bone (Anki deck):",
+   "o": [
+    [
+     "In the meatus the motor root lies on the upper surface of VIII",
+     1,
+     "Nervus intermedius between. (Anki)"
+    ],
+    [
+     "VII runs laterally in the petrous bone below the vestibule",
+     0,
+     "Above the vestibule. (Anki)"
+    ],
+    [
+     "The geniculum is a sharp posterior bend near the middle ear",
+     1,
+     "(Anki)"
+    ],
+    [
+     "VII runs in the medial wall of the middle ear below the promontory",
+     0,
+     "Above the promontory, below the lateral canal bulge. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Greater petrosal nerve",
+   "y": 1,
+   "s": "Concerning the greater petrosal nerve (Anki deck):",
+   "o": [
+    [
+     "It travels through the petrous bone at a 45° slant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs above the dura in the middle cranial fossa",
+     0,
+     "Between the two layers of dura. (Anki)"
+    ],
+    [
+     "Traction in extradural surgery may cause temporary facial paresis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It passes above the trigeminal ganglion",
+     0,
+     "Beneath the ganglion in Meckel's cave. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Greater petrosal nerve",
+   "y": 1,
+   "s": "Concerning the nerve of the pterygoid canal (Anki deck):",
+   "o": [
+    [
+     "Deep petrosal cell bodies lie in the superior cervical ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Taste fibres relay in the pterygopalatine ganglion",
+     0,
+     "Only secretomotor fibres relay; taste passes through. (Anki)"
+    ],
+    [
+     "Lacrimal fibres reach the orbit in the zygomatic branch of V2",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lacrimal fibres reach the gland via the frontal nerve",
+     0,
+     "Via the lacrimal nerve. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Facial nerve",
+   "y": 1,
+   "s": "Concerning tympanic branches and stapedius (Anki deck):",
+   "o": [
+    [
+     "Tympanic branches of VII are sensory",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Herpes of the geniculate ganglion spares the tympanic membrane",
+     0,
+     "Vesicles appear including on the drum. (Anki)"
+    ],
+    [
+     "The nerve to stapedius reaches it by a minute canaliculus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The chorda tympani's secretomotor fibres relay in the otic ganglion",
+     0,
+     "In the submandibular ganglion. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cochlear nerve",
+   "y": 1,
+   "s": "Concerning VIII (Anki deck):",
+   "o": [
+    [
+     "VIII is wholly sensory (special somatic)",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first cochlear neuron's cell body lies in the modiolus",
+     0,
+     "In the base of the bony spiral lamina. (Anki)"
+    ],
+    [
+     "Cochlear nerves pierce the dura in a spiral at the base of the modiolus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "In the cerebellopontine angle VIII lies in front of VII",
+     0,
+     "VII and nervus intermedius lie in front. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cochlear nerve",
+   "y": 1,
+   "s": "Concerning the auditory pathway (Anki deck):",
+   "o": [
+    [
+     "VIII passes in front of the flocculus and lateral aperture",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are about 18 000 cochlear fibres",
+     0,
+     "About 30 000; 18 000 is vestibular. (Anki)"
+    ],
+    [
+     "Cochlear representation is largely bilateral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral lemniscus relays wholly in the inferior colliculus",
+     0,
+     "Some relay there; the rest in the medial geniculate body. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cochlear nerve",
+   "y": 1,
+   "s": "Concerning the auditory pathway (Anki deck):",
+   "o": [
+    [
+     "The medial geniculate body is a displaced thalamic nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The auditory radiation runs in the retrolentiform capsule",
+     0,
+     "In the sublentiform part. (Anki)"
+    ],
+    [
+     "The trapezoid body and lateral lemniscus contain relay cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The extra auditory relays are of great clinical importance",
+     0,
+     "Academic rather than clinical interest. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vestibular nerve",
+   "y": 1,
+   "s": "Concerning the vestibular nerve (Anki deck):",
+   "o": [
+    [
+     "The posterosuperior fundus quadrant transmits nerves from utricle, anterior and lateral ducts",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The saccular nerve passes through the foramen singulare",
+     0,
+     "The posterior ampullary nerve does; the saccule uses the posteroinferior quadrant. (Anki)"
+    ],
+    [
+     "The vestibular nerve has about 18 000 fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vestibular ganglia lie outside the meatus",
+     0,
+     "They lie in the internal acoustic meatus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vestibular nerve",
+   "y": 1,
+   "s": "Concerning vestibular connections (Anki deck):",
+   "o": [
+    [
+     "There are four vestibular nuclei in pons and medulla",
+     1,
+     "Lateral, medial, superior, inferior. (Anki)"
+    ],
+    [
+     "The vestibulospinal tract arises from the medial vestibular nucleus",
+     0,
+     "From the lateral vestibular nucleus. (Anki)"
+    ],
+    [
+     "The medial longitudinal bundle links vestibular nuclei with brainstem motor nuclei",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vestibular cortical connexions relay bilaterally in the thalamus",
+     1,
+     "Via the medial geniculate body. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Glossopharyngeal nerve",
+   "y": 1,
+   "s": "Concerning IX nuclei (Anki deck):",
+   "o": [
+    [
+     "IX has nuclei in the medulla and lowest pons",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX branchial motor fibres supply the pharyngeal constrictors",
+     0,
+     "Only stylopharyngeus. (Anki)"
+    ],
+    [
+     "IX secretomotor fibres come from the inferior salivary nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX ordinary sensation enters the tractus solitarius nucleus",
+     0,
+     "It enters the trigeminal sensory nuclei; taste and carotid afferents enter the tractus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Glossopharyngeal nerve",
+   "y": 1,
+   "s": "Concerning IX in the jugular foramen (Anki deck):",
+   "o": [
+    [
+     "IX runs behind the jugular tubercle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IX lies medial to the inferior petrosal sinus",
+     0,
+     "It lies lateral to it. (Anki)"
+    ],
+    [
+     "IX notches the inferior border of the petrous bone below the meatus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior IX ganglion is the larger",
+     0,
+     "It is a small detached part of the inferior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Glossopharyngeal nerve",
+   "y": 1,
+   "s": "Concerning IX branches (Anki deck):",
+   "o": [
+    [
+     "The lesser petrosal nerve emerges from the tympanic plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lesser petrosal nerve reaches the submandibular ganglion",
+     0,
+     "It reaches the otic ganglion for the parotid. (Anki)"
+    ],
+    [
+     "IX pharyngeal branches are afferent, not motor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lingual branch of IX carries some secretomotor fibres to lingual glands",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning vagal nuclei (Anki deck):",
+   "o": [
+    [
+     "The vagus has somatic afferents as well as branchial and visceral fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The dorsal motor nucleus supplies pharyngeal muscle",
+     0,
+     "It supplies cardiac and smooth muscle. (Anki)"
+    ],
+    [
+     "The tractus solitarius receives a few taste fibres from the epiglottis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The auricular branch skin lies over the parotid",
+     0,
+     "Over the mastoid and in the external meatus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning vagal ganglia (Anki deck):",
+   "o": [
+    [
+     "The vagus crosses the basiocciput below IX and above XI",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The inferior vagal ganglion serves the meningeal and auricular branches",
+     0,
+     "The superior ganglion does; the inferior all other sensory fibres. (Anki)"
+    ],
+    [
+     "Accessory fibres joining the vagus resemble a motor root joining distal to a ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "In the neck the vagus lies superficial between artery and IJV",
+     0,
+     "It lies deep in the gutter between them. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning vagal branches (Anki deck):",
+   "o": [
+    [
+     "The meningeal, auricular and carotid body branches are all afferent",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The internal laryngeal nerve supplies cricothyroid",
+     0,
+     "It supplies mucosa; the external supplies cricothyroid. (Anki)"
+    ],
+    [
+     "The right recurrent passes under the inferior constrictor just behind the cricothyroid joint",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vagal branches to the gut carry pain fibres",
+     0,
+     "They do not; abdominal pain runs with sympathetics. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vagus nerve",
+   "y": 1,
+   "s": "Concerning vagal distribution (Anki deck):",
+   "o": [
+    [
+     "The vagal trunks mainly supply stomach muscle and glands via the lesser omentum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vagus is not sensory to thoracic viscera",
+     0,
+     "It is sensory to oesophagus, trachea and lungs. (Anki)"
+    ],
+    [
+     "The oesophageal plexuses form behind the oesophagus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The left recurrent course is shorter than the right",
+     0,
+     "It is longer. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Accessory nerve",
+   "y": 1,
+   "s": "Concerning XI roots (Anki deck):",
+   "o": [
+    [
+     "The cranial root of XI really belongs to the vagus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The spinal root enters the skull through the jugular foramen",
+     0,
+     "Through the foramen magnum. (Anki)"
+    ],
+    [
+     "The spinal accessory nucleus is mainly C2, 3 and 4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The two roots of XI travel together to trapezius",
+     0,
+     "They part company after the jugular foramen. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Accessory nerve",
+   "y": 1,
+   "s": "Concerning XI (Anki deck):",
+   "o": [
+    [
+     "XI passes over the upper tooth of the denticulate ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "In the neck XI still contains nucleus ambiguus fibres",
+     0,
+     "It is wholly motor and wholly spinal. (Anki)"
+    ],
+    [
+     "The cranial root is analogous to the motor root of V",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pathway of the spinal accessory fibres is well explained",
+     0,
+     "The deck calls it a mystery. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning XII (Anki deck):",
+   "o": [
+    [
+     "XII is somatic and lies against the midline",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The non-lingual branches of XII come from the hypoglossal nucleus",
+     0,
+     "They are all C1 fibres. (Anki)"
+    ],
+    [
+     "The spiral of XII is the migration path of the suboccipital myotomes",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Below digastric XII lies deep, far from the skin",
+     0,
+     "It is very near the skin, covered only by the facial vein and fascia. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning branches of XII (Anki deck):",
+   "o": [
+    [
+     "Its meningeal branch supplies dura around the foramen magnum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lower root of the ansa comes from C1",
+     0,
+     "From C2 and 3. (Anki)"
+    ],
+    [
+     "The ansa lies on the IJV in the anterior wall of the carotid sheath",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sternothyroid is supplied by C1, 2, 3",
+     0,
+     "C2, 3; sternohyoid and omohyoid are C1–3. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Hypoglossal nerve",
+   "y": 1,
+   "s": "Concerning C1 branches of XII (Anki deck):",
+   "o": [
+    [
+     "The nerve to thyrohyoid arises as XII lies on the lingual artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The nerve to geniohyoid arises below mylohyoid",
+     0,
+     "In the mouth, above mylohyoid. (Anki)"
+    ],
+    [
+     "The nerve to geniohyoid carries the last C1 fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The upper root of the ansa leaves XII between ICA and IJV",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  }
+ ]
+}

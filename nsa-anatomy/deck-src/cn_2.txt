@@ -1,0 +1,180 @@
+## cn
+# Olfactory nerve | Concerning the olfactory pathway (Anki deck): | 1
+T | The first olfactory neurons are scattered bipolar cells in the neuroepithelium | A unique occurrence. (Anki)
+F | About 40 olfactory filaments pass through the cribriform plate | Nearly 20. (Anki)
+T | Mitral cells are the second olfactory neurons | They lie in the olfactory bulb. (Anki)
+F | The olfactory second-order neuron relays in the thalamus | It directly activates the cortex, by-passing the thalamus. (Anki)
+
+# Optic pathway | Concerning the visual pathway summary (Anki deck): | 1
+T | The bipolar cells of the retina are the first sensory neurons | (Anki)
+F | The ganglion cells lie on the choroidal surface of the retina | They lie on the vitreous surface; rods and cones are near the choroid. (Anki)
+T | At the chiasma the nasal fibres from each retina decussate | (Anki)
+F | The optic tract passes to two destinations | Three: lateral geniculate body, pretectal nuclei and superior colliculus. (Anki)
+
+# Optic pathway | Concerning the visual pathway summary (Anki deck): | 1
+T | Pretectal nuclei mediate pupil constriction to light | The superior colliculus mediates body reflexes. (Anki)
+F | Crossed nasal fibres relay in layers 2, 3 and 5 of the LGB | Temporal fibres use 2, 3, 5; nasal fibres 1, 4, 6. (Anki)
+T | Optic radiation fibres pass through the retrolentiform internal capsule | (Anki)
+F | The macula is represented anteriorly in the visual cortex | Posteriorly; peripheral retina more anteriorly. (Anki)
+
+# Oculomotor nerve | Concerning the oculomotor nucleus (Anki deck): | 1
+T | It lies at the level of the superior colliculi, near the midline | (Anki)
+F | The Edinger–Westphal nucleus lies caudal to the somatic nucleus | It lies cranial to it. (Anki)
+T | III contains about 24 000 fibres | (Anki)
+F | III fibres pass medial to the red nucleus without traversing it | They pass through the red nucleus and substantia nigra. (Anki)
+
+# Oculomotor nerve | Concerning the course of III (Anki deck): | 1
+T | III attaches to the medial surface of the base of the peduncle | Just above the pons. (Anki)
+F | III passes below the superior cerebellar artery | It passes between the posterior cerebral and superior cerebellar arteries. (Anki)
+T | III lies below and lateral to the posterior communicating artery | (Anki)
+F | III pierces the cavernous sinus roof in front of the ICA bend | Just behind the upward bend of the ICA. (Anki)
+
+# Oculomotor nerve | Concerning III in the sinus and orbit (Anki deck): | 1
+T | In the lateral wall of the sinus III lies above the abducent nerve | (Anki)
+F | III slants down lateral to IV and V1 | It slants down medial to them. (Anki)
+T | III divides at the anterior pole of the cavernous sinus | (Anki)
+F | The nasociliary nerve lies below both divisions of III in the ring | It lies between the divisions; VI lies below. (Anki)
+
+# Oculomotor nerve | Concerning branches of III (Anki deck): | 1
+T | The superior division enters superior rectus one-third of the way along | (Anki)
+F | Loss of the sympathetic fibres in levator causes complete ptosis | It causes partial ptosis, as in Horner's syndrome. (Anki)
+T | The nerve to inferior oblique carries all the Edinger–Westphal fibres | (Anki)
+F | Corneal afferents relay in the ciliary ganglion | They pass through without relay. (Anki)
+
+# Trochlear nerve | Concerning IV (Anki deck): | 1
+T | The trochlear nucleus lies at the level of the inferior colliculi | (Anki)
+F | IV contains about 24 000 fibres | About 3400. (Anki)
+T | IV fibres decussate completely dorsal to the aqueduct | (Anki)
+F | IV emerges ventrally beside the oculomotor nerve | It emerges dorsally through the apex of the superior medullary velum. (Anki)
+
+# Trochlear nerve | Concerning the course of IV (Anki deck): | 1
+T | IV clings to the under surface of the free edge of the tentorium | (Anki)
+F | IV pierces the sinus roof in front of III | Behind III, where free and attached margins cross. (Anki)
+T | IV becomes the uppermost nerve at the front of the cavernous sinus | III crosses medially. (Anki)
+F | IV enters the superior orbital fissure within the tendinous ring | Lateral to the ring, passing over levator. (Anki)
+
+# Trigeminal nerve | Concerning the trigeminal nuclei (Anki deck): | 1
+T | The trigeminal motor nucleus lies in the upper pons | (Anki)
+F | The trigeminal motor nucleus lies near the midline | It is branchial, off centre, deep beneath the floor. (Anki)
+T | The sensory nucleus extends into the upper two or three cervical segments | (Anki)
+F | The mesencephalic nucleus lies medial to the aqueduct | It lies lateral to the aqueduct in the central grey. (Anki)
+
+# Trigeminal nerve | Concerning the trigeminal nuclei (Anki deck): | 1
+T | Mesencephalic cell bodies are first-order neurons | Their peripheral processes pass through the ganglion. (Anki)
+F | The mesencephalic nucleus serves only V muscles | Also III, IV, VI, VII and probably XII. (Anki)
+T | The main sensory nucleus lies ventral to the superior cerebellar peduncle | Lateral to the motor nucleus. (Anki)
+F | The spinal nucleus mediates touch | It mediates pain and temperature; touch is the main nucleus. (Anki)
+
+# Trigeminal nerve | Concerning the trigeminal roots (Anki deck): | 1
+T | The spinal nucleus is continuous with the gelatinous substance to C3 | (Anki)
+F | Clinical evidence supports a strict upside-down divisional map in the spinal nucleus | Observations suggest an onion-skin pattern working back from the mouth. (Anki)
+T | The motor root emerges cranial and medial to the sensory root | (Anki)
+F | The roots pass above the tentorium to the trigeminal cave | They pass below the tentorium. (Anki)
+
+# Trigeminal nerve | Concerning the trigeminal cave (Anki deck): | 1
+T | The trigeminal cave crosses the upper border of the petrous bone near its apex | (Anki)
+F | The dural sheath fuses with the pia at the posterior end of the ganglion | It fuses halfway along the ganglion. (Anki)
+T | The posterior half of the ganglion is bathed in CSF | (Anki)
+F | The mandibular division joins the motor root inside the cave | At the foramen ovale. (Anki)
+
+# Ophthalmic nerve | Concerning V1 (Anki deck): | 1
+T | V1 is the nerve of the frontonasal process | (Anki)
+F | V1 runs above IV in the lateral wall of the sinus | Below the trochlear nerve. (Anki)
+T | V1 picks up sympathetic fibres for dilator pupillae in the sinus | (Anki)
+F | The tentorial nerves supply the dura of the middle fossa floor | All supratentorial dura except the middle fossa floor. (Anki)
+
+# Ophthalmic nerve | Concerning the lacrimal and frontal nerves (Anki deck): | 1
+T | The lacrimal nerve passes lateral to the tendinous ring | (Anki)
+F | The lacrimal nerve receives secretomotor fibres from the nasociliary nerve | From the zygomatic nerve. (Anki)
+T | The frontal nerve runs above levator palpebrae superioris | (Anki)
+F | The supratrochlear is the larger frontal branch | The supraorbital is large, the supratrochlear small. (Anki)
+
+# Ophthalmic nerve | Concerning frontal nerve branches (Anki deck): | 1
+T | The supraorbital nerve supplies the frontal sinus | And scalp up to the vertex. (Anki)
+F | The supratrochlear nerve supplies scalp to the vertex | It scarcely extends beyond the hairline. (Anki)
+T | The trochlea is a fibrocartilaginous loop on the frontal bone | Upper-inner side of the orbit. (Anki)
+F | The frontal nerve passes within the tendinous ring | Just lateral to it, between lacrimal and trochlear nerves. (Anki)
+
+# Nasociliary nerve | Concerning the nasociliary nerve (Anki deck): | 1
+T | It is sensory to the whole eyeball | (Anki)
+F | It changes its name once | Twice: anterior ethmoidal, then external nasal. (Anki)
+T | It enters the ring between the two divisions of III | (Anki)
+F | It runs below the medial rectus | Below superior oblique and above medial rectus. (Anki)
+
+# Nasociliary nerve | Concerning the anterior ethmoidal nerve (Anki deck): | 1
+T | It runs in the roof of the middle and anterior ethmoidal cells | (Anki)
+F | It enters the nose through the foramen caecum | Through the slit beside the crista galli. (Anki)
+T | It supplies the anterosuperior half of the septum | And anterosuperior quadrant of the lateral wall. (Anki)
+F | The external nasal nerve supplies skin over the nasal bones only | It supplies skin over the nasal cartilages down to the tip. (Anki)
+
+# Nasociliary nerve | Concerning nasociliary branches (Anki deck): | 1
+T | The infratrochlear nerve ends on the skin over the bridge of the nose | (Anki)
+F | The posterior ethmoidal nerve reaches the nasal cavity | It does not, and is often small or absent. (Anki)
+T | The deck gives 8–10 short ciliary nerves | (Anki)
+F | The ciliary nerves supply the conjunctiva | They supply the eye and cornea but not the conjunctiva. (Anki)
+
+# Maxillary nerve | Concerning V2 (Anki deck): | 1
+T | The long ciliary nerves are usually two | Carrying sympathetic fibres to dilator pupillae. (Anki)
+F | V2 leaves the upper part of the trigeminal ganglion | It leaves the middle part. (Anki)
+T | V2 runs below the ophthalmic nerve in the sinus wall | (Anki)
+F | The middle meningeal nerve supplies the posterior half of the middle fossa | The anterior half. (Anki)
+
+# Pterygopalatine ganglion | Concerning the pterygopalatine ganglion (Anki deck): | 1
+T | The ganglionic branches of V2 are a single stout trunk | (Anki)
+F | The nasopalatine nerve supplies the anterosuperior septum | It supplies the posteroinferior half of the septum. (Anki)
+T | The nasopalatine nerve supplies the gum behind the two incisors | (Anki)
+F | The greater palatine nerve supplies the incisor gum | All the hard palate except the incisor gum. (Anki)
+
+# Pterygopalatine ganglion | Concerning palatine and pharyngeal branches (Anki deck): | 1
+T | The lesser palatine nerves supply both surfaces of the soft palate and the tonsil | (Anki)
+F | The pharyngeal branch passes through the pterygoid canal | Through the palatovaginal canal. (Anki)
+T | The zygomatic nerve carries lacrimal secretomotor fibres | (Anki)
+F | The zygomaticofacial nerve supplies the hairless temple | The zygomaticotemporal does. (Anki)
+
+# Maxillary nerve | Concerning alveolar nerves (Anki deck): | 1
+T | The posterior superior alveolar nerve divides into three | Through the pterygomaxillary fissure. (Anki)
+F | The PSA nerve supplies the anterior buccal root of the first molar | That root is the middle superior alveolar's. (Anki)
+T | The middle superior alveolar arises in the infraorbital groove | (Anki)
+F | The anterior superior alveolar nerve ends on the lateral nasal wall | It ends on the nasal septum. (Anki)
+
+# Infraorbital nerve | Concerning the infraorbital nerve (Anki deck): | 1
+T | It emerges between levator labii superioris and levator anguli oris | (Anki)
+F | Its labial branches reach the first premolar gum | Up to the second premolar gum. (Anki)
+T | It communicates with VII for facial muscle proprioception | (Anki)
+T | Its palpebral branches supply skin and conjunctiva of the lower lid | (Anki)
+
+# Mandibular nerve | Concerning V3 (Anki deck): | 1
+T | V3 is a very short nerve | Soon dividing into a sheaf of branches. (Anki)
+F | V3 passes between the lower head of lateral pterygoid and tensor palati | Between the upper head and tensor palati. (Anki)
+T | V3 divides after 4 or 5 mm | (Anki)
+F | The anterior group of V3 branches is all sensory except one | All motor except one (buccal). (Anki)
+
+# Mandibular nerve | Concerning V3 trunk branches (Anki deck): | 1
+T | The nervus spinosus supplies the cartilaginous auditory tube | (Anki)
+F | The nervus spinosus supplies the anterior half of the middle fossa dura | The posterior half. (Anki)
+T | The nervus spinosus is the nerve of the first pharyngeal pouch | And supplies the mastoid antrum. (Anki)
+F | The nerve to medial pterygoid supplies tensor palati but not tensor tympani | It supplies both tensors. (Anki)
+
+# Mandibular nerve | Concerning anterior V3 branches (Anki deck): | 1
+T | The deep temporal nerves pass above the upper head of lateral pterygoid | (Anki)
+F | The masseteric nerve passes in front of temporalis | Behind temporalis, through the mandibular notch. (Anki)
+T | The buccal nerve is the only nerve between the heads of lateral pterygoid | (Anki)
+F | The buccal nerve supplies the vestibular gum of the upper molars | The three mandibular molars. (Anki)
+
+# Mandibular nerve | Concerning posterior V3 branches (Anki deck): | 1
+T | The buccal nerve carries otic secretomotor fibres to molar and buccal glands | (Anki)
+F | The auriculotemporal nerve passes superficial to the neck of the mandible | Deep to the neck. (Anki)
+T | The auriculotemporal nerve is the major sensory supply to the TMJ | (Anki)
+F | The temporal branch of auriculotemporal runs in front of the superficial temporal vessels | Behind them. (Anki)
+
+# Mandibular nerve | Concerning the inferior alveolar nerve (Anki deck): | 1
+T | It enters the mandibular foramen in front of its vessels | (Anki)
+F | The mylohyoid nerve runs above mylohyoid | Below it, in the neck. (Anki)
+T | The mylohyoid nerve is the only motor part of the posterior V3 branches | (Anki)
+F | The incisive nerve supplies the premolars | Canine and incisors; the main nerve supplies molars and premolars. (Anki)
+
+# Lingual nerve | Concerning the lingual nerve (Anki deck): | 1
+T | The mental nerve carries otic fibres to lower lip glands | (Anki)
+F | The lingual nerve lies 1 cm behind the inferior alveolar | About 1 cm in front of it. (Anki)
+T | The lingual nerve dips below the submandibular duct | Then ascends on hyoglossus. (Anki)
+T | The lingual nerve alone supplies all the floor-of-mouth mucosa | (Anki)
