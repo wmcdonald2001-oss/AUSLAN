@@ -1,0 +1,144 @@
+## ll
+# Lumbar plexus | Concerning L1 branches and patellar plexus (Anki deck): | 1
+T | Ilioinguinal and iliohypogastric are both L1 | (Anki)
+F | The genitofemoral's femoral branch is L2 | L1; nerve is L1,2. (Anki)
+T | The patellar plexus includes the infrapatellar branch of saphenous | With medial, intermediate and lateral femoral cutaneous. (Anki)
+F | The femoral nerve supplies adductor longus | Iliacus, psoas, pectineus in femoral triangle floor; adductor longus is obturator. (Anki)
+
+# Hybrid muscles | Concerning dual supply (Anki deck): | 1
+T | Adductor magnus is supplied by obturator and tibial sciatic | (Anki)
+F | Short head of biceps is supplied by the tibial part | Common peroneal part. (Anki)
+T | Pectineus may receive femoral and obturator supply | (Anki)
+F | The saphenous nerve leaves the adductor canal through the hiatus | The femoral vessels do; saphenous stays. (Anki)
+
+# Gluteal region | Concerning sciatic notches (Anki deck): | 1
+T | The ischial spine separates greater and lesser notches | (Anki)
+F | Sacrotuberous ligament converts the greater notch into a foramen alone | Sacrospinous does. (Anki)
+T | The popliteal fossa is diamond-shaped | (Anki)
+F | Biceps tendon bounds the fossa medially above | Laterally; semimembranosus/tendinosus medially. (Anki)
+
+# Popliteal fossa | Concerning contents (Anki deck): | 1
+T | Tibial nerve is the most superficial structure | (Anki)
+F | The popliteal artery lies between vein and nerve | The vein lies between artery and nerve. (Anki)
+T | CPN emerges superficially across the lower lateral boundary | (Anki)
+F | Knee joint gets no supply from obturator | It does, by Hilton's law. (Anki)
+
+# Sacral plexus | Concerning sacral plexus (Anki deck): | 1
+T | It gives 12 branches | 6 from undivided nerves, 3 anterior, 3 posterior. (Anki)
+F | It is formed by L2–S2 | L4,5, S1–3. (Anki)
+T | Pelvic splanchnics are S2–4 | (Anki)
+F | Nerve to piriformis is from S3,4 | Twigs from upper sacral nerves (S1,2). (Anki)
+
+# Iliohypogastric | Concerning iliohypogastric (Anki deck): | 1
+T | It emerges from lateral psoas behind the anterior lumbar fascia | (Anki)
+F | It runs in front of the kidney | Behind it, across QL. (Anki)
+T | It supplies mons, lower rectus and upper buttock | (Anki)
+F | Iliohypogastric supplies the floor of the canal | IO and TA roof fibres to conjoint tendon. (Anki)
+
+# Ilioinguinal | Concerning ilioinguinal (Anki deck): | 1
+T | It is the collateral branch of iliohypogastric | (Anki)
+F | It runs above the iliohypogastric | Parallel at a lower level. (Anki)
+T | It supplies the anterior third of scrotum and root of penis | (Anki)
+F | It supplies the posterior scrotum | Anterior third. (Anki)
+
+# LCNT | Concerning lateral femoral cutaneous (Anki deck): | 1
+T | It is from posterior divisions of L2,3 | Or femoral in iliac gutter. (Anki)
+F | It emerges from medial psoas | Lateral border, below iliolumbar ligament. (Anki)
+T | It lies imprisoned in iliac fascia 3 cm above the ligament | (Anki)
+F | It enters the thigh 5 cm medial to ASIS | About 1 cm. (Anki)
+
+# LCNT | Concerning branches and entrapment (Anki deck): | 1
+T | Its posterior branch runs along the iliotibial tract | (Anki)
+F | Its anterior branch avoids the patellar plexus | Terminal twigs enter it. (Anki)
+T | Transversus fibres from iliac fascia may tug on it | (Anki)
+F | Meralgia never arises at the inguinal ligament | Compression there is a cause. (Anki)
+
+# Subcostal | Concerning subcostal nerve (Anki deck): | 1
+T | It leaves behind the lateral arcuate ligament | (Anki)
+F | It runs behind the anterior lumbar fascia | In front of it (difference from L1 nerves). (Anki)
+T | Its lateral cutaneous branch descends over the iliac crest | (Anki)
+F | Subcostal doesn't supply pyramidalis | It does. (Anki)
+
+# Genitofemoral | Concerning genitofemoral (Anki deck): | 1
+T | It emerges on the anterior surface of psoas | (Anki)
+F | It lies deep to psoas fascia throughout | Perforates it above the ligament. (Anki)
+T | Femoral branch runs on the external iliac artery into the femoral sheath | (Anki)
+F | Femoral branch skin is below the lateral ligament | Middle part of ligament. (Anki)
+
+# Genitofemoral | Concerning genital branch (Anki deck): | 1
+T | It supplies cremaster | (Anki)
+F | Genital branch supplies anterior thigh skin | Spermatic fasciae, tunica vaginalis; small labial area. (Anki)
+T | Left nerve is crossed by ureter and gonadal vessels | (Anki)
+F | Right nerve is crossed by IMV | Left; right by ileocolic. (Anki)
+
+# Femoral nerve | Concerning femoral nerve (Anki deck): | 1
+T | It crosses in the gutter between psoas and iliacus behind iliac fascia | (Anki)
+F | It lies inside the femoral sheath | Lateral to it. (Anki)
+T | It breaks up an inch below the ligament | (Anki)
+F | Lateral femoral circumflex runs medial to divisions | It divides branches into superficial/deep. (Anki)
+
+# Femoral nerve | Concerning branches (Anki deck): | 1
+T | Femoral supplies iliacus by 2–3 branches | (Anki)
+F | Nerve to vastus medialis lies medial to the femoral artery | Lateral, largest, often double. (Anki)
+T | Saphenous crosses the artery in the subsartorial canal | (Anki)
+F | Infrapatellar branch pierces gracilis | Sartorius. (Anki)
+
+# Obturator | Concerning obturator course (Anki deck): | 1
+T | It emerges from medial psoas lateral to lumbosacral trunk | (Anki)
+F | It is separated from the ovary by the ureter | Only by parietal peritoneum. (Anki)
+T | It lies highest and against bone in the obturator groove | (Anki)
+F | Divisions straddle adductor longus | Adductor brevis. (Anki)
+
+# Obturator | Concerning branches (Anki deck): | 1
+T | Anterior division supplies longus, brevis and gracilis | (Anki)
+F | Obturator ends in the popliteal plexus | Subsartorial plexus; branch to knee via hiatus. (Anki)
+T | Accessory obturator is present in about a third | (Anki)
+F | Accessory obturator is from anterior divisions | Posterior L3,4: really 'accessory femoral'. (Anki)
+
+# Buttock nerves | Concerning perforating cutaneous (Anki deck): | 1
+T | Perforating cutaneous nerve pierces sacrotuberous ligament | (Anki)
+F | It supplies the upper lateral buttock | Where buttocks lose contact. (Anki)
+T | Posterior femoral cutaneous reaches lower gastrocnemius | (Anki)
+F | Its perineal branch supplies medial scrotum | Lateral posterior two-thirds. (Anki)
+
+# Gluteal nerves | Concerning nerve to OI and quadratus (Anki deck): | 1
+T | Nerve to OI loops round the ischial spine base | (Anki)
+F | Nerve to quadratus femoris lies on top of sciatic | Beneath it on ischium. (Anki)
+T | Superior gluteal runs between medius and minimus | (Anki)
+F | Inferior gluteal exits above piriformis | Below. (Anki)
+
+# Sciatic | Concerning sciatic nerve (Anki deck): | 1
+T | It emerges lateral to inferior gluteal and pudendal bundles | (Anki)
+F | Surface mark is two-thirds from tuberosity to PSIS | One-third. (Anki)
+T | Its artery is the axial artery remnant | (Anki)
+F | It lies a finger medial to semimembranosus | Lateral. (Anki)
+
+# CPN | Concerning common peroneal (Anki deck): | 1
+T | It runs medial to biceps tendon | (Anki)
+F | Recurrent genicular arises in tibialis anterior | In peroneus longus; perforates TA. (Anki)
+T | Peroneal communicating joins sural below gastrocnemius | (Anki)
+F | Lateral cutaneous of calf supplies lower peroneal compartment | Upper half. (Anki)
+
+# Deep peroneal | Concerning deep peroneal (Anki deck): | 1
+T | It runs lateral to anterior tibial vessels | (Anki)
+F | It spirals deep to peroneus brevis | Deep to EDL. (Anki)
+T | It may supply first dorsal interosseous | (Anki)
+F | Superficial peroneal emerges two-thirds down the leg | One-third, behind anterior septum. (Anki)
+
+# Tibial | Concerning tibial nerve (Anki deck): | 1
+T | It runs beneath the fibrous arch of soleus | (Anki)
+F | Posterior tibial artery stays lateral throughout | Starts lateral then medial. (Anki)
+T | Sural pierces fascia halfway down the leg | (Anki)
+F | Sural lies medial to small saphenous vein | Lateral. (Anki)
+
+# Plantar | Concerning plantar nerves (Anki deck): | 1
+T | Medial plantar supplies 1st lumbrical | (Anki)
+F | Lateral plantar deep branch ends in abductor hallucis | Adductor hallucis. (Anki)
+T | Medial calcanean supplies weight-bearing heel | (Anki)
+F | Lateral plantar superficial supplies the first cleft | Fourth cleft. (Anki)
+
+# Foot | Concerning foot supply (Anki deck): | 1
+T | Lateral plantar supplies flexor accessorius and AbDM | (Anki)
+F | Dorsum has no saphenous supply | Saphenous contributes. (Anki)
+T | Dorsalis pedis lies lateral to EHL | (Anki)
+T | Lateral plantar divides near 5th metatarsal base | (Anki)

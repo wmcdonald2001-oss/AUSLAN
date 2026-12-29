@@ -1,0 +1,126 @@
+## ab
+# Pelvic plexus | Concerning the inferior hypogastric plexus (Anki deck): | 1
+T | It lies on the pelvic side wall lateral to the rectum | Within parietal pelvic fascia. (Anki)
+F | It measures about 2 cm anteroposteriorly | About 5 cm AP and 2 cm vertically. (Anki)
+T | About half the hypogastric nerve fibres are preganglionic and relay in it | (Anki)
+F | Pelvic splanchnic fibres synapse in the plexus | None synapse there; they relay in viscera walls. (Anki)
+
+# Pelvic plexus | Concerning its components (Anki deck): | 1
+T | Sympathetic fibres come via hypogastric nerves and sacral ganglia | (Anki)
+F | Its branches carry somatic fibres to the pelvic floor | They are wholly visceral. (Anki)
+T | Its neurovascular bundles form the lateral 'ligaments' of bladder, cervix and rectum | (Anki)
+F | Its leashes accompany external iliac branches | Internal iliac visceral branches. (Anki)
+
+# Pelvic autonomics | Concerning motor functions (Anki deck): | 1
+T | Pelvic splanchnics are motor to detrusor and rectum | (Anki)
+F | Sympathetics empty the bladder | They supply sphincters, ductus, seminal vesicles, prostate. (Anki)
+T | Sympathetics probably supply uterine muscle | (Anki)
+F | Pelvic splanchnics supply the colon from the hepatic flexure | From the splenic flexure distally. (Anki)
+
+# Pelvic autonomics | Concerning hindgut parasympathetics (Anki deck): | 1
+T | Some ascend to the superior hypogastric plexus and leave with the IMA | (Anki)
+F | All ascend within the superior hypogastric plexus | Some go retroperitoneally on their own. (Anki)
+T | The two systems keep their higher motor patterns in the pelvis | (Anki)
+F | Descending colon sensation is parasympathetic | Sympathetic, like all abdominal viscera. (Anki)
+
+# Pelvic sensation | Concerning afferents (Anki deck): | 1
+T | Bladder distension sensation probably runs in pelvic splanchnics | (Anki)
+F | Uterine body pain runs with pelvic splanchnics | Hypogastric nerves, T10–L1. (Anki)
+T | Lower cervix and upper vagina get parasympathetic sensory fibres | (Anki)
+F | Prostatic pain is referred to T10 | S2–4 dermatomes (posterior femoral cutaneous). (Anki)
+
+# Pudendal | Concerning pudendal course (Anki deck): | 1
+T | It curls between piriformis and coccygeus medial to pudendal vessels | (Anki)
+F | Inferior rectal nerve stays out of the ischioanal fossa | It arches through its fat. (Anki)
+T | Perineal nerve lies superficial to the perineal membrane | (Anki)
+F | Posterior scrotal nerves supply the lateral scrotum | Medial posterior two-thirds; lateral by posterior femoral cutaneous. (Anki)
+
+# Pudendal | Concerning perineal and dorsal nerves (Anki deck): | 1
+T | Perineal nerve supplies sphincter urethrae via a branch in the deep pouch | (Anki)
+F | Dorsal nerve of penis supplies the dorsum at the root | Ilioinguinal does. (Anki)
+T | Dorsal nerve pierces the membrane between deep and dorsal arteries | (Anki)
+F | The perineal nerve supplies the corpus cavernosum | The dorsal nerve does. (Anki)
+
+# External oblique | Concerning EO (Anki deck): | 1
+T | Muscle layers are EO, IO and transversus, with rectus from fusion | (Anki)
+F | EO inserts into the posterior half of the iliac crest | Anterior half. (Anki)
+T | EO's posterior free border forms the lumbar triangle's anterior side | (Anki)
+F | Above the costal margin the anterior sheath contains IO aponeurosis | Only EO there. (Anki)
+
+# Inguinal ligament | Concerning inguinal ligament (Anki deck): | 1
+T | Intercrural fibres lie near the apex of the superficial ring | (Anki)
+F | Medial fibres pass in front of the spermatic cord | Behind it to the linea alba. (Anki)
+T | Fascia lata attaches to the ligament | (Anki)
+F | Lacunar ligament attaches to the iliopectineal eminence | To the pectineal line. (Anki)
+
+# Internal oblique | Concerning IO (Anki deck): | 1
+T | IO arises from the lateral two-thirds of the inguinal ligament | (Anki)
+F | IO becomes aponeurotic at the tip of the 12th cartilage | At the 9th. (Anki)
+T | IO lies in front of the cord laterally and behind it medially | (Anki)
+F | IO arises from the anterior third of the iliac crest | Anterior two-thirds. (Anki)
+
+# Transversus | Concerning transversus (Anki deck): | 1
+T | It interdigitates with the diaphragm on the costal margin | (Anki)
+F | It passes in front of rectus above the arcuate line | Behind above, in front below. (Anki)
+T | IO and TA get iliohypogastric and ilioinguinal supply | (Anki)
+F | Rectus is supplied by L1 | T7–12. (Anki)
+
+# Abdominal nerves | Concerning intercostal course (Anki deck): | 1
+T | Lower intercostals run between IO and TA | (Anki)
+F | Ilioinguinal enters the canal through the deep ring | From the side, not the deep ring. (Anki)
+T | Genital branch passes through transversalis fascia into the cord | (Anki)
+F | Genital branch's cremaster branch is sensory | It supplies cremaster muscle. (Anki)
+
+# Testis | Concerning testicular nerves (Anki deck): | 1
+T | Testis has no parasympathetic supply | (Anki)
+F | Testicular afferents enter at L2 | T10. (Anki)
+T | Testicular pain runs via the lesser splanchnic nerve | (Anki)
+F | Sympathetic twigs avoid the artery to the ductus | They accompany it. (Anki)
+
+# Peritoneum | Concerning peritoneal nerves (Anki deck): | 1
+T | Central diaphragmatic peritoneum is supplied by the phrenic | (Anki)
+F | Pelvic peritoneum's chief supply is the pudendal | Obturator nerve. (Anki)
+T | Meissner's plexus is submucosal | (Anki)
+F | Enteric plexus fibres are 10% afferent | 90% afferent. (Anki)
+
+# Vagotomy | Concerning gastric nerves (Anki deck): | 1
+T | Truncal vagotomy cuts trunks at the abdominal oesophagus | (Anki)
+F | Highly selective vagotomy cuts trunks | Only lesser curvature branches. (Anki)
+T | Vomiting afferents reach the area postrema trigger zone | (Anki)
+F | Nerves of Latarget are sympathetic | Vagal. (Anki)
+
+# Psoas | Concerning psoas (Anki deck): | 1
+T | Lumbar vessels pass beneath its fibrous arches | (Anki)
+F | Genitofemoral emerges medially from psoas | Anteriorly; obturator and lumbosacral trunk medially. (Anki)
+T | Psoas minor arises from T12 and L1 | (Anki)
+F | Psoas fascia attaches to the anterior inferior iliac spine | Iliopubic eminence. (Anki)
+
+# QL | Concerning QL (Anki deck): | 1
+T | QL attaches to L1–4 TPs and the medial half of rib 12 | (Anki)
+F | QL lies in the posterior lumbar compartment | Anterior compartment. (Anki)
+T | Iliac fascia prolongs into the femoral sheath | (Anki)
+F | Subcostal nerve passes beneath the medial arcuate ligament | Lateral arcuate ligament. (Anki)
+
+# Lumbar fascia | Concerning layers (Anki deck): | 1
+T | Anterior layer attaches to the TP bases | (Anki)
+F | Middle layer attaches to the TP bases | TP tips. (Anki)
+T | Posterior layer attaches to all lumbar and thoracic spines | (Anki)
+F | Thoracic fascia has three layers | Single posterior layer. (Anki)
+
+# Micturition | Concerning micturition (Anki deck): | 1
+T | Bladder accommodation keeps tension low initially | (Anki)
+F | Stretch afferents run in hypogastric nerves | Pelvic splanchnics. (Anki)
+T | The cortical inhibitory centre lies medially in front of the 'perineal' motor area | (Anki)
+F | External sphincter is supplied by the inferior rectal nerve | Perineal branch of pudendal. (Anki)
+
+# Micturition | Concerning cord lesions (Anki deck): | 1
+T | Transection above S2 gives automatic reflex emptying | (Anki)
+F | Destruction of sacral segments gives automatic emptying | Paralysed detrusor, overflow. (Anki)
+T | Female urethral funnel forms on bladder contraction | (Anki)
+F | Infant bladder control is cortical | Spinal reflex. (Anki)
+
+# Iliolumbar | Concerning iliolumbar ligament (Anki deck): | 1
+T | Its apex attaches to the L5 transverse process | (Anki)
+F | Its upper band blends with ventral sacroiliac ligament | Lower band; upper to iliac crest. (Anki)
+T | Pelvic wall fascia attaches at muscle margins | (Anki)
+T | The lower band is called lumbosacral ligament | (Anki)

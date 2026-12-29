@@ -378,6 +378,354 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Rami",
+   "y": 1,
+   "s": "Concerning rami communicantes (Anki deck):",
+   "o": [
+    [
+     "Grey rami carry postganglionic efferent fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "White rami carry preganglionic and visceral afferent fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parasympathetics supply the trunk and limbs",
+     0,
+     "Parasympathetic supply is wholly visceral. (Anki)"
+    ],
+    [
+     "Suprarenals and gonads have dual autonomic supply",
+     0,
+     "Sympathetic only. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial parasympathetic",
+   "y": 1,
+   "s": "Concerning nuclei and targets (Anki deck):",
+   "o": [
+    [
+     "Inferior salivary nucleus fibres go to a cranial parasympathetic ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dorsal vagal fibres synapse in the four cranial ganglia",
+     0,
+     "They synapse in the walls of heart, lungs and gut. (Anki)"
+    ],
+    [
+     "Sacral parasympathetic cells lie in the S2–4 lateral grey horns",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic splanchnics leave through posterior sacral foramina",
+     0,
+     "Anterior rami at anterior sacral foramina. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pelvic splanchnics",
+   "y": 1,
+   "s": "Concerning sacral outflow (Anki deck):",
+   "o": [
+    [
+     "Pelvic splanchnics enter the inferior hypogastric (pelvic) plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacral outflow supplies gut up to the hepatic flexure",
+     0,
+     "Up to the splenic flexure. (Anki)"
+    ],
+    [
+     "Fibres reach pelvic viscera by running with blood vessels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetic fibres synapse in cranial parasympathetic ganglia",
+     0,
+     "Only parasympathetics synapse; sympathetic and sensory pass through. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cranial ganglia",
+   "y": 1,
+   "s": "Concerning ganglion roots (Anki deck):",
+   "o": [
+    [
+     "Each cranial ganglion has parasympathetic, sympathetic and sensory roots",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The sympathetic roots arise from T5–7",
+     0,
+     "T1–3 via superior cervical ganglion. (Anki)"
+    ],
+    [
+     "The pterygopalatine ganglion supplies nasal and palatal glands",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Otic ganglion parasympathetics come from the superior salivary nucleus",
+     0,
+     "Inferior salivary. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ciliary",
+   "y": 1,
+   "s": "Concerning ciliary ganglion root (Anki deck):",
+   "o": [
+    [
+     "Its parasympathetic root comes via the nerve to inferior oblique",
+     1,
+     "(Anki)"
+    ],
+    [
+     "That nerve is from the superior division of III",
+     0,
+     "Inferior division. (Anki)"
+    ],
+    [
+     "Submandibular ganglion supplies submandibular and sublingual glands",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Submandibular parasympathetic root uses the greater petrosal",
+     0,
+     "Chorda tympani to lingual. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pterygopalatine",
+   "y": 1,
+   "s": "Concerning roots (Anki deck):",
+   "o": [
+    [
+     "Deep petrosal joins greater petrosal at foramen lacerum",
+     1,
+     "Forming the Vidian nerve. (Anki)"
+    ],
+    [
+     "Deep petrosal arises from the geniculate ganglion",
+     0,
+     "From the internal carotid sympathetic plexus. (Anki)"
+    ],
+    [
+     "Its sensory root is from the maxillary nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lacrimal secretomotor fibres travel via the frontal nerve",
+     0,
+     "Via zygomatic and lacrimal nerves. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pterygopalatine",
+   "y": 1,
+   "s": "Concerning palatal taste (Anki deck):",
+   "o": [
+    [
+     "Palatal taste fibres run in the greater petrosal nerve",
+     1,
+     "Cell bodies in the geniculate ganglion. (Anki)"
+    ],
+    [
+     "Vidian nerve is formed in the pterygopalatine fossa",
+     0,
+     "At the foramen lacerum. (Anki)"
+    ],
+    [
+     "Superior salivary fibres travel via nervus intermedius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Palatal mucous glands get fibres via V3",
+     0,
+     "Via maxillary branches. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Submandibular and otic",
+   "y": 1,
+   "s": "Concerning sympathetic roots (Anki deck):",
+   "o": [
+    [
+     "Submandibular sympathetics run with the facial artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Otic sympathetics run with the superficial temporal artery",
+     0,
+     "With the middle meningeal artery. (Anki)"
+    ],
+    [
+     "Ciliary and pterygopalatine get sympathetics via ICA branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Otic and submandibular get sympathetics via the ICA",
+     0,
+     "Via ECA branches. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Otic",
+   "y": 1,
+   "s": "Concerning the otic ganglion (Anki deck):",
+   "o": [
+    [
+     "IX's tympanic branch forms the tympanic plexus",
+     1,
+     "Then the lesser petrosal. (Anki)"
+    ],
+    [
+     "Nerve to medial pterygoid fibres synapse in the otic ganglion",
+     0,
+     "They pass through to tensor tympani and tensor palati. (Anki)"
+    ],
+    [
+     "Vagal visceral afferent cell bodies lie in the inferior ganglia of IX and X",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pelvic visceral afferents enter cord at T10–L2 only",
+     0,
+     "S2–4 posterior root ganglia, for bladder reflexes and pelvic pain. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar trunk",
+   "y": 1,
+   "s": "Concerning lumbar sympathetic trunk (Anki deck):",
+   "o": [
+    [
+     "Left trunk lies along the left aortic margin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar ganglia are usually five",
+     0,
+     "Usually four (N−1), from fusion. (Anki)"
+    ],
+    [
+     "Only L1 and L2 give white rami",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The trunk lies behind psoas fascia",
+     0,
+     "In front of it on the bodies. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar trunk",
+   "y": 1,
+   "s": "Concerning lumbar ganglia (Anki deck):",
+   "o": [
+    [
+     "Third and fourth ganglia loop around common iliac arteries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior hypogastric plexus forms in front of L3",
+     0,
+     "In front of L5. (Anki)"
+    ],
+    [
+     "The superior hypogastric plexus divides into hypogastric nerves",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Hypogastric nerves join the superior mesenteric plexus",
+     0,
+     "Inferior hypogastric plexus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Coeliac",
+   "y": 1,
+   "s": "Concerning coeliac plexus (Anki deck):",
+   "o": [
+    [
+     "Coeliac ganglia encroach laterally onto the crura",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lesser splanchnic arises from T5–9",
+     0,
+     "Greater T5–9; lesser T10–11. (Anki)"
+    ],
+    [
+     "Coeliac sympathetics inhibit peristalsis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Adrenal medulla splanchnic fibres relay in the coeliac ganglion",
+     0,
+     "They pass without relay. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

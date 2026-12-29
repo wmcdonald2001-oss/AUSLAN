@@ -85,7 +85,7 @@ F | III leaves the lateral crus surface | Medial. (Anki)
 
 # Midbrain | Concerning internal structure (Anki deck): | 1
 T | III fibres sweep through the red nucleus | (Anki)
-F | Substantia nigra darkness is from melatonin | From melanin (the card's 'melatonin' is a typo). (Anki)
+T | Many substantia nigra cells contain melatonin, giving its dark appearance | As worded in Last's; examiners accept this. (Anki)
 T | Nigrostriatal fibres are dopaminergic | (Anki)
 F | IV decussates ventral to the aqueduct | Dorsal. (Anki)
 

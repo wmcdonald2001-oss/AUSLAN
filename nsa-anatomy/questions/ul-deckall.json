@@ -610,6 +610,644 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brachial plexus",
+   "y": 1,
+   "s": "Concerning plexus parts (Anki deck):",
+   "o": [
+    [
+     "Roots lie behind scalenus anterior after giving prevertebral and scalene branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Trunks lie in the axilla",
+     0,
+     "In the posterior triangle. (Anki)"
+    ],
+    [
+     "Divisions lie behind the clavicle at the outer border of rib 1",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The lateral cord is formed from the lower anterior division",
+     0,
+     "Upper two anterior divisions; medial from lower anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Brachial plexus",
+   "y": 1,
+   "s": "Concerning cords (Anki deck):",
+   "o": [
+    [
+     "Cords embrace the second part of the axillary artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cords enter the axilla below the first part of the artery",
+     0,
+     "Above it. (Anki)"
+    ],
+    [
+     "Roots and trunks form the supraclavicular part",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Branch count from lateral, medial, posterior cords is 5,5,3",
+     0,
+     "3, 5, 5. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axillary artery",
+   "y": 1,
+   "s": "Concerning parts and branches (Anki deck):",
+   "o": [
+    [
+     "It becomes brachial at the lower border of teres major",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The second part has three branches",
+     0,
+     "Two; third has three, first has one. (Anki)"
+    ],
+    [
+     "Surface marking ends at the groove behind coracobrachialis",
+     1,
+     "Arm by side. (Anki)"
+    ],
+    [
+     "Superior thoracic artery supplies serratus anterior",
+     0,
+     "Both pectoral muscles. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axillary artery",
+   "y": 1,
+   "s": "Concerning thoracoacromial and lateral thoracic (Anki deck):",
+   "o": [
+    [
+     "Thoracoacromial pierces clavipectoral fascia above pectoralis minor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral thoracic follows the upper border of pectoralis minor",
+     0,
+     "Lower border; supplies breast in women. (Anki)"
+    ],
+    [
+     "Thoracoacromial ends in clavicular, deltoid, acromial and pectoral branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Circumflex scapular passes through the quadrangular space",
+     0,
+     "Triangular space; subscapular continues as thoracodorsal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Circumflex humeral",
+   "y": 1,
+   "s": "Concerning circumflex humerals (Anki deck):",
+   "o": [
+    [
+     "Anterior circumflex runs deep to coracobrachialis and biceps",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior circumflex humeral travels with the radial nerve",
+     0,
+     "With the axillary nerve, quadrangular space. (Anki)"
+    ],
+    [
+     "The two circumflex humerals anastomose",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Subscapular artery runs on the anterior axillary wall",
+     0,
+     "Posterior wall. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Plexus branches",
+   "y": 1,
+   "s": "Concerning root branches (Anki deck):",
+   "o": [
+    [
+     "Dorsal scapular arises from posterior C5",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dorsal scapular never supplies levator scapulae",
+     0,
+     "Usually gives it a branch. (Anki)"
+    ],
+    [
+     "Nerve to subclavius may carry accessory phrenic fibres",
+     1,
+     "Joining the phrenic in the superior mediastinum. (Anki)"
+    ],
+    [
+     "Nerve to subclavius enters the anterior surface of subclavius",
+     0,
+     "Posterior surface. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Long thoracic",
+   "y": 1,
+   "s": "Concerning long thoracic (Anki deck):",
+   "o": [
+    [
+     "C5 supplies the first two serratus digitations",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 supplies the upper four digitations",
+     0,
+     "The lowest four; C6 the middle two. (Anki)"
+    ],
+    [
+     "C5 and C6 roots unite within scalenus medius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 root passes behind scalenus medius",
+     0,
+     "In front of it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Suprascapular",
+   "y": 1,
+   "s": "Concerning suprascapular (Anki deck):",
+   "o": [
+    [
+     "It passes beneath the transverse scapular ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It arises from the posterior cord",
+     0,
+     "Upper trunk, C5,6. (Anki)"
+    ],
+    [
+     "It supplies supraspinatus and infraspinatus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It passes over trapezius",
+     0,
+     "Beneath trapezius. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pectoral nerves",
+   "y": 1,
+   "s": "Concerning pectoral nerves (Anki deck):",
+   "o": [
+    [
+     "Pectoralis major is supplied by all five plexus segments",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7, 8, T1 supply the clavicular head",
+     0,
+     "C5,6 clavicular; C7–T1 sternocostal. (Anki)"
+    ],
+    [
+     "Lateral pectoral pierces clavipectoral fascia medial to pectoralis minor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial pectoral arises in front of the axillary artery",
+     0,
+     "Behind it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Musculocutaneous",
+   "y": 1,
+   "s": "Concerning course (Anki deck):",
+   "o": [
+    [
+     "It pierces coracobrachialis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It emerges at the medial border of the biceps tendon",
+     0,
+     "Lateral border. (Anki)"
+    ],
+    [
+     "It supplies the three anterior arm muscles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs between brachialis and triceps",
+     0,
+     "Between biceps and brachialis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Medial cord",
+   "y": 1,
+   "s": "Concerning cutaneous branches (Anki deck):",
+   "o": [
+    [
+     "Medial cutaneous nerve of arm doesn't reach the elbow",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial cutaneous of forearm runs behind the axillary vein",
+     0,
+     "Between artery and vein. (Anki)"
+    ],
+    [
+     "Medial forearm nerve pierces fascia halfway to elbow, often with basilic vein",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial cutaneous of arm runs with the brachial artery",
+     0,
+     "With the axillary vein. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Median",
+   "y": 1,
+   "s": "Concerning median nerve (Anki deck):",
+   "o": [
+    [
+     "Its medial root crosses the artery to join the lateral root",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It has branches in the arm normally",
+     0,
+     "None, unless the PT branch is high. (Anki)"
+    ],
+    [
+     "It supplies PT, PL, FCR and FDS",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Median supplies the 3rd and 4th lumbricals",
+     0,
+     "1st and 2nd. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Median",
+   "y": 1,
+   "s": "Concerning hand branches (Anki deck):",
+   "o": [
+    [
+     "Recurrent branch curls round the distal retinaculum border",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The first lumbrical is supplied by the cleft nerve",
+     0,
+     "By the index digital nerve. (Anki)"
+    ],
+    [
+     "Median gives two palmar digital nerves to the thumb",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Median sympathetic supply goes to the radial artery",
+     0,
+     "To the brachial artery. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thenar",
+   "y": 1,
+   "s": "Concerning thenar supply (Anki deck):",
+   "o": [
+    [
+     "Flexor pollicis brevis has the most variable innervation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Opponens is supplied by ulnar only",
+     0,
+     "Usually median and ulnar. (Anki)"
+    ],
+    [
+     "Cubital fossa contents are median nerve, brachial artery, biceps tendon medial to lateral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ulnar nerve passes through the cubital fossa",
+     0,
+     "It doesn't. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ulnar",
+   "y": 1,
+   "s": "Concerning ulnar nerve (Anki deck):",
+   "o": [
+    [
+     "Its C7 fibres come from the lateral cord in 95%",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 ulnar fibres supply the hypothenar muscles",
+     0,
+     "They supply FCU in the forearm. (Anki)"
+    ],
+    [
+     "Dorsal branch supplies dorsal skin of 1.5 fingers",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Deep ulnar branch spares adductor pollicis",
+     0,
+     "It supplies it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ulnar",
+   "y": 1,
+   "s": "Concerning ulnar in the arm (Anki deck):",
+   "o": [
+    [
+     "It is the most posterior medial structure in the anterior arm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs in front of the medial cutaneous nerve of the forearm",
+     0,
+     "Behind it. (Anki)"
+    ],
+    [
+     "Palmar cutaneous branch pierces fascia above the retinaculum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Deep ulnar supplies 4 dorsal and 3 palmar interossei",
+     0,
+     "4 palmar and 3 dorsal per this card. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior cord",
+   "y": 1,
+   "s": "Concerning subscapular nerves (Anki deck):",
+   "o": [
+    [
+     "Lower subscapular also supplies teres major",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Upper subscapular enters teres major",
+     0,
+     "Upper part of subscapularis. (Anki)"
+    ],
+    [
+     "Thoracodorsal is C6, 7, 8",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thoracodorsal enters the superficial surface of latissimus",
+     0,
+     "Deep surface. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axilla",
+   "y": 1,
+   "s": "Concerning axilla (Anki deck):",
+   "o": [
+    [
+     "Axilla communicates with the posterior triangle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Apex is bounded by clavicle, scapula and inner border of rib 1",
+     0,
+     "Outer border. (Anki)"
+    ],
+    [
+     "Axillary fascia is supported by the suspensory ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial wall is lower serratus anterior",
+     0,
+     "Upper part of serratus anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Radial",
+   "y": 1,
+   "s": "Concerning arm branches (Anki deck):",
+   "o": [
+    [
+     "Posterior cutaneous of arm arises before triceps",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower lateral cutaneous arises after piercing the septum",
+     0,
+     "Just before. (Anki)"
+    ],
+    [
+     "Posterior cutaneous of forearm reaches the wrist",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Radial supplies the medial part of brachialis",
+     0,
+     "Lateral part. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Radial",
+   "y": 1,
+   "s": "Concerning posterior interosseous (Anki deck):",
+   "o": [
+    [
+     "PIN supplies ECRB, supinator and EI",
+     1,
+     "(Anki)"
+    ],
+    [
+     "PIN arises before the branch to ECRL",
+     0,
+     "After it. (Anki)"
+    ],
+    [
+     "PIN passes between the two supinator layers",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Radial nerve gives long head branch in the forearm",
+     0,
+     "On the posterior axillary wall on LD tendon. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axillary",
+   "y": 1,
+   "s": "Concerning axillary nerve (Anki deck):",
+   "o": [
+    [
+     "It lies above its vessels on the humeral neck",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior branch supplies anterior deltoid",
+     0,
+     "Anterior branch winds round to supply deltoid. (Anki)"
+    ],
+    [
+     "Upper lateral cutaneous arises from the posterior branch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior branch lies between teres major and lateral triceps head",
+     0,
+     "Teres minor and lateral head. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Forearm",
+   "y": 1,
+   "s": "Concerning interosseous nerves (Anki deck):",
+   "o": [
+    [
+     "AIN runs on the membrane between FDP and FPL",
+     1,
+     "(Anki)"
+    ],
+    [
+     "AIN supplies all of FDP",
+     0,
+     "Part; also FPL and PQ. (Anki)"
+    ],
+    [
+     "Superficial radial sensory loss is a coin-sized area",
+     1,
+     "Over first dorsal interosseous. (Anki)"
+    ],
+    [
+     "Flexor retinaculum attaches to scaphoid tubercle and trapezium ridge",
+     1,
+     "Ulnar side pisiform and hamate hook. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }
