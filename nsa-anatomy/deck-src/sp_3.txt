@@ -1,0 +1,150 @@
+## sp
+# Typical vertebra | Concerning parts (Anki deck): | 1
+T | Articular processes lie at the lamina–pedicle junction | (Anki)
+F | The pedicle is taller than the body | Shorter, allowing the nerve through the foramen. (Anki)
+T | The vertebral canal is the series of foramina in line | (Anki)
+F | The neurocentral junction lies behind the costal facets | Anterior to them, so facets lie on the neural arch. (Anki)
+
+# Costal elements | Concerning costal elements (Anki deck): | 1
+T | Cervical costal elements are the anterior and posterior tubercles with lamella | (Anki)
+F | Cervical ribs usually arise from C6 | C7, bony or fibrous band. (Anki)
+T | Cervical ribs are associated with a pre-fixed plexus | (Anki)
+F | The pelvis morphologically articulates with transverse processes | With ribs (costal elements). (Anki)
+
+# Disc | Concerning disc structure (Anki deck): | 1
+T | The disc is a secondary cartilaginous joint | (Anki)
+F | Nucleus pulposus is 50% of the disc | 15%. (Anki)
+T | Nucleus water falls from 90% at birth to ~70% | (Anki)
+F | The adult nucleus lies anteriorly | Posteriorly. (Anki)
+
+# Disc | Concerning herniation (Anki deck): | 1
+T | Herniation is usually posterolateral | (Anki)
+F | L5 root at the L5 disc lies too low to escape | It has already left hugging the L5 pedicle. (Anki)
+T | Apical ligament is a notochord remnant | (Anki)
+F | Uncovertebral clefts occur C1–C3 | C3–T1. (Anki)
+
+# Ligaments | Concerning ALL and canal (Anki deck): | 1
+T | ALL is firmly united to vertebral bodies, less to discs | (Anki)
+F | The vertebral canal enlarges downwards | It becomes progressively smaller. (Anki)
+T | Pedicles form upper and lower foramen boundaries | (Anki)
+F | Lumbar spine allows free rotation | No rotation. (Anki)
+
+# Movements | Concerning lateral flexion (Anki deck): | 1
+T | On lateral flexion the concave side arch slides down | (Anki)
+F | T12–L1 facets are thoracic in type | Lumbar in type. (Anki)
+T | Atlas inferior facets are round and flat | (Anki)
+F | Atlas facets align with the other cervical facets | With the uncovertebral joints. (Anki)
+
+# Axis | Concerning the axis (Anki deck): | 1
+T | Tectorial membrane attaches below the cruciate longitudinal band on the dens back | (Anki)
+F | Axis inferior facets face posterosuperiorly | Anteroinferiorly. (Anki)
+T | Semispinalis cervicis inserts into the axis spine | (Anki)
+F | Axis lamina is thin | Thick, rounded. (Anki)
+
+# Atlanto-axial | Concerning joints (Anki deck): | 1
+T | Lateral atlantoaxial surfaces are circular and flat | (Anki)
+F | Posterior atlanto-occipital membrane is complete laterally | Deficient for vertebral artery and C1. (Anki)
+T | Anterior membrane closes the gap between the two joints | (Anki)
+F | Tectorial membrane is continuous with the ALL | With the PLL. (Anki)
+
+# Vertebral veins | Concerning venous drainage (Anki deck): | 1
+T | Vertebral veins connect with the left renal vein in the abdomen | (Anki)
+F | Basivertebral veins drain to the external plexus | Internal plexus. (Anki)
+T | The plexus is a route for breast and thyroid cancer | (Anki)
+F | Vertebral veins exist inside the skull | Only in the neck. (Anki)
+
+# Back muscles | Concerning deep layer (Anki deck): | 1
+T | Rotatores run from TP base to SP root above in the thoracic spine | (Anki)
+F | Multifidus spans 5–6 segments | 2–3 levels, sacrum to C2. (Anki)
+T | Semispinalis thoracis spans 6+ levels | (Anki)
+F | Semispinalis capitis arises from C1–2 | C3–7 and T1–6. (Anki)
+
+# Back muscles | Concerning erector spinae (Anki deck): | 1
+T | Iliocostalis lies lateral, longissimus medial | (Anki)
+F | Spinalis is large and distinct | Small and indefinite. (Anki)
+T | Semispinalis capitis lies beneath splenius and trapezius | (Anki)
+F | Interspinales join TPs | Adjacent spinous processes. (Anki)
+
+# Suboccipital | Concerning suboccipital muscles (Anki deck): | 1
+T | Rectus major inserts below the lateral inferior nuchal line | (Anki)
+F | Rectus minor arises from the axis spine | Occipital fossa near midline, to atlas arch. (Anki)
+T | C1 posterior ramus supplies no skin | (Anki)
+F | C1 anterior ramus winds medial to the atlanto-occipital joint | Lateral side. (Anki)
+
+# Vertebral artery | Concerning loops (Anki deck): | 1
+T | Between axis and atlas it loops laterally for rotation slack | (Anki)
+F | After the atlas foramen it passes in front of the joint | Medially behind the joint. (Anki)
+T | It gives a spinal branch to each foramen | (Anki)
+F | Vertebral veins run in the skull | Neck only; one exits C7. (Anki)
+
+# Occipital artery | Concerning course (Anki deck): | 1
+T | It passes deep to digastric and longissimus capitis | (Anki)
+F | It runs along the lambdoid suture | Occipitomastoid suture. (Anki)
+T | It crosses the IJV superficially | (Anki)
+F | Its descending branches anastomose with ascending pharyngeal | With transverse cervical. (Anki)
+
+# Thoracic vertebra | Concerning spines and facets (Anki deck): | 1
+T | Spines slope most at T7 | (Anki)
+F | Superior thoracic facets face anteromedially | Posterolaterally. (Anki)
+T | Posterior body is open for basivertebral veins | (Anki)
+F | Endplate centres are compact bone | Cancellous. (Anki)
+
+# Thoracic vertebra | Concerning notches (Anki deck): | 1
+T | The inferior notch is deep | (Anki)
+F | The superior vertebral notch is deep | Slight. (Anki)
+T | Midline veins may pass between ligamenta flava | (Anki)
+F | Lower thoracic TP facets are concave | Upper 6 concave, lower flat. (Anki)
+
+# Lumbar | Concerning lumbar body (Anki deck): | 1
+T | Lumbar lordosis comes from wedge-shaped discs | (Anki)
+F | Lumbar canal is circular | Triangular. (Anki)
+T | L1–4 TP anterior ridge holds psoas fascia | (Anki)
+F | Erector spinae attaches to TP fronts | Posterior surfaces. (Anki)
+
+# L5 | Concerning L5 (Anki deck): | 1
+T | Lumbar fascia anterior and middle layers attach to L5 TP and iliolumbar ligament | (Anki)
+F | L5 TP joins at pedicle–lamina junction | Uniquely joins the body. (Anki)
+T | 'True' lumbar TP is the elevation grooved by medial branch | (Anki)
+F | Lumbar TPs are true transverse processes | Costal elements. (Anki)
+
+# Sacrum | Concerning pelvic surface (Anki deck): | 1
+T | Four ridges mark the fused discs | (Anki)
+F | Foramina medial borders are costal | Vertebral; rest costal. (Anki)
+T | Piriformis arises between the anterior foramina | (Anki)
+F | Median sacral artery lies laterally | In the midline. (Anki)
+
+# Sacrum | Concerning dorsal surface (Anki deck): | 1
+T | Erector spinae fills the groove between median and lateral crests | (Anki)
+F | Sacrotuberous arises above the auricular surface | Below it. (Anki)
+T | Sacral cornua make synovial joints with coccygeal cornua | (Anki)
+F | Ala gives attachment to dorsal sacroiliac ligament laterally | Ventral sacroiliac. (Anki)
+
+# Sacral canal | Concerning sacral canal (Anki deck): | 1
+T | It is triangular in section | (Anki)
+F | Sacral DRGs lie outside the foramina | Just inside, between pedicles. (Anki)
+T | Coccyx has four pieces | (Anki)
+F | Lateral sacrococcygeal ligament joins coccyx body to S5 | TPs of Co1 to sacral inferolateral angle. (Anki)
+
+# Cervical vertebra | Concerning typical cervical (Anki deck): | 1
+T | Body is no larger than the foramen | (Anki)
+F | Lamina grooves for flava are at front of upper border | Back of upper, front of lower. (Anki)
+T | Scalenus pleuralis attaches to C7 anterior tubercle | (Anki)
+F | C7 spine is bifid | Rounded tubercle. (Anki)
+
+# Atlas | Concerning atlas (Anki deck): | 1
+T | Transverse ligament tubercle lies in the kidney's hilum | (Anki)
+F | Obliquus capitis attaches to atlas anterior TP | Posterior TP. (Anki)
+T | Posterior arch is grooved by vertebral artery | (Anki)
+F | Anterior arch is morphologically a centrum | Ossified hypochordal bow. (Anki)
+
+# Development | Concerning ossification (Anki deck): | 1
+T | Vertebrae derive from sclerotome | (Anki)
+F | Centrum centre is single | Double, rapidly fusing. (Anki)
+T | Cervical and lumbar costal elements have no separate centre | (Anki)
+F | Atlas centres unite at age 2 | At 4. (Anki)
+
+# Development | Concerning atlas and axis (Anki deck): | 1
+T | Atlas ossifies at 7 weeks from lateral masses | (Anki)
+F | Axis body lower part appears at 7 weeks | 5th month. (Anki)
+T | Facet joints get supply from two levels | (Anki)
+T | Atlas epiphyseal junction may permanently divide upper facet | (Anki)

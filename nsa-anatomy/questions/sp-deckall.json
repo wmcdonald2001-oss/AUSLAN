@@ -1074,6 +1074,731 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Typical vertebra",
+   "y": 1,
+   "s": "Concerning parts (Anki deck):",
+   "o": [
+    [
+     "Articular processes lie at the lamina–pedicle junction",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pedicle is taller than the body",
+     0,
+     "Shorter, allowing the nerve through the foramen. (Anki)"
+    ],
+    [
+     "The vertebral canal is the series of foramina in line",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The neurocentral junction lies behind the costal facets",
+     0,
+     "Anterior to them, so facets lie on the neural arch. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Costal elements",
+   "y": 1,
+   "s": "Concerning costal elements (Anki deck):",
+   "o": [
+    [
+     "Cervical costal elements are the anterior and posterior tubercles with lamella",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cervical ribs usually arise from C6",
+     0,
+     "C7, bony or fibrous band. (Anki)"
+    ],
+    [
+     "Cervical ribs are associated with a pre-fixed plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The pelvis morphologically articulates with transverse processes",
+     0,
+     "With ribs (costal elements). (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Disc",
+   "y": 1,
+   "s": "Concerning disc structure (Anki deck):",
+   "o": [
+    [
+     "The disc is a secondary cartilaginous joint",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nucleus pulposus is 50% of the disc",
+     0,
+     "15%. (Anki)"
+    ],
+    [
+     "Nucleus water falls from 90% at birth to ~70%",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The adult nucleus lies anteriorly",
+     0,
+     "Posteriorly. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Disc",
+   "y": 1,
+   "s": "Concerning herniation (Anki deck):",
+   "o": [
+    [
+     "Herniation is usually posterolateral",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5 root at the L5 disc lies too low to escape",
+     0,
+     "It has already left hugging the L5 pedicle. (Anki)"
+    ],
+    [
+     "Apical ligament is a notochord remnant",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Uncovertebral clefts occur C1–C3",
+     0,
+     "C3–T1. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ligaments",
+   "y": 1,
+   "s": "Concerning ALL and canal (Anki deck):",
+   "o": [
+    [
+     "ALL is firmly united to vertebral bodies, less to discs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The vertebral canal enlarges downwards",
+     0,
+     "It becomes progressively smaller. (Anki)"
+    ],
+    [
+     "Pedicles form upper and lower foramen boundaries",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar spine allows free rotation",
+     0,
+     "No rotation. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Movements",
+   "y": 1,
+   "s": "Concerning lateral flexion (Anki deck):",
+   "o": [
+    [
+     "On lateral flexion the concave side arch slides down",
+     1,
+     "(Anki)"
+    ],
+    [
+     "T12–L1 facets are thoracic in type",
+     0,
+     "Lumbar in type. (Anki)"
+    ],
+    [
+     "Atlas inferior facets are round and flat",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Atlas facets align with the other cervical facets",
+     0,
+     "With the uncovertebral joints. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Axis",
+   "y": 1,
+   "s": "Concerning the axis (Anki deck):",
+   "o": [
+    [
+     "Tectorial membrane attaches below the cruciate longitudinal band on the dens back",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Axis inferior facets face posterosuperiorly",
+     0,
+     "Anteroinferiorly. (Anki)"
+    ],
+    [
+     "Semispinalis cervicis inserts into the axis spine",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Axis lamina is thin",
+     0,
+     "Thick, rounded. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Atlanto-axial",
+   "y": 1,
+   "s": "Concerning joints (Anki deck):",
+   "o": [
+    [
+     "Lateral atlantoaxial surfaces are circular and flat",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Posterior atlanto-occipital membrane is complete laterally",
+     0,
+     "Deficient for vertebral artery and C1. (Anki)"
+    ],
+    [
+     "Anterior membrane closes the gap between the two joints",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tectorial membrane is continuous with the ALL",
+     0,
+     "With the PLL. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral veins",
+   "y": 1,
+   "s": "Concerning venous drainage (Anki deck):",
+   "o": [
+    [
+     "Vertebral veins connect with the left renal vein in the abdomen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Basivertebral veins drain to the external plexus",
+     0,
+     "Internal plexus. (Anki)"
+    ],
+    [
+     "The plexus is a route for breast and thyroid cancer",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vertebral veins exist inside the skull",
+     0,
+     "Only in the neck. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Back muscles",
+   "y": 1,
+   "s": "Concerning deep layer (Anki deck):",
+   "o": [
+    [
+     "Rotatores run from TP base to SP root above in the thoracic spine",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Multifidus spans 5–6 segments",
+     0,
+     "2–3 levels, sacrum to C2. (Anki)"
+    ],
+    [
+     "Semispinalis thoracis spans 6+ levels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Semispinalis capitis arises from C1–2",
+     0,
+     "C3–7 and T1–6. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Back muscles",
+   "y": 1,
+   "s": "Concerning erector spinae (Anki deck):",
+   "o": [
+    [
+     "Iliocostalis lies lateral, longissimus medial",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinalis is large and distinct",
+     0,
+     "Small and indefinite. (Anki)"
+    ],
+    [
+     "Semispinalis capitis lies beneath splenius and trapezius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Interspinales join TPs",
+     0,
+     "Adjacent spinous processes. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Suboccipital",
+   "y": 1,
+   "s": "Concerning suboccipital muscles (Anki deck):",
+   "o": [
+    [
+     "Rectus major inserts below the lateral inferior nuchal line",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus minor arises from the axis spine",
+     0,
+     "Occipital fossa near midline, to atlas arch. (Anki)"
+    ],
+    [
+     "C1 posterior ramus supplies no skin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C1 anterior ramus winds medial to the atlanto-occipital joint",
+     0,
+     "Lateral side. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral artery",
+   "y": 1,
+   "s": "Concerning loops (Anki deck):",
+   "o": [
+    [
+     "Between axis and atlas it loops laterally for rotation slack",
+     1,
+     "(Anki)"
+    ],
+    [
+     "After the atlas foramen it passes in front of the joint",
+     0,
+     "Medially behind the joint. (Anki)"
+    ],
+    [
+     "It gives a spinal branch to each foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vertebral veins run in the skull",
+     0,
+     "Neck only; one exits C7. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Occipital artery",
+   "y": 1,
+   "s": "Concerning course (Anki deck):",
+   "o": [
+    [
+     "It passes deep to digastric and longissimus capitis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "It runs along the lambdoid suture",
+     0,
+     "Occipitomastoid suture. (Anki)"
+    ],
+    [
+     "It crosses the IJV superficially",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Its descending branches anastomose with ascending pharyngeal",
+     0,
+     "With transverse cervical. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic vertebra",
+   "y": 1,
+   "s": "Concerning spines and facets (Anki deck):",
+   "o": [
+    [
+     "Spines slope most at T7",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior thoracic facets face anteromedially",
+     0,
+     "Posterolaterally. (Anki)"
+    ],
+    [
+     "Posterior body is open for basivertebral veins",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Endplate centres are compact bone",
+     0,
+     "Cancellous. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Thoracic vertebra",
+   "y": 1,
+   "s": "Concerning notches (Anki deck):",
+   "o": [
+    [
+     "The inferior notch is deep",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The superior vertebral notch is deep",
+     0,
+     "Slight. (Anki)"
+    ],
+    [
+     "Midline veins may pass between ligamenta flava",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower thoracic TP facets are concave",
+     0,
+     "Upper 6 concave, lower flat. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lumbar",
+   "y": 1,
+   "s": "Concerning lumbar body (Anki deck):",
+   "o": [
+    [
+     "Lumbar lordosis comes from wedge-shaped discs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar canal is circular",
+     0,
+     "Triangular. (Anki)"
+    ],
+    [
+     "L1–4 TP anterior ridge holds psoas fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Erector spinae attaches to TP fronts",
+     0,
+     "Posterior surfaces. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "L5",
+   "y": 1,
+   "s": "Concerning L5 (Anki deck):",
+   "o": [
+    [
+     "Lumbar fascia anterior and middle layers attach to L5 TP and iliolumbar ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "L5 TP joins at pedicle–lamina junction",
+     0,
+     "Uniquely joins the body. (Anki)"
+    ],
+    [
+     "'True' lumbar TP is the elevation grooved by medial branch",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lumbar TPs are true transverse processes",
+     0,
+     "Costal elements. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning pelvic surface (Anki deck):",
+   "o": [
+    [
+     "Four ridges mark the fused discs",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Foramina medial borders are costal",
+     0,
+     "Vertebral; rest costal. (Anki)"
+    ],
+    [
+     "Piriformis arises between the anterior foramina",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Median sacral artery lies laterally",
+     0,
+     "In the midline. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacrum",
+   "y": 1,
+   "s": "Concerning dorsal surface (Anki deck):",
+   "o": [
+    [
+     "Erector spinae fills the groove between median and lateral crests",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacrotuberous arises above the auricular surface",
+     0,
+     "Below it. (Anki)"
+    ],
+    [
+     "Sacral cornua make synovial joints with coccygeal cornua",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ala gives attachment to dorsal sacroiliac ligament laterally",
+     0,
+     "Ventral sacroiliac. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sacral canal",
+   "y": 1,
+   "s": "Concerning sacral canal (Anki deck):",
+   "o": [
+    [
+     "It is triangular in section",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sacral DRGs lie outside the foramina",
+     0,
+     "Just inside, between pedicles. (Anki)"
+    ],
+    [
+     "Coccyx has four pieces",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral sacrococcygeal ligament joins coccyx body to S5",
+     0,
+     "TPs of Co1 to sacral inferolateral angle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical vertebra",
+   "y": 1,
+   "s": "Concerning typical cervical (Anki deck):",
+   "o": [
+    [
+     "Body is no larger than the foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lamina grooves for flava are at front of upper border",
+     0,
+     "Back of upper, front of lower. (Anki)"
+    ],
+    [
+     "Scalenus pleuralis attaches to C7 anterior tubercle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "C7 spine is bifid",
+     0,
+     "Rounded tubercle. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Atlas",
+   "y": 1,
+   "s": "Concerning atlas (Anki deck):",
+   "o": [
+    [
+     "Transverse ligament tubercle lies in the kidney's hilum",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Obliquus capitis attaches to atlas anterior TP",
+     0,
+     "Posterior TP. (Anki)"
+    ],
+    [
+     "Posterior arch is grooved by vertebral artery",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior arch is morphologically a centrum",
+     0,
+     "Ossified hypochordal bow. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning ossification (Anki deck):",
+   "o": [
+    [
+     "Vertebrae derive from sclerotome",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Centrum centre is single",
+     0,
+     "Double, rapidly fusing. (Anki)"
+    ],
+    [
+     "Cervical and lumbar costal elements have no separate centre",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Atlas centres unite at age 2",
+     0,
+     "At 4. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning atlas and axis (Anki deck):",
+   "o": [
+    [
+     "Atlas ossifies at 7 weeks from lateral masses",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Axis body lower part appears at 7 weeks",
+     0,
+     "5th month. (Anki)"
+    ],
+    [
+     "Facet joints get supply from two levels",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Atlas epiphyseal junction may permanently divide upper facet",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }
