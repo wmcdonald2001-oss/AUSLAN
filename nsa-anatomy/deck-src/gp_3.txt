@@ -135,7 +135,7 @@ F | Lateral plate mesoderm becomes somites | Paraxial does; lateral plate unsegm
 T | Lingula is a Meckel's remnant | (Anki)
 F | The mandible forms from Meckel's | Membrane bone. (Anki)
 T | Chorda tympani is pretrematic | (Anki)
-F | Stapedial artery is fourth arch | First (second arch dorsal). (Anki)
+F | The first arch artery's only adult remnant is the stapedial | That is the second arch; first gives maxillary. (Anki)
 
 # Pouches | Concerning pouches (Anki deck): | 1
 T | First pouch is the only one with ectoderm–endoderm apposed | (Anki)

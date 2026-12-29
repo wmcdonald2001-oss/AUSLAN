@@ -1,0 +1,210 @@
+## sk
+# Sutures | Concerning sutures and Wormian bones (Anki deck): | 1
+T | Sagittal suture is straight for 3 cm behind bregma | Closure line of anterior fontanelle. (Anki)
+F | Wormian bones are commonest along the coronal suture | Along the lambdoid suture. (Anki)
+T | The interparietal bone reflects failed fusion of occipital parts | (Anki)
+F | The interparietal bone lies at the occipital base | At the apex of the squamous occipital. (Anki)
+
+# Temporal bone | Concerning tympanic plate (Anki deck): | 1
+T | The tympanic plate is scroll-like with a sharp lower border | (Anki)
+F | The suprameatal triangle lies in front of the EAM | Behind/above, bounded by tangents. (Anki)
+T | Tegmen tympani projects in the squamotympanic fissure | Splitting it into petrosquamous and petrotympanic. (Anki)
+F | The line in front of the articular tubercle marks the disc attachment | TMJ capsule. (Anki)
+
+# Pterygoid | Concerning pterygoid plates (Anki deck): | 1
+T | Vomerovaginal canal lies between vomer and vaginal process | (Anki)
+F | The palatovaginal canal transmits the greater palatine nerve | Pharyngeal nerve of pterygopalatine ganglion. (Anki)
+T | Lateral plate extends into the infratemporal fossa | (Anki)
+F | The pterygoid notch is filled by the lateral plate | By pyramidal process of palatine. (Anki)
+
+# ACF | Concerning anterior fossa (Anki deck): | 1
+T | Jugum joins the two lesser wings | (Anki)
+F | ACF posterior boundary is the greater wing | Lesser wing sharp concavity. (Anki)
+T | Anterior clinoid tip anchors the tentorial free edge | (Anki)
+F | Basisphenoid articulates with frontal at a synchondrosis | With basiocciput (spheno-occipital). (Anki)
+
+# Ethmoid | Concerning ethmoid (Anki deck): | 1
+T | Infundibulum opens as the frontonasal duct | (Anki)
+F | Superior concha is the larger | Middle concha larger. (Anki)
+T | Sphenoidal concha completes the labyrinth posteriorly | With palatine orbital process. (Anki)
+F | Occipital squamous fuses with condylar parts at birth | At 2 years. (Anki)
+
+# Carotid sheath | Concerning upper carotid sheath (Anki deck): | 1
+T | IX curves forward between ICA and ECA | (Anki)
+F | Sympathetic trunk lies in front of the sheath | Behind, on prevertebral fascia. (Anki)
+T | Parotid lies lateral at the upper part | (Anki)
+F | Inferior vagal ganglion lies below the sheath | Within its upper part. (Anki)
+
+# Infratemporal | Concerning fossa and pterygoids (Anki deck): | 1
+T | The fossa lies between pharynx sidewall and ramus | (Anki)
+F | Medial pterygoid deep head arises from medial plate lateral surface | From medial surface of lateral plate. (Anki)
+T | Medial pterygoid closes and protrudes | (Anki)
+T | Lateral pterygoid's two heads form a tendon that opens the mouth | Draws condyle and disc forward. (Anki)
+
+# Maxillary artery | Concerning parts (Anki deck): | 1
+T | First and third part branches enter bony foramina | Second part none do. (Anki)
+F | Accessory meningeal enters foramen spinosum | Foramen ovale; supplies MCF floor and Meckel's. (Anki)
+T | Deep auricular passes deep to the membrane | (Anki)
+F | Anterior tympanic enters via stylomastoid | Petrotympanic fissure. (Anki)
+
+# Pterygoid plexus | Concerning veins (Anki deck): | 1
+T | It acts as a peripheral heart | (Anki)
+F | Maxillary veins lie superficial to the ramus | Deep to neck of mandible. (Anki)
+T | Sphenomandibular ligament derives from Meckel's perichondrium | (Anki)
+F | Mylohyoid groove is made by the nerve | By its vessels. (Anki)
+
+# V3 | Concerning anterior division (Anki deck): | 1
+T | Deep temporal nerves are two or three | (Anki)
+F | Masseteric nerve goes through the pterygoid notch | Mandibular notch. (Anki)
+T | Buccal nerve runs in a fascial tunnel on temporalis | (Anki)
+F | Buccal nerve is purely motor | Sensory; pierces buccinator. (Anki)
+
+# Auriculotemporal | Concerning auriculotemporal (Anki deck): | 1
+T | It ascends behind superficial temporal vessels | (Anki)
+F | It supplies the inner tympanic membrane | Outer surface, tragus, upper pinna. (Anki)
+T | It carries otic postganglionic fibres to parotid | (Anki)
+F | Otic ganglion relays VII fibres | IX lesser petrosal. (Anki)
+
+# Styloid | Concerning styloid structures (Anki deck): | 1
+T | Styloid derives from the second arch | (Anki)
+F | Stylopharyngeus arises lowest | Highest, deepest. (Anki)
+T | Styloglossus arises from front, low down | (Anki)
+F | Stylomandibular ligament is a capsular thickening | Parotid fascia deep lamina. (Anki)
+
+# IX | Concerning IX branches (Anki deck): | 1
+T | Superior ganglion is a detached part of inferior | (Anki)
+F | Stylopharyngeus nerve cells lie in NTS | Nucleus ambiguus. (Anki)
+T | Tonsillar branch anastomoses with lesser palatine | (Anki)
+F | Pharyngeal branches spare taste | General sensation and taste. (Anki)
+
+# X | Concerning X branches (Anki deck): | 1
+T | Meningeal branch arises from superior ganglion | (Anki)
+F | Auricular branch supplies the anterosuperior drum | Posteroinferior quadrant. (Anki)
+T | Pharyngeal branch slopes across ICA below IX | (Anki)
+F | External laryngeal runs with inferior thyroid | Superior thyroid vessels. (Anki)
+
+# XII | Concerning XII (Anki deck): | 1
+T | It derives from suboccipital myotomes | (Anki)
+F | It runs on the upper border of hyoglossus | Lower border, above greater horn. (Anki)
+T | All non-lingual XII branches are C1 | (Anki)
+F | XII emerges between ECA and IJV | ICA and IJV. (Anki)
+
+# Pia | Concerning pia (Anki deck): | 1
+T | Pia is to brain as periosteum to bone | (Anki)
+F | Pia is hard to strip | Fairly easily stripped. (Anki)
+T | Arteries lie loose in pial sheaths | (Anki)
+F | Pia ends at nerve roots | Fuses with epineurium. (Anki)
+
+# Arachnoid | Concerning arachnoid (Anki deck): | 1
+T | Arachnoid is impermeable | (Anki)
+F | Dura–arachnoid behave like pleura with a free space | Not separable; only fluid film. (Anki)
+T | Spinal subarachnoid ends at S2 | (Anki)
+F | Granulations form in childhood | Aggregate with age. (Anki)
+
+# Cisterns | Concerning cisterns (Anki deck): | 1
+T | Pontine cistern lies between clivus and pons | (Anki)
+F | Magna receives CSF from Luschka | Magendie; Luschka pontine. (Anki)
+T | Interpeduncular cistern is roofed by mamillary bodies | (Anki)
+F | Chiasmatic cistern contains basilar terminals | ACommA and optic nerves. (Anki)
+
+# Dura | Concerning outer layer (Anki deck): | 1
+T | Outer layer is ordinary periosteum | (Anki)
+F | Outer layer continues into spinal dura | It doesn't. (Anki)
+T | Vault dura strips easily | (Anki)
+F | Base dura strips easily | With difficulty. (Anki)
+
+# Tentorium | Concerning tentorium (Anki deck): | 1
+T | Its free edge reaches the anterior clinoid | (Anki)
+F | Straight sinus slopes less than 45° | More steeply. (Anki)
+T | Its layers enclose superior petrosal and transverse sinuses | (Anki)
+F | Tentorium is outer dura | Inner layer. (Anki)
+
+# Falx | Concerning falx (Anki deck): | 1
+T | Falx attaches to crista galli | (Anki)
+F | Falx cerebelli holds the straight sinus | Occipital sinus. (Anki)
+T | Its free border lies just above corpus callosum | (Anki)
+F | Diaphragma sellae is imperforate | Perforated for stalk. (Anki)
+
+# MMA | Concerning middle meningeal (Anki deck): | 1
+T | Anterior branch lies in a bony tunnel at pterion | (Anki)
+F | Anterior branch bleed compresses auditory area | Motor area. (Anki)
+T | Posterior branch bleed may cause contralateral deafness | (Anki)
+F | Inner dural layer is richly vascular | Outer layer is. (Anki)
+
+# Dural nerves | Concerning supply (Anki deck): | 1
+T | Supratentorial dura is mainly V1 | (Anki)
+F | Tentorial nerves arise from V3 | V1 in cavernous sinus. (Anki)
+T | ACF gets twigs from anterior ethmoidal | (Anki)
+F | Inferior tentorium is V2 | Upper cervical. (Anki)
+
+# Venous sinuses | Concerning flow (Anki deck): | 1
+T | Superior cerebral veins enter obliquely against flow | (Anki)
+F | SSS drains the frontal pole | It does not. (Anki)
+T | Inferior sagittal and straight sinuses lie in inner layer folds | (Anki)
+F | Straight sinus usually turns right | Generally left. (Anki)
+
+# Transverse/sigmoid | Concerning sinuses (Anki deck): | 1
+T | Transverse sinus surface mark runs EOP to mastoid top | (Anki)
+F | Sigmoid receives no mastoid veins | It does; abscess risk. (Anki)
+T | Mastoid emissary joins the sigmoid | (Anki)
+F | Occipital sinuses never fuse | Often fused. (Anki)
+
+# Cavernous | Concerning walls (Anki deck): | 1
+T | Its floor is endosteum on greater wing | (Anki)
+F | Blood leaves through the anterior wall | Posterior wall. (Anki)
+T | It is spindle-shaped laterally | (Anki)
+F | Its lateral relation is the frontal lobe | Temporal lobe. (Anki)
+
+# Cavernous | Concerning contents (Anki deck): | 1
+T | VI lies lateral to the ICA | (Anki)
+F | IV enters the roof in front of III | Behind III. (Anki)
+T | III crosses V1 branches medially | (Anki)
+F | Lacrimal and frontal pass medial in SOF | Lateral part. (Anki)
+
+# Sinuses | Concerning connections (Anki deck): | 1
+T | Sphenoparietal runs under the lesser wing | (Anki)
+F | Petrosphenoid ligament runs to anterior clinoid | Petrous apex to dorsum. (Anki)
+T | Inferior petrosal enters anterior jugular compartment | (Anki)
+F | Danger area includes the chin | Upper lip, nose, medial cheek. (Anki)
+
+# Haemorrhage | Concerning haematomas (Anki deck): | 1
+T | EDH may compress PCA causing occipital ischaemia | (Anki)
+F | SDH blood is arterial | Venous; slower. (Anki)
+T | ACF contains anterior ethmoidal nerves | (Anki)
+F | Foramen caecum vein is patent in 30% | 1%. (Anki)
+
+# Pituitary | Concerning gland (Anki deck): | 1
+T | Pars distalis is 75% of the gland | (Anki)
+F | Acidophils secrete ACTH | GH and prolactin. (Anki)
+T | Pars intermedia probably secretes MSH | (Anki)
+F | Pars nervosa has 1000 fibres | ~100000. (Anki)
+
+# Pituitary | Concerning relations (Anki deck): | 1
+T | Tumour presses lower anterior chiasma | (Anki)
+F | Hormones travel 3 cm/day | 3 mm/day. (Anki)
+T | Pituicytes resemble astrocytes | (Anki)
+F | Posterior hormones lack carrier | Neurophysin. (Anki)
+
+# ICA | Concerning ICA in MCF (Anki deck): | 1
+T | ACommA lies in the chiasmatic cistern | (Anki)
+F | Optic nerve slopes medially to the canal | Laterally. (Anki)
+T | E-W fibres lie on outer III | (Anki)
+F | Diabetic III palsy usually dilates the pupil | Infarction spares peripheral fibres. (Anki)
+
+# Trigeminal | Concerning ganglion (Anki deck): | 1
+T | Posterior half lies in Meckel's cave | (Anki)
+F | Accessory meningeal doesn't supply it | Appreciable supply. (Anki)
+T | Extradural approach may cause facial palsy | Traction on greater petrosal. (Anki)
+F | Mandibular fibres lie inferior at the pons | Superior; ophthalmic inferior. (Anki)
+
+# IAM | Concerning meatus (Anki deck): | 1
+T | VI paralysis is an early sign of raised ICP | (Anki)
+F | VII pierces the lower anterior fundus | Upper anterior. (Anki)
+T | Subarcuate fossa lodges flocculus in neonates | (Anki)
+F | Cochlear aqueduct drains perilymph into the sinus | Subarachnoid space. (Anki)
+
+# Jugular foramen | Concerning compartments (Anki deck): | 1
+T | XI lies lateral to X in central compartment | (Anki)
+F | IX shares posterior compartment with sigmoid | Anterior with inferior petrosal. (Anki)
+T | IX, X, XI cross behind jugular tubercle | (Anki)
+T | Spinal XI enters via foramen magnum | (Anki)

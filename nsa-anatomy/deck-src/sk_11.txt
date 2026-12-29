@@ -1,0 +1,144 @@
+## sk
+# Vertebral artery | Concerning intracranial course (Anki deck): | 1
+T | PICA is perhaps the most tortuous artery in the body | (Anki)
+F | PICA coils run between the III and IV rootlets | Between XII, XI and X rootlets. (Anki)
+T | Basilar artery doesn't make the pontine groove | It usually curves to one side. (Anki)
+F | Labyrinthine arises only from PICA | AICA or basilar. (Anki)
+
+# Vertebral artery | Concerning spinal branches (Anki deck): | 1
+T | Posterior spinal arteries arise before the anterior spinal | Two small posterior spinal after piercing dura. (Anki)
+F | Spinal arteries pass up through foramen magnum | Downwards. (Anki)
+T | Basilar ends at upper pontine border | (Anki)
+F | PICA supplies only the cerebellum | Cerebellum and medulla. (Anki)
+
+# Vault | Concerning superior view (Anki deck): | 1
+T | The vault is asymmetrical | Reflected in the cerebrum. (Anki)
+F | Lambda is where coronal meets sagittal | Sagittal meets lambdoid; bregma for coronal. (Anki)
+T | An emissary vein passes through the parietal foramen | (Anki)
+F | EOP lies 2 cm below lambda | About 6 cm. (Anki)
+
+# Lateral view | Concerning pterion and asterion (Anki deck): | 1
+T | Pterion is an H-shaped area | (Anki)
+F | Asterion is where frontal meets sphenoid | Parietal, occipital and mastoid meet. (Anki)
+T | Mastoid emissary perforates occipitomastoid suture | (Anki)
+F | Mastoid lateral surface is from petrous bone | Downgrowth of squamous. (Anki)
+
+# Temporal lines | Concerning temporal fossa (Anki deck): | 1
+T | Temporalis fascia attaches to the superior line | (Anki)
+F | Infratemporal crest marks the top of the fossa | Lower limit of greater wing temporal surface. (Anki)
+T | Temporalis slides freely deep to the arch | (Anki)
+F | Facial zygomatic branch injury endangers hearing | Vision (cannot close eye). (Anki)
+
+# Zygomatic arch | Concerning arch (Anki deck): | 1
+T | Auriculotemporal crosses the arch in front of EAM | (Anki)
+F | Temporal and zygomatic bones meet at a transverse suture | Oblique suture near front. (Anki)
+T | Temporomandibular ligament attaches to articular tubercle | (Anki)
+F | Masseter arises from the upper border of the arch | Lower border. (Anki)
+
+# Maxilla | Concerning maxilla (Anki deck): | 1
+T | Buccinator arises level with the first molar | (Anki)
+F | Canine fossa lies medial to canine ridge | Lateral; incisive fossa medial. (Anki)
+T | PSA foramina lie above the tuberosity | (Anki)
+F | Zygomatic process is the posterior arch pillar | Anterior pillar. (Anki)
+
+# Face | Concerning nasal bones (Anki deck): | 1
+T | Metopic suture sometimes bisects the frontal | (Anki)
+F | Nasal bones articulate with the zygoma | Frontal process of maxilla. (Anki)
+T | Piriform aperture is pear-shaped | (Anki)
+F | Levator labii superioris lies below infraorbital foramen | Hangs like a curtain over it. (Anki)
+
+# Occipital | Concerning nuchal lines (Anki deck): | 1
+T | Inferior nuchal line is concentric with the superior | (Anki)
+T | A vague radiating line divides each half into four areas | (Anki)
+T | Rectus areas lie alongside foramen magnum | (Anki)
+F | EOC runs from foramen magnum to the lambda | To the EOP. (Anki)
+
+# Base | Concerning base landmarks (Anki deck): | 1
+T | Back of nose equals foramen magnum width | (Anki)
+F | Foramen ovale lies posterolateral to spinosum | Anteromedial. (Anki)
+T | Sphenoid spine overlies auditory tube | (Anki)
+F | Foramen magnum is half the mastoid distance | Less than one third. (Anki)
+
+# Foramen magnum | Concerning contents (Anki deck): | 1
+T | Spinal XI roots pass inside the dura | (Anki)
+F | Apical ligament lies behind tectorial membrane | In front of it. (Anki)
+T | Atlanto-occipital membranes reach joint capsules | (Anki)
+F | Hypoglossal flange extends to the anterior aperture | It doesn't. (Anki)
+
+# Condyles | Concerning condyles (Anki deck): | 1
+T | Condyle is egg-shaped allowing nodding and abduction | (Anki)
+F | Condylar fusion is at year 2 | Sixth year; may leave two facets. (Anki)
+T | Condylar canal carries a sigmoid vein | (Anki)
+F | Jugular process gives attachment to rectus capitis anterior | Rectus capitis lateralis. (Anki)
+
+# Pharyngeal tubercle | Concerning basiocciput (Anki deck): | 1
+T | Longus capitis inserts lateral to the pharyngeal tubercle | (Anki)
+F | Rectus capitis anterior lies in front of longus | Behind. (Anki)
+T | Basiocciput roofs the nasopharynx | (Anki)
+F | Digastric notch lies lateral to occipital artery groove | Groove is medial. (Anki)
+
+# Petrous | Concerning carotid canal (Anki deck): | 1
+T | Tympanic branch of IX passes through ridge foramen | (Anki)
+F | Auditory tube runs parallel to skull base | Slopes downwards. (Anki)
+T | Cartilaginous tube lies on a 45° slant | (Anki)
+F | Foramen lacerum transmits the ICA | Closed in life; only emissary veins. (Anki)
+
+# Tympanic | Concerning tympanic bone (Anki deck): | 1
+T | Auricular branch of X passes behind the tympanic plate | (Anki)
+F | Promontory is visible only with drum | Seen in dry skull without drum. (Anki)
+T | Chorda emerges from petrotympanic fissure | (Anki)
+F | Mandibular fossa is exactly transverse | Slightly oblique. (Anki)
+
+# Greater wing | Concerning infratemporal surface (Anki deck): | 1
+T | Infratemporal surface is thumb-print sized | (Anki)
+F | Sphenoid spine base transmits the foramen ovale | Foramen spinosum. (Anki)
+T | Pterygomaxillary ligament joins hamulus to tuberosity | (Anki)
+F | Buccinator arises from the tensor palati | From the pterygomaxillary band. (Anki)
+
+# Palate | Concerning palate and teeth (Anki deck): | 1
+T | Hard palate arch is mainly from alveolar processes | (Anki)
+F | Each quadrant has three premolars | Two. (Anki)
+T | Sutures ossify from within from about 40 | (Anki)
+F | Pyramidal process was the maxillary tubercle | Tubercle of the palatine. (Anki)
+
+# MCF | Concerning middle fossa (Anki deck): | 1
+T | MCF is butterfly-shaped | (Anki)
+F | Optic canal is in the ACF | Middle fossa. (Anki)
+T | ICA occupies foramen lacerum upper part | (Anki)
+F | Pterygoid canal opens above the lingula | Beneath it. (Anki)
+
+# MCF | Concerning petrous surface (Anki deck): | 1
+T | Arcuate eminence overlies anterior canal | (Anki)
+F | Lesser petrosal groove lies posteromedial to greater | Anterolateral. (Anki)
+T | Foramen ovale lies in front of trigeminal impression | (Anki)
+F | SOF lateral part is open | Closed by dura lateral to rotundum. (Anki)
+
+# PCF | Concerning grooves (Anki deck): | 1
+T | Larger jugular foramen usually receives SSS flow | (Anki)
+F | Sagittal groove usually turns left | Usually right. (Anki)
+T | Jugular tubercle lies above hypoglossal canal | (Anki)
+F | Basiocciput meets basisphenoid at foramen magnum | Opposite petrous upper borders. (Anki)
+
+# Frontal | Concerning orbital plate (Anki deck): | 1
+T | Ethmoid notch lies between the orbital roofs | (Anki)
+F | Trochlear mark lies above the ACF floor | Below it. (Anki)
+T | Frontal bone develops in two halves | (Anki)
+F | Nasal bones articulate over small area | Wide rough area. (Anki)
+
+# Sphenoid | Concerning sphenoid (Anki deck): | 1
+T | Rostrum projects into a septum between sinuses | (Anki)
+F | Pterygoid canal is much larger than rotundum | Almost as large, lower. (Anki)
+T | Greater wing bridges SOF via frontal articulation | (Anki)
+F | Optic canal perforates the greater wing | Lesser wing base. (Anki)
+
+# Temporal | Concerning petrous details (Anki deck): | 1
+T | Tensor tympani canal is roofed by tegmen | (Anki)
+F | Vestibular aqueduct lies in front of IAM | Behind it. (Anki)
+T | Styloid is second arch | (Anki)
+F | Styloid ossifies only in adulthood | Begins end of pregnancy. (Anki)
+
+# Occipital | Concerning occipital fusion (Anki deck): | 1
+T | Squamous fuses with jugulars end of second year | (Anki)
+F | Jugular parts fuse with basiocciput at year 2 | Sixth year. (Anki)
+T | Basiocciput fuses with basisphenoid at 25 | (Anki)
+F | Parietal sigmoid groove is anterosuperior | Posteroinferior angle. (Anki)
