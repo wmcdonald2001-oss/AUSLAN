@@ -4902,6 +4902,1833 @@
    ],
    "d": 1,
    "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Auditory",
+   "y": 1,
+   "s": "Concerning auditory pathway (Anki deck):",
+   "o": [
+    [
+     "Cochlear nuclei project via the trapezoid body",
+     1,
+     "(Anki)"
+    ],
+    [
+     "MGB fibres pass through the retrolentiform capsule",
+     0,
+     "Sublentiform part. (Anki)"
+    ],
+    [
+     "Posterior ampulla nerve needs the foramen singulare",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Utricle and lateral duct nerves lie far apart",
+     0,
+     "Close together; saccule/posterior far apart. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fascia",
+   "y": 1,
+   "s": "Concerning investing layer (Anki deck):",
+   "o": [
+    [
+     "It splits to form the parotid capsule",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Suprasternal space contains the EJV",
+     0,
+     "Anterior jugular veins. (Anki)"
+    ],
+    [
+     "Its deeper layer slings omohyoid to the clavicle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stylomandibular ligament runs styloid to coronoid",
+     0,
+     "To angle of mandible. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Fascia",
+   "y": 1,
+   "s": "Concerning prevertebral fascia (Anki deck):",
+   "o": [
+    [
+     "It attaches to skull base in front of longus capitis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Accessory nerve lies deep to prevertebral fascia",
+     0,
+     "Superficial to it. (Anki)"
+    ],
+    [
+     "Pretracheal fascia blends with the fibrous pericardium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Parapharyngeal space is bounded medially by parotid",
+     0,
+     "Laterally by pterygoids and parotid. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "SCM",
+   "y": 1,
+   "s": "Concerning SCM (Anki deck):",
+   "o": [
+    [
+     "SCM receives ipsilateral cortical innervation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "One SCM contraction gives ipsilateral rotation",
+     0,
+     "Wry neck: face turns opposite. (Anki)"
+    ],
+    [
+     "Both SCMs mainly protract the head",
+     1,
+     "(Anki)"
+    ],
+    [
+     "XI enters SCM below its midpoint",
+     0,
+     "Upper part; emerges halfway down back border. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Posterior triangle",
+   "y": 1,
+   "s": "Concerning floor (Anki deck):",
+   "o": [
+    [
+     "Floor from above: semispinalis, splenius, levator scapulae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cervical plexus lies in the triangle proper",
+     0,
+     "Under SCM, not in triangle. (Anki)"
+    ],
+    [
+     "Transverse cervical divides at levator scapulae",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Subclavian artery third part lies in front of the fascia",
+     0,
+     "Behind it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Cervical plexus",
+   "y": 1,
+   "s": "Concerning branches (Anki deck):",
+   "o": [
+    [
+     "Supraclavicular nerves reach the sternal angle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lesser occipital supplies the angle of mandible",
+     0,
+     "Great auricular does. (Anki)"
+    ],
+    [
+     "Great auricular supplies parotid fascia deep layer",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral supraclavicular reach the elbow",
+     0,
+     "Halfway down deltoid. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Strap muscles",
+   "y": 1,
+   "s": "Concerning suprahyoids (Anki deck):",
+   "o": [
+    [
+     "Mylohyoids form the floor of the mouth",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stylohyoid holds the digastric tendon down",
+     0,
+     "Fascial sling to lesser horn. (Anki)"
+    ],
+    [
+     "Infrahyoids lie in the rectus plane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Geniohyoid is visible in the neck",
+     0,
+     "Hidden above mylohyoid. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Strap muscles",
+   "y": 1,
+   "s": "Concerning infrahyoids (Anki deck):",
+   "o": [
+    [
+     "Sternohyoids diverge around thyroid cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Omohyoid becomes tendinous over the CCA",
+     0,
+     "Over IJV. (Anki)"
+    ],
+    [
+     "Posterior quarter of mylohyoid inserts on hyoid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Mylohyoid nerve arises after the IAN enters the canal",
+     0,
+     "Just before. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Carotid sheath",
+   "y": 1,
+   "s": "Concerning ansa (Anki deck):",
+   "o": [
+    [
+     "Ansa is embedded in front of the sheath",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior root is C1",
+     0,
+     "C2,3. (Anki)"
+    ],
+    [
+     "Inferior root spirals from behind the IJV",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Right CCA arises from the arch",
+     0,
+     "Brachiocephalic. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Platysma",
+   "y": 1,
+   "s": "Concerning platysma (Anki deck):",
+   "o": [
+    [
+     "It is panniculus carnosus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Platysmas overlap below the hyoid",
+     0,
+     "Converge above, overlap under chin. (Anki)"
+    ],
+    [
+     "It may relieve cervical vein pressure",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Platysma lies deep to the EJV",
+     0,
+     "Covers it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Submandibular",
+   "y": 1,
+   "s": "Concerning gland (Anki deck):",
+   "o": [
+    [
+     "Wharton's duct is 5 cm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facial artery hooks over gland anteriorly",
+     0,
+     "Posteriorly to reach face at masseter. (Anki)"
+    ],
+    [
+     "Secretomotor fibres originate in superior salivary nucleus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Duct runs between hyoglossus and genioglossus first",
+     0,
+     "Mylohyoid and hyoglossus first. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ECA",
+   "y": 1,
+   "s": "Concerning ECA (Anki deck):",
+   "o": [
+    [
+     "ECA begins medial to the ICA",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IJV stays lateral to ECA",
+     0,
+     "Lateral then posterior. (Anki)"
+    ],
+    [
+     "XII lies between facial vein and ECA",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ECA gives six branches inside the parotid",
+     0,
+     "Before entering. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "ECA",
+   "y": 1,
+   "s": "Concerning branches (Anki deck):",
+   "o": [
+    [
+     "Occipital's upper SCM branch guides to XI",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lingual loops below greater horn",
+     0,
+     "Above, deep to hyoglossus. (Anki)"
+    ],
+    [
+     "Stylomastoid branch supplies stapedius",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ascending pharyngeal arises laterally",
+     0,
+     "Medial side. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Carotid",
+   "y": 1,
+   "s": "Concerning sinus and body (Anki deck):",
+   "o": [
+    [
+     "Carotid body lies behind the bifurcation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Carotid sinus is a chemoreceptor",
+     0,
+     "Baroreceptor; body chemo. (Anki)"
+    ],
+    [
+     "Carotid exposure needs facial vein ligation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IJV leaves the anterior jugular compartment",
+     0,
+     "Posterior compartment. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Prevertebral",
+   "y": 1,
+   "s": "Concerning longus (Anki deck):",
+   "o": [
+    [
+     "Longus capitis arises from C3–6 anterior tubercles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Rectus capitis anterior runs to the occipital condyle back",
+     0,
+     "Lateral mass atlas to front of foramen magnum. (Anki)"
+    ],
+    [
+     "Longus colli lower fibres run C5–6 to T1–3",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Pyramidal space is between longus capitis and scalenus medius",
+     0,
+     "Longus colli and scalenus anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sympathetic trunk",
+   "y": 1,
+   "s": "Concerning cervical ganglia (Anki deck):",
+   "o": [
+    [
+     "Superior ganglion lies on atlas and axis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior ganglion lies in front of vertebral artery",
+     0,
+     "Behind its commencement. (Anki)"
+    ],
+    [
+     "Superior ganglion grey rami go to C1–4",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Middle ganglion supplies C7–8",
+     0,
+     "C5–6. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalenus anterior",
+   "y": 1,
+   "s": "Concerning relations (Anki deck):",
+   "o": [
+    [
+     "Phrenic is plastered by prevertebral fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Thoracic duct lies behind the fascia",
+     0,
+     "Further forward, anterior. (Anki)"
+    ],
+    [
+     "Subclavian vein is anterior to the fascia, free to dilate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ansa subclavia passes behind subclavian",
+     0,
+     "Anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalenes",
+   "y": 1,
+   "s": "Concerning scalenus medius (Anki deck):",
+   "o": [
+    [
+     "Scalenus medius arises from all cervical posterior tubercles",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Scalenus posterior inserts on rib 1",
+     0,
+     "Outer second rib. (Anki)"
+    ],
+    [
+     "Pleural dome attaches to suprapleural membrane",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Dorsal scapular runs behind scalenus medius",
+     0,
+     "In front, through plexus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Face",
+   "y": 1,
+   "s": "Concerning buccinator (Anki deck):",
+   "o": [
+    [
+     "Raphe interdigitates with superior constrictor",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facial nerve divides after entering the parotid",
+     0,
+     "Just before. (Anki)"
+    ],
+    [
+     "Marginal mandibular lies below angle in 20%",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cervical branch passes forward above the mandible",
+     0,
+     "Vertically down behind mandible. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Face sensory",
+   "y": 1,
+   "s": "Concerning cutaneous (Anki deck):",
+   "o": [
+    [
+     "V1 has 5, V2 and V3 3 cutaneous branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lower eyelid is V1",
+     0,
+     "V2. (Anki)"
+    ],
+    [
+     "Zygomaticotemporal supplies hairless temple",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Buccal skin area is above zygomatic bone",
+     0,
+     "Thumbprint below it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalp",
+   "y": 1,
+   "s": "Concerning scalp (Anki deck):",
+   "o": [
+    [
+     "Scalp arteries attach to deep dermis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Frontalis has a bony attachment",
+     0,
+     "Only occipitalis. (Anki)"
+    ],
+    [
+     "Occipitalis arises from highest nuchal line",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Emissary veins never thrombose retrogradely",
+     0,
+     "Potential for retrograde thrombosis. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Scalp",
+   "y": 1,
+   "s": "Concerning veins and nerves (Anki deck):",
+   "o": [
+    [
+     "Facial vein is third IJV tributary",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Retromandibular forms from facial and pterygoid veins",
+     0,
+     "Superficial temporal and maxillary. (Anki)"
+    ],
+    [
+     "Greater occipital supplies posterior scalp to vertex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superficial temporal runs in front of TMJ",
+     0,
+     "Behind it. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Masseter",
+   "y": 1,
+   "s": "Concerning masseter (Anki deck):",
+   "o": [
+    [
+     "Masseter has three heads",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Deep part is the largest",
+     0,
+     "Superficial. (Anki)"
+    ],
+    [
+     "Temporalis posterior fibres are horizontal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Masseter retracts mandible",
+     0,
+     "Elevates and protracts. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Parotid",
+   "y": 1,
+   "s": "Concerning parotid (Anki deck):",
+   "o": [
+    [
+     "Upper pole adheres to EAM cartilage",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ECA enters via the lateral surface",
+     0,
+     "Deep (posteromedial) surface. (Anki)"
+    ],
+    [
+     "Facial nerve is most superficial content",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lateral surface is concave",
+     0,
+     "Almost flat. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "PPF",
+   "y": 1,
+   "s": "Concerning boundaries (Anki deck):",
+   "o": [
+    [
+     "Medial wall is palatine bone with sphenopalatine foramen",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior wall is pterygoid process",
+     0,
+     "Posterior wall of maxilla. (Anki)"
+    ],
+    [
+     "Infraorbital runs laterally 1 cm in IOF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "V2 meningeal supplies posterior MCF",
+     0,
+     "Front half. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ganglion",
+   "y": 1,
+   "s": "Concerning PPG branches (Anki deck):",
+   "o": [
+    [
+     "Zygomatic branch returns lacrimal fibres",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nasopalatine runs on the lateral wall",
+     0,
+     "Septum to incisive canal. (Anki)"
+    ],
+    [
+     "Lesser palatines emerge behind palatine crest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Orbital branch supplies the frontal sinus",
+     0,
+     "Periosteum, orbitalis, sphenoid/ethmoid. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Nose",
+   "y": 1,
+   "s": "Concerning meatuses (Anki deck):",
+   "o": [
+    [
+     "Sphenoid opens into sphenoethmoidal recess",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nasolacrimal duct opens in middle meatus",
+     0,
+     "Inferior meatus. (Anki)"
+    ],
+    [
+     "Inferior concha is longest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior meatus receives frontal sinus",
+     0,
+     "Middle meatus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Sinuses",
+   "y": 1,
+   "s": "Concerning paranasal (Anki deck):",
+   "o": [
+    [
+     "Maxillary ostium is high, ill-placed",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Maxillary floor is above nasal floor",
+     0,
+     "Lower. (Anki)"
+    ],
+    [
+     "Frontal sinus is migrated anterior ethmoid cells",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sphenoid sinuses are symmetrical",
+     0,
+     "Usually asymmetrical. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tongue",
+   "y": 1,
+   "s": "Concerning muscles (Anki deck):",
+   "o": [
+    [
+     "Palatoglossus is not supplied by XII",
+     1,
+     "Pharyngeal plexus. (Anki)"
+    ],
+    [
+     "Hyoglossus superficial relations are XII, duct, lingual from below",
+     0,
+     "Lingual, duct, XII from above. (Anki)"
+    ],
+    [
+     "Second arch is overgrown in the tongue",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Vallecula mucosa is supplied by IX",
+     0,
+     "Internal laryngeal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Lingual",
+   "y": 1,
+   "s": "Concerning lingual nerve (Anki deck):",
+   "o": [
+    [
+     "Lingual dips under the submandibular duct",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lingual stays below the duct throughout",
+     0,
+     "Crosses under it. (Anki)"
+    ],
+    [
+     "Submandibular ganglion hangs from lingual",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lingual supplies only buccal gum",
+     0,
+     "Lingual gum. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Pharynx",
+   "y": 1,
+   "s": "Concerning wall (Anki deck):",
+   "o": [
+    [
+     "Pharyngobasilar fascia attaches to the pharyngeal tubercle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior constrictor reaches hyoid",
+     0,
+     "Medial plate, hamulus, raphe, mandible. (Anki)"
+    ],
+    [
+     "Inferior constrictor has thyro- and cricopharyngeus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Salpingopharyngeus arises from palatine bone",
+     0,
+     "Auditory tube cartilage. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Palate",
+   "y": 1,
+   "s": "Concerning palatal muscles (Anki deck):",
+   "o": [
+    [
+     "Palatopharyngeus is innermost pharyngeal muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levator palati arises from the scaphoid fossa",
+     0,
+     "Petrous apex quadrate area. (Anki)"
+    ],
+    [
+     "Tensor palati is V3 via medial pterygoid nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levator forms a horizontal sheet",
+     0,
+     "V-shaped sling. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Larynx",
+   "y": 1,
+   "s": "Concerning larynx (Anki deck):",
+   "o": [
+    [
+     "Three unpaired cartilages: thyroid, cricoid, epiglottis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cricothyroid is supplied by recurrent laryngeal",
+     0,
+     "External laryngeal. (Anki)"
+    ],
+    [
+     "Quadrangular membrane is intrinsic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Gag reflex efferent is vagus",
+     1,
+     "Afferent IX to NTS. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Larynx",
+   "y": 1,
+   "s": "Concerning nerves (Anki deck):",
+   "o": [
+    [
+     "Mucosa above the folds is internal laryngeal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Recurrent laryngeal enters above inferior constrictor",
+     0,
+     "Beneath it, behind cricothyroid joint. (Anki)"
+    ],
+    [
+     "Larynx develops from tracheobronchial groove",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Orbital periosteum ends at the apex",
+     0,
+     "Continuous with dura. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit",
+   "y": 1,
+   "s": "Concerning walls (Anki deck):",
+   "o": [
+    [
+     "Medial wall lies anteroposterior, parallel",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Whitnall's tubercle lies on the medial wall",
+     0,
+     "Zygomatic, lateral wall. (Anki)"
+    ],
+    [
+     "Posterior lacrimal crest is on lacrimal bone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Supratrochlear notch lies lateral to supraorbital",
+     0,
+     "Medial. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit",
+   "y": 1,
+   "s": "Concerning SOF (Anki deck):",
+   "o": [
+    [
+     "SOF is retort-shaped",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Conjunctiva is supplied separately from the lid",
+     0,
+     "Same nerve as overlying lid. (Anki)"
+    ],
+    [
+     "Upper lid has lacrimal, supraorbital, supratrochlear, infratrochlear",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetic loss causes complete ptosis",
+     0,
+     "Slight; complete is III. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "EOM",
+   "y": 1,
+   "s": "Concerning recti (Anki deck):",
+   "o": [
+    [
+     "Lateral rectus has a C-shaped origin bridging SOF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior rectus inserts behind the equator",
+     0,
+     "In front. (Anki)"
+    ],
+    [
+     "VI enters lateral rectus just below its middle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior rectus deviates medially forwards",
+     0,
+     "Laterally. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "EOM",
+   "y": 1,
+   "s": "Concerning obliques (Anki deck):",
+   "o": [
+    [
+     "Inferior oblique alone doesn't arise from the orbit back",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior oblique inserts in front of the equator",
+     0,
+     "Posterosuperior, behind. (Anki)"
+    ],
+    [
+     "Trochlea attaches to trochlear fovea or spine",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IV enters the ocular surface of superior oblique",
+     0,
+     "Upper surface. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Orbit nerves",
+   "y": 1,
+   "s": "Concerning SOF contents (Anki deck):",
+   "o": [
+    [
+     "Seven nerves traverse the SOF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Infraorbital gives orbital branches",
+     0,
+     "Only periosteal twigs. (Anki)"
+    ],
+    [
+     "Optic nerve enters inside the cone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lacrimal lies inside the cone",
+     0,
+     "Outside with frontal and IV. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Optic nerve",
+   "y": 1,
+   "s": "Concerning course (Anki deck):",
+   "o": [
+    [
+     "It meets sclera 3 mm medial to posterior pole",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Intraorbital optic nerve is 1 cm",
+     0,
+     "~3 cm. (Anki)"
+    ],
+    [
+     "Central artery enters the nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Optic nerve lacks a dural sheath",
+     0,
+     "Arachnoid and dura to eyeball. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Oculomotor",
+   "y": 1,
+   "s": "Concerning divisions in orbit (Anki deck):",
+   "o": [
+    [
+     "Superior division is most superior in the cone",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Inferior division is smaller",
+     0,
+     "Larger. (Anki)"
+    ],
+    [
+     "Nerve to inferior oblique is longest",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial rectus nerve enters its lower surface",
+     0,
+     "Ocular surface. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ciliary",
+   "y": 1,
+   "s": "Concerning ciliary ganglion (Anki deck):",
+   "o": [
+    [
+     "Sensory root division abolishes corneal not conjunctival reflex",
+     1,
+     "(Anki)"
+    ],
+    [
+     "There are 2 short ciliary nerves",
+     0,
+     "~12 short; 2 long. (Anki)"
+    ],
+    [
+     "Most postganglionic fibres supply ciliary muscle",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetic root relays in ciliary ganglion",
+     0,
+     "Passes through. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ophthalmic artery",
+   "y": 1,
+   "s": "Concerning branches (Anki deck):",
+   "o": [
+    [
+     "Ophthalmic spirals lateral to optic nerve",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Central artery anastomoses with ciliaries",
+     0,
+     "End-artery. (Anki)"
+    ],
+    [
+     "It anastomoses with ECA branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Superior ophthalmic vein drains to pterygoid plexus",
+     0,
+     "Inferior does. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Eye movements",
+   "y": 1,
+   "s": "Concerning torsion (Anki deck):",
+   "o": [
+    [
+     "SR and SO intort",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IR and IO intort",
+     0,
+     "Extort. (Anki)"
+    ],
+    [
+     "MLF links VI nucleus to contralateral III",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Nystagmus is named for the slow phase",
+     0,
+     "Quick phase. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Eye coats",
+   "y": 1,
+   "s": "Concerning sclera (Anki deck):",
+   "o": [
+    [
+     "Sclera is thinnest at optic nerve entry",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sclera covers posterior half",
+     0,
+     "Posterior 5/6. (Anki)"
+    ],
+    [
+     "Canal of Schlemm circles corneoscleral junction",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Bowman's membrane is posterior",
+     0,
+     "Anterior; Descemet's posterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ciliary body",
+   "y": 1,
+   "s": "Concerning ciliary muscle (Anki deck):",
+   "o": [
+    [
+     "Ciliary contraction relaxes suspensory ligament",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ciliary muscle has an opponent",
+     0,
+     "None; elastic recoil. (Anki)"
+    ],
+    [
+     "Iris muscles are ectodermal",
+     1,
+     "Ciliary is mesodermal. (Anki)"
+    ],
+    [
+     "Sphincter pupillae lies anteriorly",
+     0,
+     "Posteriorly at margin. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Retina",
+   "y": 1,
+   "s": "Concerning retina (Anki deck):",
+   "o": [
+    [
+     "Retina has 10 layers",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Optic disc is 3 mm diameter",
+     0,
+     "1.5 mm. (Anki)"
+    ],
+    [
+     "Macula lies 3 mm lateral to the disc",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Ganglion cells are first order",
+     0,
+     "Rods/cones/bipolar; ganglion 2nd. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Reflexes",
+   "y": 1,
+   "s": "Concerning pupillary (Anki deck):",
+   "o": [
+    [
+     "Light reflex fibres use the superior brachium",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Light reflex is unilateral",
+     0,
+     "Consensual via chiasma. (Anki)"
+    ],
+    [
+     "Argyll Robertson implicates pretectal nuclei",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Sympathetic preganglionics leave via C8",
+     0,
+     "T1 white ramus. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ear",
+   "y": 1,
+   "s": "Concerning external ear (Anki deck):",
+   "o": [
+    [
+     "Auricle cartilage is yellow elastic",
+     1,
+     "(Anki)"
+    ],
+    [
+     "EAM is widest at isthmus",
+     0,
+     "Narrowest. (Anki)"
+    ],
+    [
+     "Vagus supplies posterior meatal skin",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Lobule contains cartilage",
+     0,
+     "Fibrofatty. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Middle ear",
+   "y": 1,
+   "s": "Concerning walls (Anki deck):",
+   "o": [
+    [
+     "Floor is thin bone over jugular fossa",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Promontory lies on the lateral wall",
+     0,
+     "Medial wall. (Anki)"
+    ],
+    [
+     "Aditus opens in posterior wall",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Anterior wall is the longest",
+     0,
+     "Shortened. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Ossicles",
+   "y": 1,
+   "s": "Concerning ossicles (Anki deck):",
+   "o": [
+    [
+     "Chorda crosses medial to malleus neck",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Incus long limb articulates with malleus",
+     0,
+     "With stapes via lentiform nodule. (Anki)"
+    ],
+    [
+     "Anterior malleolar ligament becomes sphenomandibular",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stapes posterior crus is shorter",
+     0,
+     "Longer, curved. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Middle ear muscles",
+   "y": 1,
+   "s": "Concerning tensor/stapedius (Anki deck):",
+   "o": [
+    [
+     "Tensor tympani relays not in otic ganglion",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Stapedius damps high-pitched sound",
+     0,
+     "Low-pitched. (Anki)"
+    ],
+    [
+     "Stapedius tendon emerges from the pyramid",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tensor tympani makes the drum less concave",
+     0,
+     "More concave, tense. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "VII",
+   "y": 1,
+   "s": "Concerning facial canal (Anki deck):",
+   "o": [
+    [
+     "VII doesn't enter the middle ear cavity",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Chorda leaves above the stapedius branch",
+     0,
+     "Below; vertical part. (Anki)"
+    ],
+    [
+     "Chorda crosses pars flaccida",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Herpes vesicles on drum are vagal",
+     0,
+     "Facial fibres. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Tube",
+   "y": 1,
+   "s": "Concerning auditory tube (Anki deck):",
+   "o": [
+    [
+     "Tensor palati lies outside pharyngobasilar fascia",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Levator palati arises outside pharynx",
+     0,
+     "Inside. (Anki)"
+    ],
+    [
+     "Antrum is ~1 cm",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Antrum lies 5 mm deep to suprameatal triangle",
+     0,
+     "15 mm. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Inner ear",
+   "y": 1,
+   "s": "Concerning osseous labyrinth (Anki deck):",
+   "o": [
+    [
+     "Perilymph and endolymph don't communicate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cochlea has 3.5 turns",
+     0,
+     "2.75. (Anki)"
+    ],
+    [
+     "Vestibular aqueduct leaks no perilymph",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Utricle lies in spherical recess",
+     0,
+     "Elliptical; saccule spherical. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Semicircular canals",
+   "y": 1,
+   "s": "Concerning canals (Anki deck):",
+   "o": [
+    [
+     "Anterior canal is perpendicular to petrous axis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Canals open by six openings",
+     0,
+     "Five. (Anki)"
+    ],
+    [
+     "Lateral canal is 30° off horizontal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Membranous ducts fill the bony canals",
+     0,
+     "Quarter calibre. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Membranous",
+   "y": 1,
+   "s": "Concerning labyrinth (Anki deck):",
+   "o": [
+    [
+     "Stria vascularis produces endolymph",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Maculae lie on saccule lateral wall",
+     0,
+     "Medial wall saccule, floor utricle. (Anki)"
+    ],
+    [
+     "Otoliths are calcium carbonate",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Labyrinthine veins drain to straight sinus",
+     0,
+     "Inferior petrosal. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Vertebral canal",
+   "y": 1,
+   "s": "Concerning epidural (Anki deck):",
+   "o": [
+    [
+     "Basivertebral veins feed the internal plexus",
+     1,
+     "(Anki)"
+    ],
+    [
+     "The venous plexus has valves",
+     0,
+     "None. (Anki)"
+    ],
+    [
+     "Plexus carries IVC overflow on coughing",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Spinal dura is attached to the laminae",
+     0,
+     "To tectorial membrane and axis PLL. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Spinal meninges",
+   "y": 1,
+   "s": "Concerning pia (Anki deck):",
+   "o": [
+    [
+     "Filum terminale reaches coccyx back",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Denticulate is interrupted",
+     0,
+     "Unbroken line. (Anki)"
+    ],
+    [
+     "Subarachnoid holds half the CSF",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Cord ends at L3 in adults",
+     0,
+     "L1. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Internal capsule",
+   "y": 1,
+   "s": "Concerning posterior capsule (Anki deck):",
+   "o": [
+    [
+     "Retrolentiform contains optic radiation",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Auditory radiation is retrolentiform",
+     0,
+     "Sublentiform. (Anki)"
+    ],
+    [
+     "Anterior commissure lies behind lamina terminalis",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Tuber cinereum controls posterior pituitary",
+     0,
+     "Anterior. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Carotid",
+   "y": 1,
+   "s": "Concerning ICA (Anki deck):",
+   "o": [
+    [
+     "ICA has no cervical branches",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Carotid body is innervated by X only",
+     0,
+     "IX mainly. (Anki)"
+    ],
+    [
+     "Glomus cells contain dopamine",
+     1,
+     "(Anki)"
+    ],
+    [
+     "ICA starts medial to ECA",
+     0,
+     "Lateral. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "IJV",
+   "y": 1,
+   "s": "Concerning IJV (Anki deck):",
+   "o": [
+    [
+     "IJV ends beneath the SCM head interval",
+     1,
+     "(Anki)"
+    ],
+    [
+     "IJV surface line is mastoid to sternum",
+     0,
+     "Lobule to medial clavicle. (Anki)"
+    ],
+    [
+     "JVP is visible above clavicle at 45°",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Facial vein joins below cricoid",
+     0,
+     "Near greater horn tip. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
+   "t": "Development",
+   "y": 1,
+   "s": "Concerning ossification (Anki deck):",
+   "o": [
+    [
+     "Neural arch halves fuse by 2 years",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Neurocentral fuses at birth",
+     0,
+     "7 years. (Anki)"
+    ],
+    [
+     "Secondary centres appear after puberty",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Atlas anterior arch appears at 1 year",
+     1,
+     "(Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
   }
  ]
 }

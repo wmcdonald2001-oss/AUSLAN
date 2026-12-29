@@ -1,0 +1,180 @@
+## hn
+# Larynx | Concerning nerves (Anki deck): | 1
+T | Mucosa above the folds is internal laryngeal | (Anki)
+F | Recurrent laryngeal enters above inferior constrictor | Beneath it, behind cricothyroid joint. (Anki)
+T | Larynx develops from tracheobronchial groove | (Anki)
+F | Orbital periosteum ends at the apex | Continuous with dura. (Anki)
+
+# Orbit | Concerning walls (Anki deck): | 1
+T | Medial wall lies anteroposterior, parallel | (Anki)
+F | Whitnall's tubercle lies on the medial wall | Zygomatic, lateral wall. (Anki)
+T | Posterior lacrimal crest is on lacrimal bone | (Anki)
+F | Supratrochlear notch lies lateral to supraorbital | Medial. (Anki)
+
+# Orbit | Concerning SOF (Anki deck): | 1
+T | SOF is retort-shaped | (Anki)
+F | Conjunctiva is supplied separately from the lid | Same nerve as overlying lid. (Anki)
+T | Upper lid has lacrimal, supraorbital, supratrochlear, infratrochlear | (Anki)
+F | Sympathetic loss causes complete ptosis | Slight; complete is III. (Anki)
+
+# EOM | Concerning recti (Anki deck): | 1
+T | Lateral rectus has a C-shaped origin bridging SOF | (Anki)
+F | Superior rectus inserts behind the equator | In front. (Anki)
+T | VI enters lateral rectus just below its middle | (Anki)
+F | Inferior rectus deviates medially forwards | Laterally. (Anki)
+
+# EOM | Concerning obliques (Anki deck): | 1
+T | Inferior oblique alone doesn't arise from the orbit back | (Anki)
+F | Superior oblique inserts in front of the equator | Posterosuperior, behind. (Anki)
+T | Trochlea attaches to trochlear fovea or spine | (Anki)
+F | IV enters the ocular surface of superior oblique | Upper surface. (Anki)
+
+# Orbit nerves | Concerning SOF contents (Anki deck): | 1
+T | Seven nerves traverse the SOF | (Anki)
+F | Infraorbital gives orbital branches | Only periosteal twigs. (Anki)
+T | Optic nerve enters inside the cone | (Anki)
+F | Lacrimal lies inside the cone | Outside with frontal and IV. (Anki)
+
+# Optic nerve | Concerning course (Anki deck): | 1
+T | It meets sclera 3 mm medial to posterior pole | (Anki)
+F | Intraorbital optic nerve is 1 cm | ~3 cm. (Anki)
+T | Central artery enters the nerve | (Anki)
+F | Optic nerve lacks a dural sheath | Arachnoid and dura to eyeball. (Anki)
+
+# Oculomotor | Concerning divisions in orbit (Anki deck): | 1
+T | Superior division is most superior in the cone | (Anki)
+F | Inferior division is smaller | Larger. (Anki)
+T | Nerve to inferior oblique is longest | (Anki)
+F | Medial rectus nerve enters its lower surface | Ocular surface. (Anki)
+
+# Ciliary | Concerning ciliary ganglion (Anki deck): | 1
+T | Sensory root division abolishes corneal not conjunctival reflex | (Anki)
+F | There are 2 short ciliary nerves | ~12 short; 2 long. (Anki)
+T | Most postganglionic fibres supply ciliary muscle | (Anki)
+F | Sympathetic root relays in ciliary ganglion | Passes through. (Anki)
+
+# Ophthalmic artery | Concerning branches (Anki deck): | 1
+T | Ophthalmic spirals lateral to optic nerve | (Anki)
+F | Central artery anastomoses with ciliaries | End-artery. (Anki)
+T | It anastomoses with ECA branches | (Anki)
+F | Superior ophthalmic vein drains to pterygoid plexus | Inferior does. (Anki)
+
+# Eye movements | Concerning torsion (Anki deck): | 1
+T | SR and SO intort | (Anki)
+F | IR and IO intort | Extort. (Anki)
+T | MLF links VI nucleus to contralateral III | (Anki)
+F | Nystagmus is named for the slow phase | Quick phase. (Anki)
+
+# Eye coats | Concerning sclera (Anki deck): | 1
+T | Sclera is thinnest at optic nerve entry | (Anki)
+F | Sclera covers posterior half | Posterior 5/6. (Anki)
+T | Canal of Schlemm circles corneoscleral junction | (Anki)
+F | Bowman's membrane is posterior | Anterior; Descemet's posterior. (Anki)
+
+# Ciliary body | Concerning ciliary muscle (Anki deck): | 1
+T | Ciliary contraction relaxes suspensory ligament | (Anki)
+F | Ciliary muscle has an opponent | None; elastic recoil. (Anki)
+T | Iris muscles are ectodermal | Ciliary is mesodermal. (Anki)
+F | Sphincter pupillae lies anteriorly | Posteriorly at margin. (Anki)
+
+# Retina | Concerning retina (Anki deck): | 1
+T | Retina has 10 layers | (Anki)
+F | Optic disc is 3 mm diameter | 1.5 mm. (Anki)
+T | Macula lies 3 mm lateral to the disc | (Anki)
+F | Ganglion cells are first order | Rods/cones/bipolar; ganglion 2nd. (Anki)
+
+# Reflexes | Concerning pupillary (Anki deck): | 1
+T | Light reflex fibres use the superior brachium | (Anki)
+F | Light reflex is unilateral | Consensual via chiasma. (Anki)
+T | Argyll Robertson implicates pretectal nuclei | (Anki)
+F | Sympathetic preganglionics leave via C8 | T1 white ramus. (Anki)
+
+# Ear | Concerning external ear (Anki deck): | 1
+T | Auricle cartilage is yellow elastic | (Anki)
+F | EAM is widest at isthmus | Narrowest. (Anki)
+T | Vagus supplies posterior meatal skin | (Anki)
+F | Lobule contains cartilage | Fibrofatty. (Anki)
+
+# Middle ear | Concerning walls (Anki deck): | 1
+T | Floor is thin bone over jugular fossa | (Anki)
+F | Promontory lies on the lateral wall | Medial wall. (Anki)
+T | Aditus opens in posterior wall | (Anki)
+F | Anterior wall is the longest | Shortened. (Anki)
+
+# Ossicles | Concerning ossicles (Anki deck): | 1
+T | Chorda crosses medial to malleus neck | (Anki)
+F | Incus long limb articulates with malleus | With stapes via lentiform nodule. (Anki)
+T | Anterior malleolar ligament becomes sphenomandibular | (Anki)
+F | Stapes posterior crus is shorter | Longer, curved. (Anki)
+
+# Middle ear muscles | Concerning tensor/stapedius (Anki deck): | 1
+T | Tensor tympani relays not in otic ganglion | (Anki)
+F | Stapedius damps high-pitched sound | Low-pitched. (Anki)
+T | Stapedius tendon emerges from the pyramid | (Anki)
+F | Tensor tympani makes the drum less concave | More concave, tense. (Anki)
+
+# VII | Concerning facial canal (Anki deck): | 1
+T | VII doesn't enter the middle ear cavity | (Anki)
+F | Chorda leaves above the stapedius branch | Below; vertical part. (Anki)
+T | Chorda crosses pars flaccida | (Anki)
+F | Herpes vesicles on drum are vagal | Facial fibres. (Anki)
+
+# Tube | Concerning auditory tube (Anki deck): | 1
+T | Tensor palati lies outside pharyngobasilar fascia | (Anki)
+F | Levator palati arises outside pharynx | Inside. (Anki)
+T | Antrum is ~1 cm | (Anki)
+F | Antrum lies 5 mm deep to suprameatal triangle | 15 mm. (Anki)
+
+# Inner ear | Concerning osseous labyrinth (Anki deck): | 1
+T | Perilymph and endolymph don't communicate | (Anki)
+F | Cochlea has 3.5 turns | 2.75. (Anki)
+T | Vestibular aqueduct leaks no perilymph | (Anki)
+F | Utricle lies in spherical recess | Elliptical; saccule spherical. (Anki)
+
+# Semicircular canals | Concerning canals (Anki deck): | 1
+T | Anterior canal is perpendicular to petrous axis | (Anki)
+F | Canals open by six openings | Five. (Anki)
+T | Lateral canal is 30° off horizontal | (Anki)
+F | Membranous ducts fill the bony canals | Quarter calibre. (Anki)
+
+# Membranous | Concerning labyrinth (Anki deck): | 1
+T | Stria vascularis produces endolymph | (Anki)
+F | Maculae lie on saccule lateral wall | Medial wall saccule, floor utricle. (Anki)
+T | Otoliths are calcium carbonate | (Anki)
+F | Labyrinthine veins drain to straight sinus | Inferior petrosal. (Anki)
+
+# Vertebral canal | Concerning epidural (Anki deck): | 1
+T | Basivertebral veins feed the internal plexus | (Anki)
+F | The venous plexus has valves | None. (Anki)
+T | Plexus carries IVC overflow on coughing | (Anki)
+F | Spinal dura is attached to the laminae | To tectorial membrane and axis PLL. (Anki)
+
+# Spinal meninges | Concerning pia (Anki deck): | 1
+T | Filum terminale reaches coccyx back | (Anki)
+F | Denticulate is interrupted | Unbroken line. (Anki)
+T | Subarachnoid holds half the CSF | (Anki)
+F | Cord ends at L3 in adults | L1. (Anki)
+
+# Internal capsule | Concerning posterior capsule (Anki deck): | 1
+T | Retrolentiform contains optic radiation | (Anki)
+F | Auditory radiation is retrolentiform | Sublentiform. (Anki)
+T | Anterior commissure lies behind lamina terminalis | (Anki)
+F | Tuber cinereum controls posterior pituitary | Anterior. (Anki)
+
+# Carotid | Concerning ICA (Anki deck): | 1
+T | ICA has no cervical branches | (Anki)
+F | Carotid body is innervated by X only | IX mainly. (Anki)
+T | Glomus cells contain dopamine | (Anki)
+F | ICA starts medial to ECA | Lateral. (Anki)
+
+# IJV | Concerning IJV (Anki deck): | 1
+T | IJV ends beneath the SCM head interval | (Anki)
+F | IJV surface line is mastoid to sternum | Lobule to medial clavicle. (Anki)
+T | JVP is visible above clavicle at 45° | (Anki)
+F | Facial vein joins below cricoid | Near greater horn tip. (Anki)
+
+# Development | Concerning ossification (Anki deck): | 1
+T | Neural arch halves fuse by 2 years | (Anki)
+F | Neurocentral fuses at birth | 7 years. (Anki)
+T | Secondary centres appear after puberty | (Anki)
+T | Atlas anterior arch appears at 1 year | (Anki)

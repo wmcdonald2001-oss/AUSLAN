@@ -1,0 +1,198 @@
+## hn
+# Auditory | Concerning auditory pathway (Anki deck): | 1
+T | Cochlear nuclei project via the trapezoid body | (Anki)
+F | MGB fibres pass through the retrolentiform capsule | Sublentiform part. (Anki)
+T | Posterior ampulla nerve needs the foramen singulare | (Anki)
+F | Utricle and lateral duct nerves lie far apart | Close together; saccule/posterior far apart. (Anki)
+
+# Fascia | Concerning investing layer (Anki deck): | 1
+T | It splits to form the parotid capsule | (Anki)
+F | Suprasternal space contains the EJV | Anterior jugular veins. (Anki)
+T | Its deeper layer slings omohyoid to the clavicle | (Anki)
+F | Stylomandibular ligament runs styloid to coronoid | To angle of mandible. (Anki)
+
+# Fascia | Concerning prevertebral fascia (Anki deck): | 1
+T | It attaches to skull base in front of longus capitis | (Anki)
+F | Accessory nerve lies deep to prevertebral fascia | Superficial to it. (Anki)
+T | Pretracheal fascia blends with the fibrous pericardium | (Anki)
+F | Parapharyngeal space is bounded medially by parotid | Laterally by pterygoids and parotid. (Anki)
+
+# SCM | Concerning SCM (Anki deck): | 1
+T | SCM receives ipsilateral cortical innervation | (Anki)
+F | One SCM contraction gives ipsilateral rotation | Wry neck: face turns opposite. (Anki)
+T | Both SCMs mainly protract the head | (Anki)
+F | XI enters SCM below its midpoint | Upper part; emerges halfway down back border. (Anki)
+
+# Posterior triangle | Concerning floor (Anki deck): | 1
+T | Floor from above: semispinalis, splenius, levator scapulae | (Anki)
+F | Cervical plexus lies in the triangle proper | Under SCM, not in triangle. (Anki)
+T | Transverse cervical divides at levator scapulae | (Anki)
+F | Subclavian artery third part lies in front of the fascia | Behind it. (Anki)
+
+# Cervical plexus | Concerning branches (Anki deck): | 1
+T | Supraclavicular nerves reach the sternal angle | (Anki)
+F | Lesser occipital supplies the angle of mandible | Great auricular does. (Anki)
+T | Great auricular supplies parotid fascia deep layer | (Anki)
+F | Lateral supraclavicular reach the elbow | Halfway down deltoid. (Anki)
+
+# Strap muscles | Concerning suprahyoids (Anki deck): | 1
+T | Mylohyoids form the floor of the mouth | (Anki)
+F | Stylohyoid holds the digastric tendon down | Fascial sling to lesser horn. (Anki)
+T | Infrahyoids lie in the rectus plane | (Anki)
+F | Geniohyoid is visible in the neck | Hidden above mylohyoid. (Anki)
+
+# Strap muscles | Concerning infrahyoids (Anki deck): | 1
+T | Sternohyoids diverge around thyroid cartilage | (Anki)
+F | Omohyoid becomes tendinous over the CCA | Over IJV. (Anki)
+T | Posterior quarter of mylohyoid inserts on hyoid | (Anki)
+F | Mylohyoid nerve arises after the IAN enters the canal | Just before. (Anki)
+
+# Carotid sheath | Concerning ansa (Anki deck): | 1
+T | Ansa is embedded in front of the sheath | (Anki)
+F | Inferior root is C1 | C2,3. (Anki)
+T | Inferior root spirals from behind the IJV | (Anki)
+F | Right CCA arises from the arch | Brachiocephalic. (Anki)
+
+# Platysma | Concerning platysma (Anki deck): | 1
+T | It is panniculus carnosus | (Anki)
+F | Platysmas overlap below the hyoid | Converge above, overlap under chin. (Anki)
+T | It may relieve cervical vein pressure | (Anki)
+F | Platysma lies deep to the EJV | Covers it. (Anki)
+
+# Submandibular | Concerning gland (Anki deck): | 1
+T | Wharton's duct is 5 cm | (Anki)
+F | Facial artery hooks over gland anteriorly | Posteriorly to reach face at masseter. (Anki)
+T | Secretomotor fibres originate in superior salivary nucleus | (Anki)
+F | Duct runs between hyoglossus and genioglossus first | Mylohyoid and hyoglossus first. (Anki)
+
+# ECA | Concerning ECA (Anki deck): | 1
+T | ECA begins medial to the ICA | (Anki)
+F | IJV stays lateral to ECA | Lateral then posterior. (Anki)
+T | XII lies between facial vein and ECA | (Anki)
+F | ECA gives six branches inside the parotid | Before entering. (Anki)
+
+# ECA | Concerning branches (Anki deck): | 1
+T | Occipital's upper SCM branch guides to XI | (Anki)
+F | Lingual loops below greater horn | Above, deep to hyoglossus. (Anki)
+T | Stylomastoid branch supplies stapedius | (Anki)
+F | Ascending pharyngeal arises laterally | Medial side. (Anki)
+
+# Carotid | Concerning sinus and body (Anki deck): | 1
+T | Carotid body lies behind the bifurcation | (Anki)
+F | Carotid sinus is a chemoreceptor | Baroreceptor; body chemo. (Anki)
+T | Carotid exposure needs facial vein ligation | (Anki)
+F | IJV leaves the anterior jugular compartment | Posterior compartment. (Anki)
+
+# Prevertebral | Concerning longus (Anki deck): | 1
+T | Longus capitis arises from C3–6 anterior tubercles | (Anki)
+F | Rectus capitis anterior runs to the occipital condyle back | Lateral mass atlas to front of foramen magnum. (Anki)
+T | Longus colli lower fibres run C5–6 to T1–3 | (Anki)
+F | Pyramidal space is between longus capitis and scalenus medius | Longus colli and scalenus anterior. (Anki)
+
+# Sympathetic trunk | Concerning cervical ganglia (Anki deck): | 1
+T | Superior ganglion lies on atlas and axis | (Anki)
+F | Inferior ganglion lies in front of vertebral artery | Behind its commencement. (Anki)
+T | Superior ganglion grey rami go to C1–4 | (Anki)
+F | Middle ganglion supplies C7–8 | C5–6. (Anki)
+
+# Scalenus anterior | Concerning relations (Anki deck): | 1
+T | Phrenic is plastered by prevertebral fascia | (Anki)
+F | Thoracic duct lies behind the fascia | Further forward, anterior. (Anki)
+T | Subclavian vein is anterior to the fascia, free to dilate | (Anki)
+F | Ansa subclavia passes behind subclavian | Anterior. (Anki)
+
+# Scalenes | Concerning scalenus medius (Anki deck): | 1
+T | Scalenus medius arises from all cervical posterior tubercles | (Anki)
+F | Scalenus posterior inserts on rib 1 | Outer second rib. (Anki)
+T | Pleural dome attaches to suprapleural membrane | (Anki)
+F | Dorsal scapular runs behind scalenus medius | In front, through plexus. (Anki)
+
+# Face | Concerning buccinator (Anki deck): | 1
+T | Raphe interdigitates with superior constrictor | (Anki)
+F | Facial nerve divides after entering the parotid | Just before. (Anki)
+T | Marginal mandibular lies below angle in 20% | (Anki)
+F | Cervical branch passes forward above the mandible | Vertically down behind mandible. (Anki)
+
+# Face sensory | Concerning cutaneous (Anki deck): | 1
+T | V1 has 5, V2 and V3 3 cutaneous branches | (Anki)
+F | Lower eyelid is V1 | V2. (Anki)
+T | Zygomaticotemporal supplies hairless temple | (Anki)
+F | Buccal skin area is above zygomatic bone | Thumbprint below it. (Anki)
+
+# Scalp | Concerning scalp (Anki deck): | 1
+T | Scalp arteries attach to deep dermis | (Anki)
+F | Frontalis has a bony attachment | Only occipitalis. (Anki)
+T | Occipitalis arises from highest nuchal line | (Anki)
+F | Emissary veins never thrombose retrogradely | Potential for retrograde thrombosis. (Anki)
+
+# Scalp | Concerning veins and nerves (Anki deck): | 1
+T | Facial vein is third IJV tributary | (Anki)
+F | Retromandibular forms from facial and pterygoid veins | Superficial temporal and maxillary. (Anki)
+T | Greater occipital supplies posterior scalp to vertex | (Anki)
+F | Superficial temporal runs in front of TMJ | Behind it. (Anki)
+
+# Masseter | Concerning masseter (Anki deck): | 1
+T | Masseter has three heads | (Anki)
+F | Deep part is the largest | Superficial. (Anki)
+T | Temporalis posterior fibres are horizontal | (Anki)
+F | Masseter retracts mandible | Elevates and protracts. (Anki)
+
+# Parotid | Concerning parotid (Anki deck): | 1
+T | Upper pole adheres to EAM cartilage | (Anki)
+F | ECA enters via the lateral surface | Deep (posteromedial) surface. (Anki)
+T | Facial nerve is most superficial content | (Anki)
+F | Lateral surface is concave | Almost flat. (Anki)
+
+# PPF | Concerning boundaries (Anki deck): | 1
+T | Medial wall is palatine bone with sphenopalatine foramen | (Anki)
+F | Anterior wall is pterygoid process | Posterior wall of maxilla. (Anki)
+T | Infraorbital runs laterally 1 cm in IOF | (Anki)
+F | V2 meningeal supplies posterior MCF | Front half. (Anki)
+
+# Ganglion | Concerning PPG branches (Anki deck): | 1
+T | Zygomatic branch returns lacrimal fibres | (Anki)
+F | Nasopalatine runs on the lateral wall | Septum to incisive canal. (Anki)
+T | Lesser palatines emerge behind palatine crest | (Anki)
+F | Orbital branch supplies the frontal sinus | Periosteum, orbitalis, sphenoid/ethmoid. (Anki)
+
+# Nose | Concerning meatuses (Anki deck): | 1
+T | Sphenoid opens into sphenoethmoidal recess | (Anki)
+F | Nasolacrimal duct opens in middle meatus | Inferior meatus. (Anki)
+T | Inferior concha is longest | (Anki)
+F | Superior meatus receives frontal sinus | Middle meatus. (Anki)
+
+# Sinuses | Concerning paranasal (Anki deck): | 1
+T | Maxillary ostium is high, ill-placed | (Anki)
+F | Maxillary floor is above nasal floor | Lower. (Anki)
+T | Frontal sinus is migrated anterior ethmoid cells | (Anki)
+F | Sphenoid sinuses are symmetrical | Usually asymmetrical. (Anki)
+
+# Tongue | Concerning muscles (Anki deck): | 1
+T | Palatoglossus is not supplied by XII | Pharyngeal plexus. (Anki)
+F | Hyoglossus superficial relations are XII, duct, lingual from below | Lingual, duct, XII from above. (Anki)
+T | Second arch is overgrown in the tongue | (Anki)
+F | Vallecula mucosa is supplied by IX | Internal laryngeal. (Anki)
+
+# Lingual | Concerning lingual nerve (Anki deck): | 1
+T | Lingual dips under the submandibular duct | (Anki)
+F | Lingual stays below the duct throughout | Crosses under it. (Anki)
+T | Submandibular ganglion hangs from lingual | (Anki)
+F | Lingual supplies only buccal gum | Lingual gum. (Anki)
+
+# Pharynx | Concerning wall (Anki deck): | 1
+T | Pharyngobasilar fascia attaches to the pharyngeal tubercle | (Anki)
+F | Superior constrictor reaches hyoid | Medial plate, hamulus, raphe, mandible. (Anki)
+T | Inferior constrictor has thyro- and cricopharyngeus | (Anki)
+F | Salpingopharyngeus arises from palatine bone | Auditory tube cartilage. (Anki)
+
+# Palate | Concerning palatal muscles (Anki deck): | 1
+T | Palatopharyngeus is innermost pharyngeal muscle | (Anki)
+F | Levator palati arises from the scaphoid fossa | Petrous apex quadrate area. (Anki)
+T | Tensor palati is V3 via medial pterygoid nerve | (Anki)
+F | Levator forms a horizontal sheet | V-shaped sling. (Anki)
+
+# Larynx | Concerning larynx (Anki deck): | 1
+T | Three unpaired cartilages: thyroid, cricoid, epiglottis | (Anki)
+F | Cricothyroid is supplied by recurrent laryngeal | External laryngeal. (Anki)
+T | Quadrangular membrane is intrinsic | (Anki)
+T | Gag reflex efferent is vagus | Afferent IX to NTS. (Anki)
