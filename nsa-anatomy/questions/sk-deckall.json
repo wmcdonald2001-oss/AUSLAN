@@ -2381,6 +2381,35 @@
    "src": "Your Anki deck (every card)"
   },
   {
+   "t": "Petrous ridge",
+   "y": 1,
+   "s": "Concerning the upper surface of the petrous bone (Anki deck):",
+   "o": [
+    [
+     "At its junction with the side wall of the skull it is grooved by the inferior temporal gyrus",
+     1,
+     "As worded in Last's. (Anki)"
+    ],
+    [
+     "The arcuate eminence lies lateral to the groove for the inferior temporal gyrus",
+     0,
+     "Medial to it. (Anki)"
+    ],
+    [
+     "The arcuate eminence is made by the anterior semicircular canal",
+     1,
+     "(Anki)"
+    ],
+    [
+     "Medial to the arcuate eminence the petrous bone passes forwards and laterally at 45°",
+     0,
+     "Forwards and medially. (Anki)"
+    ]
+   ],
+   "d": 1,
+   "src": "Your Anki deck (every card)"
+  },
+  {
    "t": "Ethmoid",
    "y": 1,
    "s": "Concerning the ethmoid (Anki deck):",

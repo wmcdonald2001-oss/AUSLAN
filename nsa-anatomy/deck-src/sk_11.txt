@@ -142,3 +142,9 @@ T | Squamous fuses with jugulars end of second year | (Anki)
 F | Jugular parts fuse with basiocciput at year 2 | Sixth year. (Anki)
 T | Basiocciput fuses with basisphenoid at 25 | (Anki)
 F | Parietal sigmoid groove is anterosuperior | Posteroinferior angle. (Anki)
+
+# Petrous ridge | Concerning the upper surface of the petrous bone (Anki deck): | 1
+T | At its junction with the side wall of the skull it is grooved by the inferior temporal gyrus | As worded in Last's. (Anki)
+F | The arcuate eminence lies lateral to the groove for the inferior temporal gyrus | Medial to it. (Anki)
+T | The arcuate eminence is made by the anterior semicircular canal | (Anki)
+F | Medial to the arcuate eminence the petrous bone passes forwards and laterally at 45° | Forwards and medially. (Anki)
