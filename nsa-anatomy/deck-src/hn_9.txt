@@ -108,7 +108,7 @@ T | Anterior malleolar ligament becomes sphenomandibular | (Anki)
 F | Stapes posterior crus is shorter | Longer, curved. (Anki)
 
 # Middle ear muscles | Concerning tensor/stapedius (Anki deck): | 1
-T | Tensor tympani relays not in otic ganglion | (Anki)
+T | Nerve to tensor tympani passes the otic ganglion without relaying | From nerve to medial pterygoid. (Anki)
 F | Stapedius damps high-pitched sound | Low-pitched. (Anki)
 T | Stapedius tendon emerges from the pyramid | (Anki)
 F | Tensor tympani makes the drum less concave | More concave, tense. (Anki)

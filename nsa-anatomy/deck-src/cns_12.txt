@@ -1,0 +1,168 @@
+## cns
+# Pons | Concerning pons surface (Anki deck): | 1
+T | SCA curls round the upper pons | (Anki)
+F | Superior medullary velum is grey matter | Thin white matter. (Anki)
+T | Upper pons has a closed rectangular fourth ventricle | (Anki)
+F | Flocculus lies medial at the pons | Most laterally. (Anki)
+
+# Pons | Concerning nuclei (Anki deck): | 1
+T | Trigeminal motor nucleus is in the upper pons | (Anki)
+F | Facial nucleus forms the facial colliculus | Abducent nucleus + VII fibres do. (Anki)
+T | Superior salivary nucleus lies beside VII nucleus | (Anki)
+F | Trapezoid body is vestibular | Auditory. (Anki)
+
+# Medulla | Concerning surface (Anki deck): | 1
+T | Olive overlies inferior olivary nucleus | (Anki)
+F | IX–XI rootlets emerge medial to olive | Lateral (behind). (Anki)
+T | Obex marks the cervicomedullary junction | (Anki)
+F | Obex lies at C2 in Chiari 2 normally | Lower in low tonsils; normally foramen magnum. (Anki)
+
+# Medulla | Concerning nuclei (Anki deck): | 1
+T | Dorsal vagal nucleus lies under the vagal trigone | (Anki)
+F | Dorsal vagal nucleus has afferent cells | Motor only (modern view). (Anki)
+T | NTS upper part gets chorda taste | (Anki)
+F | Olivocerebellar fibres stay ipsilateral | Decussate to ICP. (Anki)
+
+# Medulla | Concerning reticular (Anki deck): | 1
+T | Accessory cuneate gives cuneocerebellar fibres | (Anki)
+F | Reticular formation lacks cortical input | Gets ipsilateral cortical input. (Anki)
+T | Medial medullary syndrome: ipsilateral tongue, contralateral hemiplegia | (Anki)
+F | Lateral medullary spares ambiguus | Paralyses vocal fold. (Anki)
+
+# Corticospinal | Concerning pyramids (Anki deck): | 1
+T | Only 40% of fibres come from MsI | (Anki)
+F | 50% cross in the decussation | 85%. (Anki)
+T | Corticopontine fibres arise from all four lobes | (Anki)
+F | Superior peduncles decussate at superior colliculus | Inferior colliculus level. (Anki)
+
+# Lemnisci | Concerning ascending (Anki deck): | 1
+T | Medial lemniscus rotates as it ascends | (Anki)
+F | Spinal tract of V carries touch | Pain and temperature. (Anki)
+T | Trigeminal lemniscus joins the medial lemniscus | (Anki)
+F | Spinocerebellar tracts lie medially in medulla | Lateral margin. (Anki)
+
+# Fourth ventricle | Concerning roof (Anki deck): | 1
+T | Roof is tent-shaped | (Anki)
+F | Luschka is median | Lateral; Magendie median. (Anki)
+T | Plexus begins at the lateral aperture via PICA | (Anki)
+F | Aperture block causes no hydrocephalus | It does. (Anki)
+
+# Fourth ventricle | Concerning floor (Anki deck): | 1
+T | Locus caeruleus is bluish | (Anki)
+F | Medullary striae cross the narrowest part | Widest. (Anki)
+T | Hypoglossal trigone lies medially | (Anki)
+F | Vagal triangle apex points down | Upwards. (Anki)
+
+# CSF | Concerning CSF (Anki deck): | 1
+T | CSF volume ~130 ml | (Anki)
+F | CSF production is 150 ml/day | Over 500 ml. (Anki)
+T | Some CSF drains via the cribriform plate | (Anki)
+F | Arterial pressure strongly affects CSF pressure | Venous does. (Anki)
+
+# Nuclei | Concerning cranial nuclei (Anki deck): | 1
+T | Oculomotor nucleus lies level with superior colliculus | (Anki)
+F | Trochlear nucleus lies level with superior colliculus | Inferior colliculus. (Anki)
+T | Inferior salivary nucleus is in lower pons | (Anki)
+F | Hypoglossal nucleus is in lower pons | Upper medulla. (Anki)
+
+# Brain death | Concerning criteria (Anki deck): | 1
+T | Corneal reflex tests V–VII pontine links | (Anki)
+F | Gag reflex tests III | IX and X. (Anki)
+T | Supraorbital pressure tests V–VII | (Anki)
+F | Apnoea test uses low CO2 | Raised arterial CO2. (Anki)
+
+# Cerebellum | Concerning surface (Anki deck): | 1
+T | Horizontal fissure has no functional significance | (Anki)
+F | Primary fissure is on the inferior surface | Superior surface. (Anki)
+T | Vallecula lodges the inferior vermis | (Anki)
+F | Paraflocculus is big in man | Slender; huge in marine mammals. (Anki)
+
+# Cerebellum | Concerning parts (Anki deck): | 1
+T | Flocculonodular lobe is archaeocerebellum | (Anki)
+F | Archaeocerebellar lesions cause tremor | Drunk gait; no tremor. (Anki)
+T | Palaeocerebellar lesions increase reflexes | (Anki)
+F | Neocerebellum lies in front of the primary fissure | Behind it. (Anki)
+
+# Cerebellum | Concerning nuclei (Anki deck): | 1
+T | Dentate resembles inferior olive | (Anki)
+F | Emboliform lies lateral to dentate hilum | Medial. (Anki)
+T | Basket cells surround Purkinje cells | (Anki)
+F | Purkinje dendrites branch in many planes | One plane. (Anki)
+
+# Cerebellum | Concerning fibres (Anki deck): | 1
+T | Card: climbing fibres are terminals of pontine and vestibular fibres | As worded in the card. (Anki)
+F | Incoming fibres go to subcortical nuclei first | To cortex. (Anki)
+T | Superior peduncle carries anterior spinocerebellar | (Anki)
+F | Middle peduncle is mainly efferent | Afferent pontocerebellar. (Anki)
+
+# Cerebellar arteries | Concerning supply (Anki deck): | 1
+T | PICA supplies the fourth ventricle plexus | (Anki)
+F | SCA supplies the under surface | Superior surface. (Anki)
+T | Perforating cerebellar branches are end arteries | (Anki)
+F | AICA arises from the upper basilar | Lower pons. (Anki)
+
+# Spinal cord | Concerning extent (Anki deck): | 1
+T | At birth conus lies at L3 | (Anki)
+F | Cervical enlargement corresponds to vertebrae C5–T1 | C3–T1 vertebrae; segments C5–T1. (Anki)
+T | DRG lies in the intervertebral foramen | (Anki)
+F | Fetal cord ends at L1 | S2. (Anki)
+
+# Spinal cord | Concerning grey matter (Anki deck): | 1
+T | Lateral horn spans T1–L2 | (Anki)
+F | Lamina II is nucleus proprius | Substantia gelatinosa; III–VI proprius. (Anki)
+T | Lamina IX has alpha and gamma motor neurons | (Anki)
+F | Thoracic nucleus is in lamina IX | Lamina VII. (Anki)
+
+# Posterior columns | Concerning tests (Anki deck): | 1
+T | Romberg tests posterior columns | (Anki)
+F | Two points 10 mm apart are distinguished on finger pads | 3 mm. (Anki)
+T | Lowest segments lie nearest midline | (Anki)
+F | Cerebellar ataxia worsens greatly with eyes closed | Little difference. (Anki)
+
+# Anterolateral | Concerning pain tract (Anki deck): | 1
+T | Tract starts from laminae I and V | (Anki)
+F | Sacral fibres lie most medially | Most laterally. (Anki)
+T | 90% of fibres synapse in reticular formation | (Anki)
+F | Lissauer's tract is in the anterior horn | Tip of posterior horn. (Anki)
+
+# Pain | Concerning modulation (Anki deck): | 1
+T | Rubbing reduces pain via Ia fibres | (Anki)
+F | Enkephalins are absent from gelatinous substance | Present. (Anki)
+T | Cordotomy pain often returns | Plasticity. (Anki)
+F | C fibres are fast pain | Slow; A-delta fast. (Anki)
+
+# Spinocerebellar | Concerning tracts (Anki deck): | 1
+T | Anterior spinocerebellar crosses twice | (Anki)
+F | Posterior spinocerebellar crosses | Ipsilateral. (Anki)
+T | Cervical proprioception uses cuneocerebellar | (Anki)
+F | Anterior tract enters via ICP | Superior peduncle. (Anki)
+
+# Corticospinal | Concerning lateral tract (Anki deck): | 1
+T | 98% synapse with interneurons | (Anki)
+F | 50% end on motor neurons | 2% from Betz. (Anki)
+T | Over half supply the upper limb | (Anki)
+F | Anterior corticospinal is important | Relatively unimportant. (Anki)
+
+# Extrapyramidal | Concerning tracts (Anki deck): | 1
+T | Medial reticulospinal is pontine | (Anki)
+F | Vestibulospinal affects distal hand muscles | Trunk and girdle. (Anki)
+T | Descending sympathetic tract lies near lateral horn | (Anki)
+F | Pure pyramidal lesion gives classic spasticity | Hypotonia; spasticity is extrapyramidal. (Anki)
+
+# Spinal arteries | Concerning supply (Anki deck): | 1
+T | Anterior spinal is single midline | (Anki)
+F | Posterior spinal is single | Usually paired/double. (Anki)
+T | Adamkiewicz is the largest feeder | (Anki)
+F | Radicular feeders are constant in number | Highly variable. (Anki)
+
+# Cord injury | Concerning syndromes (Anki deck): | 1
+T | Above T10 there's no effective cough | (Anki)
+F | Transection paralysis stays flaccid | Becomes spastic. (Anki)
+T | Perianal sensation tests completeness | (Anki)
+F | Anterior spinal syndrome loses touch | Spares posterior columns. (Anki)
+
+# Development | Concerning laminae (Anki deck): | 1
+T | Sulcus limitans separates alar and basal | (Anki)
+F | Somatic cells lie nearest sulcus limitans | Autonomic. (Anki)
+T | Branchial column lies between visceral and somatic | (Anki)
+T | Olfactory structures are limbic | (Anki)

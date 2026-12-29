@@ -1,0 +1,192 @@
+## cns
+# Cerebrum | Concerning surfaces (Anki deck): | 1
+T | Medial surface lies flat against the falx | (Anki)
+F | Orbital surface is convex | Slightly concave from ACF impression. (Anki)
+T | Hemispheres are joined below by cerebral peduncles | (Anki)
+F | CSF is produced in the subarachnoid space | Choroid plexuses in ventricles. (Anki)
+
+# Sulci | Concerning lateral surface (Anki deck): | 1
+T | Opercula cover the insula | (Anki)
+F | Parietal lobe is divided by a vertical sulcus | Transverse (intraparietal) sulcus into lobules. (Anki)
+T | Occipital lobe is divided by an imaginary line | From parieto-occipital sulcus to preoccipital notch. (Anki)
+F | Cuneus lies on lateral occipital surface | Wedge on medial surface. (Anki)
+
+# Inferior surface | Concerning gyri (Anki deck): | 1
+T | Gyrus rectus is along the medial orbital margin | (Anki)
+F | Parahippocampal gyrus is lateral to collateral sulcus | Medial. (Anki)
+T | Occipitotemporal sulcus lies lateral to collateral | (Anki)
+F | Tuber cinereum lies in front of the chiasma | Behind. (Anki)
+
+# Basal nuclei | Concerning nuclei (Anki deck): | 1
+T | Caudate is comma-shaped | (Anki)
+F | Putamen joins caudate only in the tail | Head by grey bridges. (Anki)
+T | Claustrum lies lateral to putamen | (Anki)
+F | Amygdala is always included in basal nuclei | Often placed in limbic. (Anki)
+
+# Basal nuclei | Concerning connections (Anki deck): | 1
+T | Pallidum is the output side | (Anki)
+F | Striatum projects directly to thalamus | Pallidum does. (Anki)
+T | Ansa lenticularis loops around the capsule | Fasciculus passes through. (Anki)
+F | Parkinsonism has increased nigrostriatal dopamine | Decreased. (Anki)
+
+# White matter | Concerning fibres (Anki deck): | 1
+T | Three fibre groups: commissural, association, projection | (Anki)
+F | Corpus callosum has 10 million fibres | 100 million. (Anki)
+T | Corticopontine fibres are the largest capsule group | ~20 million. (Anki)
+F | Forceps minor is from the splenium | Genu; major from splenium. (Anki)
+
+# Internal capsule | Concerning parts (Anki deck): | 1
+T | Anterior limb contains frontopontine fibres | (Anki)
+F | Genu contains corticospinal fibres | Corticonuclear. (Anki)
+T | Frontal eye field fibres probably use anterior limb | (Anki)
+F | Corticospinal fibres lie in front of corticonuclear | Behind. (Anki)
+
+# Corpus callosum | Concerning parts (Anki deck): | 1
+T | It starts at the anterior commissure | (Anki)
+F | Rostrum follows the genu | Rostrum, genu, body, splenium. (Anki)
+T | Tapetum forms inferior horn lateral wall | (Anki)
+F | Splenium fibres go to frontal lobe | Occipital. (Anki)
+
+# Cortex | Concerning MsI (Anki deck): | 1
+T | MsI includes motor and premotor | (Anki)
+F | MsII mainly initiates movements | Postural; MsI initiates. (Anki)
+T | Leg area extends to medial surface | (Anki)
+F | Body representation in MsI is upright | Upside down. (Anki)
+
+# Speech | Concerning speech areas (Anki deck): | 1
+T | Broca's is areas 44 and 45 | (Anki)
+F | Broca lesion paralyses laryngeal muscles | Word-finding difficulty only. (Anki)
+T | Auditory area receives MGB fibres | (Anki)
+F | Frontal eye field lies in occipital lobe | Middle frontal gyrus. (Anki)
+
+# Visual | Concerning visual cortex (Anki deck): | 1
+T | Stria of Gennari marks striate cortex | (Anki)
+F | Macula is represented anteriorly | Posterior end. (Anki)
+T | Each visual area receives its own half of each retina | (Anki)
+F | Optic nerve has neurilemma | CNS white matter; no neurilemma. (Anki)
+
+# Optic | Concerning optic pathway (Anki deck): | 1
+T | Nasal fibres decussate at the chiasma | (Anki)
+F | Right tract has left half of each retina | Right halves; left visual field. (Anki)
+T | Superior brachium bypasses LGB to superior colliculus | (Anki)
+F | Tectospinal tracts arise from LGB | Superior colliculus. (Anki)
+
+# Limbic | Concerning olfactory and hippocampus (Anki deck): | 1
+T | Mitral cells are in the olfactory bulb | (Anki)
+F | Olfactory fibres relay in thalamus first | Unique: direct to cortex. (Anki)
+T | Alveus thickens into the fimbria | (Anki)
+F | Induseum griseum lies under the corpus callosum | On its upper surface. (Anki)
+
+# Fornix | Concerning Papez (Anki deck): | 1
+T | Fornix is the great hippocampal efferent | (Anki)
+F | Mamillothalamic tract runs to medial dorsal nucleus | Anterior nucleus. (Anki)
+T | Anterior thalamus projects to cingulate gyrus | (Anki)
+T | Fornix columns arch down in front of the thalami | (Anki)
+
+# Ventricles | Concerning CSF (Anki deck): | 1
+T | Lateral ventricle plexuses secrete the bulk of CSF | (Anki)
+F | Choroid plexus contains grey matter | Pia and ependyma only. (Anki)
+T | Only apertures are in fourth ventricle roof | (Anki)
+F | Fourth plexus is continuous with third | Separate. (Anki)
+
+# Lateral ventricle | Concerning walls (Anki deck): | 1
+T | Calcar avis is from calcarine sulcus | (Anki)
+F | Anterior horn floor is thalamus | Caudate head; body floor is thalamus+caudate. (Anki)
+T | Stria terminalis runs in thalamostriate groove | (Anki)
+F | Fornix is a floor structure | Roof that collapsed. (Anki)
+
+# Lateral ventricle | Concerning inferior horn (Anki deck): | 1
+T | Amygdala lies at tail of caudate | (Anki)
+F | Inferior horn is closed medially by tapetum | Laterally. (Anki)
+T | Bulb of posterior horn is from forceps major | (Anki)
+F | Hippocampus forms the inferior horn roof | Floor; tail of caudate in roof. (Anki)
+
+# Third ventricle | Concerning walls (Anki deck): | 1
+T | Lamina terminalis is the anterior wall | (Anki)
+F | Cavum septum pellucidum is a fifth ventricle | No connection; misnomer. (Anki)
+T | Interthalamic adhesion is in 60% | (Anki)
+F | Hypothalamic groove runs to the pineal | To aqueduct from foramen. (Anki)
+
+# Hypothalamus | Concerning hypothalamus (Anki deck): | 1
+T | Subthalamic nucleus is lens-shaped medial to capsule | (Anki)
+F | Supraoptic nucleus controls the anterior pituitary | Posterior (ADH). (Anki)
+T | Hypothalamus axons reach spinal sympathetics | (Anki)
+F | Subthalamus is rostral hypothalamus | Caudal, merging with midbrain. (Anki)
+
+# Epithalamus | Concerning pineal (Anki deck): | 1
+T | Pineal calcifies after 40 | (Anki)
+F | Pineal has a blood–brain barrier | One of few without. (Anki)
+T | Habenular commissure joins medullary striae | (Anki)
+F | Pineal is 2 cm long | <0.5 cm. (Anki)
+
+# Thalamus | Concerning thalamus (Anki deck): | 1
+T | MGB relays auditory impulses | (Anki)
+F | Pulvinar is the anterior pole | Posterior surface. (Anki)
+T | VP nucleus receives lemnisci | (Anki)
+F | Anterior nucleus gets dentate input | Lateral nucleus does. (Anki)
+
+# Tela | Concerning tela choroidea (Anki deck): | 1
+T | Tela is two layers of pia | (Anki)
+F | Anterior choroidal enters at the interventricular foramen | Distal end of choroid fissure. (Anki)
+T | Choroid fissure is C-shaped | (Anki)
+F | Third ventricle plexus is large | Small pair. (Anki)
+
+# Development | Concerning forebrain (Anki deck): | 1
+T | Corpus callosum grows forward then back | (Anki)
+F | Fornix is commissural | Association fibres. (Anki)
+T | Insula is buried by the neopallium | (Anki)
+F | Internal capsule fibres bypass the caudate | They split striatum into caudate and putamen. (Anki)
+
+# Arteries | Concerning cerebral arteries (Anki deck): | 1
+T | Penetrating arteries are end arteries | (Anki)
+F | Aneurysms are commonest on basilar part | Carotid part. (Anki)
+T | Brain capillaries lack fenestrations | (Anki)
+F | Posterior pituitary has a BBB | No barrier. (Anki)
+
+# MCA/ACA | Concerning territories (Anki deck): | 1
+T | ACA supplies leg and perineum areas | Including micturition. (Anki)
+F | MCA supplies the medial surface | ACA does. (Anki)
+T | ICA occlusion may be silent | (Anki)
+F | PCA is always from basilar | May be from ICA (embryonic). (Anki)
+
+# Perforators | Concerning striate arteries (Anki deck): | 1
+T | Heubner is from ACA | (Anki)
+F | Artery of cerebral haemorrhage is from ACA | MCA. (Anki)
+T | Anterior choroidal passes below optic tract | (Anki)
+T | Macular field may be spared in PCA occlusion | (Anki)
+
+# Veins | Concerning cerebral veins (Anki deck): | 1
+T | Veins don't follow arteries | (Anki)
+F | Superficial middle cerebral vein runs to SSS | Cavernous sinus. (Anki)
+T | Basal vein runs from APS to great vein | (Anki)
+F | Internal cerebral forms at the pineal | Interventricular foramen. (Anki)
+
+# Cortex | Concerning layers (Anki deck): | 1
+T | Cortex has six layers | (Anki)
+F | Betz cells are in layer III | Layer V. (Anki)
+T | CNS myelin is from oligodendrocytes | (Anki)
+F | Layer IV is pyramidal | Internal granular. (Anki)
+
+# Brainstem | Concerning extent (Anki deck): | 1
+T | Brainstem reaches C1 | (Anki)
+F | Eighth nerve nuclei are purely pontine | Overlap pons and medulla. (Anki)
+T | Reticular centres are not anatomically discrete | (Anki)
+F | Midbrain lies wholly above the tentorium | Mostly in PCF. (Anki)
+
+# Midbrain | Concerning surface (Anki deck): | 1
+T | Pineal overlies the superior colliculi | (Anki)
+F | IV emerges in front of the inferior colliculus | Behind it. (Anki)
+T | IV is the smallest cranial nerve | (Anki)
+F | III exits the lateral crus | Medial. (Anki)
+
+# Midbrain | Concerning nuclei (Anki deck): | 1
+T | Many substantia nigra cells contain melatonin | As worded in Last's. (Anki)
+F | Red nucleus is important in man | Little significance. (Anki)
+T | Mesencephalic nucleus holds first-order cells in CNS | (Anki)
+F | Superior colliculus gets cochlear input | Retinal; inferior cochlear. (Anki)
+
+# Pons | Concerning pons (Anki deck): | 1
+T | Basilar groove isn't made by the artery | Pontine nuclei bulges. (Anki)
+F | Midbrain is supplied by AICA | PCA and SCA. (Anki)
+T | Pons lies on the clivus | (Anki)
+T | V roots pass below the tentorium | (Anki)
