@@ -1,0 +1,138 @@
+## cns
+# Speech areas | Concerning the speech areas (Anki deck): | 1
+T | Broca's area is areas 44 and 45 | Centred on the pars triangularis. (Anki)
+F | Damage to Broca's area paralyses laryngeal muscles | It causes motor aphasia without laryngeal paralysis. (Anki)
+T | Wernicke's area extends into the lower parietal lobe | From posterior superior and middle temporal gyri. (Anki)
+F | Wernicke's area is needed for producing words but not understanding | Its integrity is needed for understanding speech. (Anki)
+
+# Cortical areas | Concerning cortical areas (Anki deck): | 1
+T | The frontal eye field lies in the middle frontal gyrus (areas 6, 8, 9) | (Anki)
+F | SmI is associated mainly with pain and temperature | SmII is; SmI is touch, kinaesthesia, vibration. (Anki)
+T | The cortex is needed to localise pain | Appreciation may occur at thalamic level. (Anki)
+F | The gustatory area lies in the superior temporal gyrus | In the lower postcentral gyrus (frontoparietal operculum). (Anki)
+
+# Cortical areas | Concerning auditory and olfactory cortex (Anki deck): | 1
+T | The auditory area (41, 42) is in the anterior transverse temporal gyrus | (Anki)
+F | The auditory association area is area 17 | It is area 22. (Anki)
+T | A unilateral auditory cortex lesion does not cause deafness | Cochleae are bilaterally represented. (Anki)
+F | The olfactory area lies in the gyrus rectus | In the uncus and adjacent cortex. (Anki)
+
+# Visual cortex | Concerning the visual cortex (Anki deck): | 1
+T | Area 17 extends about 1 cm onto the lateral surface to the lunate sulcus | (Anki)
+F | Area 17 lies on the upper lip only of the anterior calcarine sulcus | The lower lip anteriorly; both lips posteriorly. (Anki)
+T | The stria of Gennari gives the name striate cortex | (Anki)
+F | The visual association areas are 17 and 18 | 18 and 19. (Anki)
+
+# Visual cortex | Concerning visual mapping (Anki deck): | 1
+T | Upper and lower visual fields are crossed in the cortex | (Anki)
+F | The temporal visual field projects to the temporal retina | To the nasal retina. (Anki)
+T | Retinal ganglion cells are one per cone, one per 80 rods | (Anki)
+F | Retinal bipolar cells correspond to second-order CNS neurons | They correspond to posterior root ganglion cells; ganglion cells are second-order. (Anki)
+
+# Optic nerve | Concerning the optic nerve (Anki deck): | 1
+T | The optic nerve is a tract of white matter with no effective regeneration | (Anki)
+F | Dura and arachnoid accompany the nerve to the chiasma | They leave it at the optic foramen; pia continues. (Anki)
+T | The chiasma attaches to the anterior floor of the third ventricle | (Anki)
+F | The right optic tract carries the temporal field of the right eye | It carries the right eye's nasal field and the left eye's temporal field. (Anki)
+
+# Optic tract | Concerning the optic tract (Anki deck): | 1
+T | Common sensation reaches the opposite cortex by complete decussation of second-order neurons | (Anki)
+F | The superior brachium enters the lateral geniculate body | It passes between the geniculate bodies to colliculus and pretectum. (Anki)
+T | The optic tract is supplied chiefly by the anterior choroidal and posterior communicating arteries | (Anki)
+F | The chiasma is supplied chiefly by the posterior cerebral artery | By the anterior cerebral. (Anki)
+
+# Lateral geniculate body | Concerning the LGB (Anki deck): | 1
+T | The LGB lies below the pulvinar | (Anki)
+F | The LGB has four layers | It has six. (Anki)
+T | The optic radiation is also called the geniculocalcarine tract | (Anki)
+F | Ipsilateral temporal fibres synapse in layers 1, 4, 6 | Layers 2, 3, 5. (Anki)
+
+# Light reflexes | Concerning light reflexes (Anki deck): | 1
+T | Superior colliculi are united by the posterior commissure | Making reflexes usually bilateral. (Anki)
+F | Pupillary light fibres synapse in the superior colliculus | They pass to each pretectal nucleus. (Anki)
+T | The pretectal nucleus lies under the upper lateral margin of the superior colliculus | (Anki)
+F | An Argyll Robertson pupil fails to constrict on accommodation | Light reaction is lost; accommodation preserved. (Anki)
+
+# Limbic system | Concerning the limbic system (Anki deck): | 1
+T | The septal and piriform areas near the lamina terminalis are limbic | (Anki)
+F | There is universal agreement on limbic components | There is none. (Anki)
+T | The insula and cingulate gyrus are listed as limbic | (Anki)
+F | Olfactory second-order neurons relay in the thalamus | They reach cortex without thalamic relay, uniquely. (Anki)
+
+# Hippocampus | Concerning the hippocampus (Anki deck): | 1
+T | The pes hippocampi looks like the knuckles of a clenched fist | (Anki)
+F | The alveus lies on the hippocampus's pial surface | On its ventricular surface. (Anki)
+T | The fimbria breaks free as the crus of the fornix | (Anki)
+F | The dentate gyrus lies between fimbria and corpus callosum | Between fimbria and parahippocampal gyrus. (Anki)
+
+# Fornix | Concerning the fornix (Anki deck): | 1
+T | The commissure of the fornix is really a chiasma | An association tract, not a true commissure. (Anki)
+F | The anterior columns form the posterior margins of the interventricular foramina | The anterior margins. (Anki)
+T | Anterior fornix fibres go mainly to the septal nuclei | Not to the septum pellucidum. (Anki)
+F | The mamillothalamic tract ends in the pulvinar | At the anterior pole of the thalamus. (Anki)
+
+# Fornix | Concerning the fornix (Anki deck): | 1
+T | Anterior thalamic neurons project to the cingulate gyrus | (Anki)
+F | The indusium griseum lies on the lower surface of the corpus callosum | On its upper surface. (Anki)
+T | The longitudinal striae appear to be aberrant fornix fibres | (Anki)
+T | The columns of the fornix pass both in front of and behind the anterior commissure | (Anki)
+
+# Ventricles | Concerning the ventricles (Anki deck): | 1
+T | The neural cavity is lined throughout by ependyma | (Anki)
+F | Choroid plexus forms where ependyma meets dura | Where ependyma meets pia, with no nervous tissue between. (Anki)
+T | The lateral ventricle reaches the surface at the choroid fissure | (Anki)
+F | The fourth ventricle reaches the surface in the lower medulla | In the upper medulla. (Anki)
+
+# Ventricles | Concerning CSF (Anki deck): | 1
+T | The lateral ventricle plexuses secrete most of the CSF | (Anki)
+F | The fourth ventricle plexus is continuous with that of the third | It is separate. (Anki)
+T | The central canal extends into the upper filum terminale | (Anki)
+F | The lateral ventricles are normally symmetrical | Asymmetry, especially posteriorly, is the rule. (Anki)
+
+# Lateral ventricle | Concerning the lateral ventricle (Anki deck): | 1
+T | The choroid fissure is the medial wall of the body and inferior horn | (Anki)
+F | The calcarine sulcus indents the floor of the inferior horn | It indents the posterior horn (calcar avis). (Anki)
+T | The body and anterior horn are roofed by corpus callosum and fornix | Floored by caudate and thalamus. (Anki)
+F | The choroid plexus extends into the anterior horn | It does not; it passes through the foramen. (Anki)
+
+# Lateral ventricle | Concerning the body of the ventricle (Anki deck): | 1
+T | The septum pellucidum lies between fornix and corpus callosum | (Anki)
+F | The stria in the thalamostriate groove runs from amygdala at the head to anterior perforated substance at the tail | Reversed: amygdala at the tail, anterior perforated substance at the head. (Anki)
+T | The interventricular foramen lies between fornix column and thalamus | (Anki)
+F | The fornix is truly a floor structure of the body | It is a roof structure collapsed onto the floor. (Anki)
+
+# Lateral ventricle | Concerning the horns (Anki deck): | 1
+T | The posterior horn is the most variable and may be absent | (Anki)
+F | The bulb of the posterior horn is formed by the calcarine sulcus | By the forceps major; calcar avis by calcarine. (Anki)
+T | The optic radiation lies against the tapetum in the lateral wall | (Anki)
+F | The posterior horn is the largest | The inferior horn is. (Anki)
+
+# Lateral ventricle | Concerning the inferior horn (Anki deck): | 1
+T | The hippocampus forms the medial floor | Collateral eminence laterally. (Anki)
+F | The caudate tail lies in the floor of the inferior horn | In the roof. (Anki)
+T | The fimbria forms the lower lip of the choroid fissure here | (Anki)
+F | The amygdala lies medial to the anterior perforated substance | Lateral to it. (Anki)
+
+# Diencephalon | Concerning the diencephalon (Anki deck): | 1
+T | Structures around the convexity of the C lie in the roof of the body | And the floor of the inferior horn. (Anki)
+F | The lamina terminalis extends from splenium to chiasma | From the rostrum to the chiasma. (Anki)
+T | The anterior commissure joins the two piriform areas | (Anki)
+F | The cavity of the septum pellucidum is a true fifth ventricle | It has no ventricular connection and is lined by pia. (Anki)
+
+# Third ventricle | Concerning the third ventricle (Anki deck): | 1
+T | The interthalamic adhesion occurs in about 60% | (Anki)
+F | The interthalamic adhesion is a commissure | No fibres cross. (Anki)
+T | The hypothalamic groove runs from the foramen toward the aqueduct | (Anki)
+F | The subthalamic nucleus lies lateral to the internal capsule | On its medial side beside substantia nigra. (Anki)
+
+# Hypothalamus | Concerning the hypothalamus (Anki deck): | 1
+T | Supraoptic and paraventricular axons reach the posterior pituitary | (Anki)
+F | The hypothalamus controls the anterior pituitary through axons in the posterior lobe | Through the hypophyseal portal system. (Anki)
+T | Hypothalamic axons reach the lateral grey columns of T and upper L cord | (Anki)
+F | The medullary striae join anteriorly as the habenular commissure | They join posteriorly. (Anki)
+
+# Third ventricle | Concerning the third ventricle roof (Anki deck): | 1
+T | The habenular commissure is probably olfactory | (Anki)
+F | The pial roof is not lined with ependyma | It is lined with ependyma. (Anki)
+T | The suprapineal recess is a posterior bulge of the roof | (Anki)
+F | The choroid plexuses of the third ventricle are large | They are small slender fringes. (Anki)

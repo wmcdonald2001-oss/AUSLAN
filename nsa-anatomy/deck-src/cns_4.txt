@@ -1,0 +1,144 @@
+## cns
+# Cortex | Concerning cortex and white matter (Anki deck): | 1
+T | Sensory cortex (postcentral, superior temporal, calcarine) is granular | (Anki)
+F | Betz cells give rise to most corticospinal fibres | No more than 2%. (Anki)
+T | Betz cells lie in layer V of the precentral gyrus | (Anki)
+F | CNS myelin comes from Schwann cells | From oligodendrocytes. (Anki)
+
+# Brainstem | Concerning the brainstem (Anki deck): | 1
+T | It extends from just above the tentorial aperture to C1 | (Anki)
+F | The spinal medulla is another name for the medulla oblongata | It is the proper name for the spinal cord. (Anki)
+T | The vital centres are not anatomically demonstrable nuclei | (Anki)
+F | A minimum of five sections is needed to understand the brainstem | Seven: two midbrain, two pons, three medulla. (Anki)
+
+# Brainstem nuclei | Concerning levels of cranial nerve nuclei (Anki deck): | 1
+T | The motor V, VI and VII nuclei are in the pons | (Anki)
+F | The trigeminal sensory nuclei are confined to the pons | They span midbrain, pons and medulla. (Anki)
+T | VIII nuclei overlap the pontomedullary junction | (Anki)
+F | The III and IV nuclei lie in the pons | In the midbrain. (Anki)
+
+# Midbrain | Concerning the midbrain (Anki deck): | 1
+T | It extends from just above the dorsum sellae | (Anki)
+F | The tectum lies ventral to the aqueduct | Dorsal to it. (Anki)
+T | The crura enclose the posterior perforated substance | (Anki)
+F | The superior cerebellar peduncles enter the midbrain above the superior colliculi | Below the inferior colliculi. (Anki)
+
+# Trochlear nerve | Concerning IV at the midbrain (Anki deck): | 1
+T | IV is the smallest cranial nerve | (Anki)
+F | IV runs medial to III between PCA and SCA | Farther lateral than III. (Anki)
+T | IV is the only cranial nerve to decussate within the brainstem | (Anki)
+T | The medial geniculate body lies lateral to the superior colliculus | (Anki)
+
+# Midbrain | Concerning midbrain sections (Anki deck): | 1
+T | The decussation of the superior cerebellar peduncles is at inferior colliculus level | (Anki)
+F | Substantia nigra belongs functionally to the limbic system | To the basal nuclei. (Anki)
+T | Nigrostriatal fibres are dopaminergic | (Anki)
+F | Parkinsonism follows loss of about 30% of nigral dopaminergic cells | About 80%. (Anki)
+
+# Midbrain | Concerning midbrain nuclei (Anki deck): | 1
+T | The pretectal nuclei lie just cranial to the superior colliculi | (Anki)
+F | The oculomotor nucleus lies dorsal to the aqueduct | Ventral to it, near the midline. (Anki)
+T | The trochlear nucleus lies caudal to the oculomotor nucleus | (Anki)
+F | The red nucleus lies dorsal to the III nucleus | Ventral to it; III axons pass through it. (Anki)
+
+# Red nucleus | Concerning the red nucleus (Anki deck): | 1
+T | It is slightly larger than a full-sized pea | (Anki)
+F | It receives input from the ipsilateral dentate nucleus | From the opposite dentate. (Anki)
+T | Its efferents decussate at inferior colliculus level | (Anki)
+F | It is associated with a well-known disease | It has no known associated disease. (Anki)
+
+# Midbrain | Concerning midbrain supply (Anki deck): | 1
+T | The mesencephalic V nucleus is first-order neurons buried in the CNS | (Anki)
+F | The midbrain is supplied mainly by the AICA | By the PCA and SCA. (Anki)
+T | Midbrain veins drain mostly into the basal vein | (Anki)
+F | The reticular formation lies ventral to the medial lemniscus | Between the lemniscus and central grey. (Anki)
+
+# Pons | Concerning the pons (Anki deck): | 1
+T | Trigeminal emergence marks the change from pons to peduncle | (Anki)
+F | The basilar artery always lies in the midline groove | It may or may not. (Anki)
+T | The labyrinthine artery passes to the internal acoustic meatus | (Anki)
+F | The fourth ventricle is mostly medullary | Mostly pontine. (Anki)
+
+# Pons | Concerning the pons (Anki deck): | 1
+T | The lingula lies on the superior medullary velum | (Anki)
+F | Pontine nuclei fibres stay on the same side | They cross to form the middle cerebellar peduncle. (Anki)
+T | The salivary nuclei lie in the dorsal pons | (Anki)
+F | The main V sensory nucleus lies medial to the motor nucleus | Lateral to it. (Anki)
+
+# Pons | Concerning pontine nuclei (Anki deck): | 1
+T | The superior salivary nucleus is parasympathetic | (Anki)
+F | The superior salivary nucleus fibres reach the otic ganglion | They reach pterygopalatine and submandibular ganglia. (Anki)
+T | The inferior salivary nucleus lies just above the pontomedullary junction | (Anki)
+F | Vestibular and cochlear nuclei are fused | They are separate. (Anki)
+
+# Pons | Concerning pontine supply (Anki deck): | 1
+T | Vestibular connections via the MLF underlie the vestibulo-ocular reflexes | (Anki)
+F | The cochlear nuclei are mainly pontine | Mainly medullary. (Anki)
+T | The pons is supplied mainly by basilar pontine branches | (Anki)
+F | Pontine veins drain to the occipital sinus | To the inferior petrosal sinuses and basilar plexus. (Anki)
+
+# Medulla | Concerning the medulla (Anki deck): | 1
+T | The medulla lies in the vallecula of the cerebellum | (Anki)
+F | The inferior cerebellar peduncle enters above the middle peduncle | Medial to and below it. (Anki)
+T | IX, X and cranial XI rootlets emerge lateral to the olive | (Anki)
+F | The vagal trigone lies medial to the hypoglossal trigone | Lateral to it. (Anki)
+
+# Medulla | Concerning the obex (Anki deck): | 1
+T | The obex is about 10–12 mm above the foramen magnum | (Anki)
+F | The obex is the only CSF outflow from the fourth ventricle | One of four routes, with median and lateral apertures. (Anki)
+T | In Chiari 2 the obex may lie below the foramen magnum | (Anki)
+F | Pyramidal decussation lies above the sensory decussation | The pyramidal decussation is lowest. (Anki)
+
+# Medulla | Concerning medullary nuclei (Anki deck): | 1
+T | The dorsal vagal nucleus supplies gastric glands | (Anki)
+F | The dorsal vagal nucleus is a mixed nucleus | Its sensory cells now belong to the tractus solitarius. (Anki)
+T | The tractus solitarius nuclei of each side form a V dorsally | (Anki)
+F | The tractus solitarius cells are loosely packed | The most tightly packed in the brainstem. (Anki)
+
+# Medulla | Concerning the tractus solitarius (Anki deck): | 1
+T | Its upper part receives taste from VII, IX and internal laryngeal | (Anki)
+F | It has no role in the gag and vomiting reflexes | It is important in cough, sneeze, gag and vomiting. (Anki)
+T | Some of its cells form the inspiratory centre | (Anki)
+F | The upper nucleus ambiguus supplies the larynx | Upper: palate; middle: pharynx/oesophagus; lower: larynx. (Anki)
+
+# Medulla | Concerning medullary nuclei (Anki deck): | 1
+T | The inferior olive's open end faces the opposite inferior peduncle | (Anki)
+F | Olivocerebellar fibres stay uncrossed | They decussate. (Anki)
+T | The accessory cuneate nucleus conveys upper limb proprioception to the cerebellum | (Anki)
+F | The area postrema lies lateral to each gracile nucleus | On its medial side. (Anki)
+
+# Reticular formation | Concerning the reticular formation (Anki deck): | 1
+T | It is responsible for the alert component of consciousness | (Anki)
+F | It receives input from the ipsilateral dentate nucleus | From the opposite cerebellar hemisphere. (Anki)
+T | Some cells receive spinoreticular pain fibres | (Anki)
+F | The area postrema is the respiratory centre | It is the vomiting centre and chemoreceptor trigger zone. (Anki)
+
+# Medullary syndromes | Concerning medullary syndromes (Anki deck): | 1
+T | The anterior spinal branch supplies pyramid, medial lemniscus and XII nucleus | (Anki)
+F | Medial medullary syndrome paralyses the opposite half of the tongue | The same side; hemiplegia is opposite. (Anki)
+T | Lateral medullary syndrome paralyses the vocal fold | Loss of nucleus ambiguus. (Anki)
+F | Medullary veins drain dorsally to the inferior petrosal sinus | Dorsally to the occipital sinus. (Anki)
+
+# Descending tracts | Concerning corticonuclear fibres (Anki deck): | 1
+T | About 40% of pyramidal fibres come from MsI | (Anki)
+F | Corticonuclear fibres were formerly called corticopontine | Corticobulbar. (Anki)
+T | Most motor cranial nuclei are bilaterally innervated | (Anki)
+F | The upper facial nucleus receives only the opposite cortex | The lower part does. (Anki)
+
+# Descending tracts | Concerning corticospinal fibres (Anki deck): | 1
+T | In the crus arm fibres lie medial to leg fibres | (Anki)
+F | Each pyramid contains about 10 million fibres | About 1 million. (Anki)
+T | 85% of fibres cross in the pyramidal decussation | (Anki)
+F | Anterior corticospinal fibres never cross | They cross eventually in the cord. (Anki)
+
+# Descending tracts | Concerning corticopontine fibres (Anki deck): | 1
+T | Frontopontine fibres occupy the medial fifth of the crus | (Anki)
+F | Corticopontine fibres arise only from the frontal lobe | From all four lobes. (Anki)
+T | The dorsal tegmental decussation is formed by the tectospinal tracts | (Anki)
+F | The MLF extends to the lumbar cord | To the upper cervical cord. (Anki)
+
+# Descending tracts | Concerning extrapyramidal tracts (Anki deck): | 1
+T | The lateral reticulospinal tract arises from the medullary reticular formation | (Anki)
+F | The anterior reticulospinal tract arises from the medulla | From the pons. (Anki)
+T | The descending sympathetic tract runs near the spinal lemniscus | Ending in the thoracolumbar lateral horn. (Anki)
+F | The medial lemniscus stays medial throughout the brainstem | It deviates laterally in pons and midbrain. (Anki)

@@ -1,0 +1,156 @@
+## cns
+# Ascending tracts | Concerning ascending brainstem tracts (Anki deck): | 1
+T | The spinal lemniscus becomes much smaller as fibres end in the reticular formation | (Anki)
+F | The spinal lemniscus runs medial to the medial lemniscus | At its lateral then dorsal edge. (Anki)
+T | The lateral lemniscus ends in the inferior colliculus and medial geniculate body | (Anki)
+F | The trigeminal spinal tract fibres ascend before synapsing | They descend first. (Anki)
+
+# Ascending tracts | Concerning spinocerebellar tracts (Anki deck): | 1
+T | The posterior spinocerebellar tract enters the inferior peduncle | (Anki)
+F | The anterior spinocerebellar tract enters the inferior peduncle | It enters the superior peduncle. (Anki)
+T | Trapezoid body and lateral lemniscus cells connect with extraocular nuclei via the MLF | (Anki)
+T | Spinal V nucleus axons ascend to join the medial lemniscus | (Anki)
+
+# Fourth ventricle | Concerning the fourth ventricle roof (Anki deck): | 1
+T | The roof is tent-shaped with a transverse ridge-pole | (Anki)
+F | The superior medullary velum is bounded by the inferior cerebellar peduncles | By the superior peduncles. (Anki)
+T | The inferior medullary velum comes from the base of the flocculus | (Anki)
+F | The lateral apertures open posteriorly into the cisterna magna | Anteriorly, behind VIII, into the pontine cistern. (Anki)
+
+# Fourth ventricle | Concerning the fourth ventricle (Anki deck): | 1
+T | Blocking the three apertures causes hydrocephalus | (Anki)
+F | The fourth ventricle choroid plexus is supplied by AICA | By a PICA branch at the lateral aperture. (Anki)
+T | The fourth ventricle plexus is T-shaped overall | (Anki)
+F | Fourth ventricle plexus veins drain to the straight sinus | To the occipital sinus. (Anki)
+
+# Fourth ventricle | Concerning the rhomboid fossa (Anki deck): | 1
+T | The medullary striae are aberrant pontine fibres to the inferior peduncle | (Anki)
+F | The facial colliculus is the upper end of the medial eminence | Its lower end. (Anki)
+T | The locus caeruleus is noradrenergic | In the upper superior fovea. (Anki)
+F | The medullary floor is larger than the pontine floor | Smaller. (Anki)
+
+# Fourth ventricle | Concerning the medullary floor (Anki deck): | 1
+T | The inferior fovea divides the floor into two triangles | (Anki)
+F | The hypoglossal trigone has its apex upwards | Apex down; the vagal trigone apex up. (Anki)
+T | The vagal trigone lies between hypoglossal and vestibular areas | (Anki)
+T | The superior fovea lies between facial colliculus and vestibular area | (Anki)
+
+# CSF | Concerning CSF (Anki deck): | 1
+T | About 30% of CSF comes from brain capillaries other than plexuses | (Anki)
+F | Total CSF volume is about 300 ml | About 130 ml. (Anki)
+T | About 30 ml of CSF lies in the ventricles | (Anki)
+F | CSF production is about 150 ml per day | Over 500 ml per day. (Anki)
+
+# CSF | Concerning CSF (Anki deck): | 1
+T | Some CSF drains through the cribriform plate to cervical lymphatics | (Anki)
+F | Arterial pressure changes strongly alter CSF pressure | Venous pressure does; arterial has little effect. (Anki)
+T | Flotation reduces the brain's 1500 g to about 50 g | (Anki)
+F | There is a brain/CSF barrier | There is none. (Anki)
+
+# Nuclei summary | Concerning cranial nerve nuclei (Anki deck): | 1
+T | Sensory cranial nuclei are second-order neurons | Except mesencephalic V. (Anki)
+F | The III somatic nucleus supplies superior oblique | IV does; III supplies SR, MR, IR, IO and levator. (Anki)
+T | The V motor nucleus supplies mylohyoid and tensor palati | (Anki)
+F | The IX nucleus ambiguus supplies the constrictors | Only stylopharyngeus. (Anki)
+
+# Nuclei summary | Concerning cranial nerve nuclei (Anki deck): | 1
+T | IX secretomotor fibres serve the parotid via the otic ganglion | (Anki)
+F | The spinal accessory nucleus is branchial | It is somatic. (Anki)
+T | The hypoglossal nucleus lies below the hypoglossal trigone | (Anki)
+F | The trochlear nucleus is level with the superior colliculi | With the inferior colliculi. (Anki)
+
+# Brain death | Concerning brain-death tests (Anki deck): | 1
+T | Fixed pupils test midbrain function | (Anki)
+F | Absent corneal reflexes test the medulla | They test pontine V–VII connexions. (Anki)
+T | Absent gag tests vagal connexions in the medulla | (Anki)
+F | Apnoea testing requires pCO2 above 30 mmHg | Above 50 mmHg (6.7 kPa). (Anki)
+
+# Cerebellum | Concerning the cerebellum (Anki deck): | 1
+T | The vermis lies on the superior medullary velum | (Anki)
+F | The named parts of the hemispheres are functionally important | Those of the vermis are; hemisphere names are meaningless. (Anki)
+T | The archaeocerebellum is concerned with balance | (Anki)
+F | The highest part of the cerebellum lies at the posterior border | At the tentorial notch. (Anki)
+
+# Cerebellum | Concerning cerebellar fissures (Anki deck): | 1
+T | The horizontal fissure is the deepest sulcus | Of no functional significance. (Anki)
+F | The horizontal fissure separates palaeo- and neocerebellum | The primary fissure does. (Anki)
+T | The anterior lobe lies in front of the primary fissure | (Anki)
+F | Vermis and hemispheres are clearly separated on the anterior lobe | There is no line of demarcation there. (Anki)
+
+# Cerebellum | Concerning the inferior vermis (Anki deck): | 1
+T | The inferior vermis is pyramid, uvula and nodule | (Anki)
+F | The pyramid lies highest on the fourth ventricle roof | The nodule does. (Anki)
+T | The flocculonodular lobe and lingula are archaeocerebellum | (Anki)
+F | The paraflocculus lies above the flocculus | Beneath it, attached to the pyramid. (Anki)
+
+# Cerebellum | Concerning cerebellar lesions (Anki deck): | 1
+T | Archaeocerebellar lesions cause trunk ataxia without nystagmus | (Anki)
+F | Palaeocerebellar lesions reduce muscle reflexes | They increase them. (Anki)
+T | The neocerebellum is the posterior lobe | (Anki)
+F | Neocerebellar lesions cause hypertonia | Hypotonia, pendular jerks, intention tremor. (Anki)
+
+# Cerebellar nuclei | Concerning cerebellar nuclei (Anki deck): | 1
+T | The dentate nucleus opens towards the superior peduncle | (Anki)
+F | Dentate efferents go to the ipsilateral red nucleus | Contralateral. (Anki)
+T | The roof nuclei from lateral to medial are emboliform, globose, fastigial | (Anki)
+F | The fastigial nucleus belongs to the palaeocerebellum | To the archaeocerebellum. (Anki)
+
+# Cerebellar cortex | Concerning cerebellar cortex (Anki deck): | 1
+T | The molecular layer is mostly fibres with basket cells | (Anki)
+F | The granular layer lies superficial to the molecular layer | Deep to it. (Anki)
+T | Purkinje dendrites lie in one plane at right angles to the folium | (Anki)
+F | Mossy fibres activate Purkinje cells directly | Climbing fibres are direct; mossy via granule cells. (Anki)
+
+# Cerebellar cortex | Concerning cerebellar circuitry (Anki deck): | 1
+T | A basket cell arborizes around about 500 Purkinje cells | (Anki)
+F | Climbing fibres are spinocerebellar and olivocerebellar terminals | Climbing are pontine and vestibular; mossy are spino- and olivo-. (Anki)
+T | Afferents generally go to cortex, efferents from nuclei | (Anki)
+F | A mossy fibre activates only one Purkinje cell | Many hundreds, indirectly. (Anki)
+
+# Cerebellar peduncles | Concerning cerebellar peduncles (Anki deck): | 1
+T | The superior peduncle is mostly efferent | (Anki)
+F | The middle peduncle carries ipsilateral pontine fibres | From the opposite pontine nuclei. (Anki)
+T | The inferior peduncle is predominantly afferent | (Anki)
+F | Olivocerebellar fibres come from the same-side olive | From the opposite olive. (Anki)
+
+# Cerebellar arteries | Concerning cerebellar arteries (Anki deck): | 1
+T | PICA is the largest branch of the vertebral | And one of the most tortuous arteries. (Anki)
+F | PICA spirals around the medulla above the hypoglossal rootlets | Below them. (Anki)
+T | AICA may give the labyrinthine artery | (Anki)
+F | The SCA winds round the peduncle above IV | Below IV. (Anki)
+
+# Cerebellar veins | Concerning cerebellar veins (Anki deck): | 1
+T | The superior vermis drains to the great cerebral vein | (Anki)
+F | Inferior cerebellar surfaces drain to the straight sinus | To inferior petrosal, sigmoid and occipital sinuses. (Anki)
+T | Cerebellar perforating arteries are end arteries | (Anki)
+T | Two arteries supply the inferior and one the superior cerebellar surface | (Anki)
+
+# Spinal cord | Concerning the spinal cord (Anki deck): | 1
+T | In the fetus the cord reaches S2 | (Anki)
+F | At birth the conus lies opposite L1 | Opposite L3; it reaches L1–2 at about 20 years. (Anki)
+T | The cervical enlargement is segments C5 to T1 | (Anki)
+F | The lumbosacral enlargement lies opposite vertebrae L1 to L5 | T9 to L1. (Anki)
+
+# Spinal roots | Concerning spinal roots (Anki deck): | 1
+T | Anterior and posterior roots unite in the intervertebral foramen | (Anki)
+F | Each anterior root has about ten rootlets | Three or four. (Anki)
+T | Cervical posterior root ganglia lie just lateral to the foramina | Against the vertebral artery. (Anki)
+F | Anterior roots pass behind the denticulate ligament | In front; posterior roots behind. (Anki)
+
+# Spinal roots | Concerning spinal roots (Anki deck): | 1
+T | The cauda equina consists of nerve roots, not nerves | (Anki)
+F | The filum terminale is part of the cauda equina | It is not classified as part of it. (Anki)
+T | Upper thoracic roots kink upwards to reach their foramina | (Anki)
+F | The central canal ends at the conus | It extends into the upper filum. (Anki)
+
+# Spinal cord structure | Concerning cord grey matter (Anki deck): | 1
+T | The posterior horn reaches the cord surface | The anterior horn does not. (Anki)
+F | Medial anterior horn cells supply the limbs | Trunk; lateral cells supply limbs. (Anki)
+T | Dorsal cells of the lateral group supply distal limb muscles | (Anki)
+F | The sympathetic lateral horn spans T1 to L4 | T1 to L2. (Anki)
+
+# Spinal cord structure | Concerning cord white matter (Anki deck): | 1
+T | The posterior white columns are largest in the cervical region | (Anki)
+F | The white commissure lies posterior to the grey | Anterior to the grey. (Anki)
+T | Sacral parasympathetic cells (S2–4) sit where sympathetic cells sit higher up | (Anki)
+T | The H-shaped grey is most typical in the thoracic region | (Anki)

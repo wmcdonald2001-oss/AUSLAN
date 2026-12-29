@@ -1,0 +1,138 @@
+## cns
+# Pineal | Concerning the pineal body (Anki deck): | 1
+T | The pineal lies above the superior colliculi, just below the splenium | (Anki)
+F | The pineal has an intact blood–brain barrier | It is one of the few regions without one. (Anki)
+T | Pineal calcification normally shows on radiographs after age forty | (Anki)
+F | A displaced calcified pineal indicates an infratentorial mass | A space-occupying lesion above the tentorium. (Anki)
+
+# Pineal | Concerning the pineal region (Anki deck): | 1
+T | Pineal cells secrete melatonin, probably antigonadotrophic | (Anki)
+F | The pineal recess is larger than the suprapineal recess | The suprapineal recess is larger. (Anki)
+T | The posterior commissure connects the superior colliculi above the aqueduct | (Anki)
+F | Brain sand occurs only in the pineal | Also in the choroid plexuses. (Anki)
+
+# Thalamus | Concerning the thalamus (Anki deck): | 1
+T | The thalamus is part of the diencephalic wall, not the hemisphere | (Anki)
+F | The neothalamus lies on the medial side | On the lateral side. (Anki)
+T | The interthalamic adhesion is present in about two-thirds | (Anki)
+F | The lateral geniculate body bulges from the medial pulvinar | From its lateral part. (Anki)
+
+# Thalamus | Concerning thalamic surfaces (Anki deck): | 1
+T | The superior and posterior surfaces are covered in pia | (Anki)
+F | The lateral strip of the superior surface lies outside the ventricle | It lies in the lateral ventricle under ependyma. (Anki)
+T | The inferior surface is narrower than the superior | (Anki)
+F | The anterior pole lies at the pineal recess | At the interventricular foramen. (Anki)
+
+# Thalamus | Concerning thalamic nuclei (Anki deck): | 1
+T | The ventroposterior lateral nuclei receive the medial and spinal lemnisci | Projecting to sensory cortex. (Anki)
+F | Lateral nuclei receiving dentate and pallidal input project to sensory cortex | To motor cortex. (Anki)
+T | The anterior thalamic nucleus is part of the limbic system | (Anki)
+F | The lateral geniculate body serves hearing | Vision; the medial serves hearing. (Anki)
+
+# Tela choroidea | Concerning the tela choroidea (Anki deck): | 1
+T | It is two layers of pia brought together by fornix and corpus callosum overgrowth | (Anki)
+F | It is triangular with apex backward | Apex forward. (Anki)
+T | The lateral reflexion is the upper part of the choroid fissure | (Anki)
+F | The upper layer of tela passes down over the midbrain | The lower layer does; the upper goes round the splenium. (Anki)
+
+# Development | Concerning forebrain development (Anki deck): | 1
+T | The neural cavity reaches the surface in two dorsal places | Future forebrain and fourth ventricle. (Anki)
+F | The anterior commissure lies across the ventral margin of the lamina terminalis | Across its dorsal margin. (Anki)
+T | The thalamus lies caudal to the cerebral vesicles | (Anki)
+F | The choroid plexus of the vesicle is fed by the posterior choroidal artery at its lateral extremity | By the anterior choroidal. (Anki)
+
+# Development | Concerning forebrain development (Anki deck): | 1
+T | The corpus callosum grows first forwards, then backwards | (Anki)
+F | The fornix consists of commissural fibres | Association fibres. (Anki)
+T | Callosal fibres heaped up posteriorly form the splenium | (Anki)
+F | The fornix stays with its fellow and passes into the occipital pole | It parts and sweeps into the temporal pole. (Anki)
+
+# Development | Concerning forebrain development (Anki deck): | 1
+T | Capsular fibres almost separate the caudate from the lentiform nucleus | (Anki)
+F | The corpus striatum forms in the roof of the cerebral vesicle | In its floor. (Anki)
+T | The insula and piriform area are archaeopallium remnants | (Anki)
+F | The archaeocerebellum was mainly auditory | Mainly vestibular. (Anki)
+
+# Development | Concerning the neopallium (Anki deck): | 1
+T | The neopallium's commissure is the corpus callosum | (Anki)
+F | The globus pallidus is a neopallial nucleus | It belongs to the archaeopallium; putamen and caudate are neopallial. (Anki)
+T | The red nucleus and olive appear with the neopallium | (Anki)
+T | The archaeopallium was predominantly a smell brain | (Anki)
+
+# Cerebral arteries | Concerning cerebral arteries (Anki deck): | 1
+T | Arteries entering brain substance are end arteries | (Anki)
+F | Perivascular spaces are formed by arachnoid | By a tubular prolongation of pia. (Anki)
+T | The circle of Willis encircles only the chiasma and pituitary stalk | (Anki)
+F | The anterior communicating artery lies in the interpeduncular cistern | In the chiasmatic cistern below the rostrum. (Anki)
+
+# Circle of Willis | Concerning the circle of Willis (Anki deck): | 1
+T | Aneurysm rupture accounts for 90% of subarachnoid haemorrhages | (Anki)
+F | Congenital aneurysms are commoner on the basilar part | On the carotid part, at branchings. (Anki)
+T | The posterior communicating joins the ICA at the anterior perforated substance | (Anki)
+F | The basilar divides at the lower border of the pons | At the upper border. (Anki)
+
+# Cerebral arteries | Concerning cerebral arteries (Anki deck): | 1
+T | Cerebral territories anastomose sparsely by arterioles on the pia | (Anki)
+F | Intracortical vessels have a rich sympathetic supply | Only larger surface vessels are innervated. (Anki)
+T | Brain capillaries lack fenestrations and have tight junctions | (Anki)
+F | The area postrema has a blood–brain barrier | It is one of the regions without one. (Anki)
+
+# Middle cerebral artery | Concerning the MCA (Anki deck): | 1
+T | The MCA is most subject to embolism | Largest, most direct ICA branch. (Anki)
+F | The MCA supplies the superior frontal gyrus | It does not reach it or the inferior temporal gyrus. (Anki)
+T | MCA territory contains the auditory and speech areas | (Anki)
+F | MCA territory contains the leg motor area | Leg and perineum are ACA territory. (Anki)
+
+# Anterior cerebral artery | Concerning the ACA (Anki deck): | 1
+T | The ACA passes forward above the optic nerve | (Anki)
+F | ACA territory extends back to the calcarine sulcus | To the parieto-occipital sulcus. (Anki)
+T | Micturition and defecation areas lie in ACA territory | (Anki)
+F | ICA occlusion is always symptomatic | It may be silent due to collaterals. (Anki)
+
+# Posterior cerebral artery | Concerning the PCA (Anki deck): | 1
+T | The PCA supplies the cerebral peduncle and optic tract | (Anki)
+F | The macula is always spared in PCA thrombosis | Only sometimes, when MCA branches reach it. (Anki)
+T | The PCA arising from the ICA is the embryonic pattern | (Anki)
+F | The proximal original PCA usually becomes the basilar | It usually becomes the posterior communicating. (Anki)
+
+# Striate arteries | Concerning striate arteries (Anki deck): | 1
+T | Striate branches supply the internal capsule, thalamus and basal nuclei | (Anki)
+F | Medial striate branches arise only from the MCA | From both ACA and MCA. (Anki)
+T | The recurrent artery of Heubner is absent in 3% | (Anki)
+F | Lateral striate branches arise from the ACA | From the MCA and anterior choroidal. (Anki)
+
+# Anterior choroidal | Concerning the anterior choroidal artery (Anki deck): | 1
+T | It passes below the optic tract | Entering the fissure just above the uncus. (Anki)
+F | It does not supply the lateral geniculate body | It supplies it, the chiasma, tract and posterior capsule. (Anki)
+T | PCA branches enter the posterior perforated substance | (Anki)
+F | Anterior choroidal occlusion causes hemianopia alone | Hemiplegia, hemianaesthesia and hemianopia. (Anki)
+
+# Arterial occlusion | Concerning arterial occlusion (Anki deck): | 1
+T | MCA oedema may cause hemianopia by compressing the radiation | (Anki)
+F | PCA occlusion causes contralateral hemiplegia | Hemianopia and hemianaesthesia. (Anki)
+T | Left MCA occlusion adds aphasia | (Anki)
+T | The ICA gives off the ophthalmic before curling back on the sinus roof | (Anki)
+
+# Cerebral veins | Concerning cerebral veins (Anki deck): | 1
+T | Cortical veins run superficially in the arachnoid | Arteries run deep in sulci. (Anki)
+F | Veins enter sinuses in the direction of blood flow | Obliquely against the flow. (Anki)
+T | The superficial middle cerebral vein drains into the cavernous sinus | (Anki)
+F | The deep middle cerebral vein drains to the cavernous sinus | It joins the basal vein. (Anki)
+
+# Cerebral veins | Concerning cerebral veins (Anki deck): | 1
+T | The anterior cerebral vein is the only large vein named and coursing like its artery | (Anki)
+F | The superior anastomotic vein empties into the transverse sinus | Into the superior sagittal; inferior into transverse. (Anki)
+T | Superior veins pass over blood lakes beneath the arachnoid | (Anki)
+F | Upper basal ganglia drain into the basal vein | Into the internal cerebral vein; lower parts drain to basal. (Anki)
+
+# Deep veins | Concerning deep veins (Anki deck): | 1
+T | The basal vein passes round the peduncle with IV and the PCA | (Anki)
+F | The internal cerebral vein forms at the splenium | At the interventricular foramen. (Anki)
+T | Septal veins usually join the thalamostriate vein | (Anki)
+F | The great vein with the superior sagittal sinus forms the straight sinus | With the inferior sagittal sinus. (Anki)
+
+# Cortex | Concerning cortical structure (Anki deck): | 1
+T | Motor cortex has many large pyramidal cells | (Anki)
+F | Layer IV is the ganglionic layer | Layer IV is internal granular; V is ganglionic. (Anki)
+T | Layer I is the plexiform layer | (Anki)
+F | The stria of Gennari is the internal band of Baillarger | It is the external band. (Anki)

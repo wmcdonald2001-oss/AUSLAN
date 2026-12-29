@@ -1,0 +1,126 @@
+## cns
+# Spinal cord | Concerning cord laminae and columns (Anki deck): | 1
+T | Rexed's laminae were first defined in the cat | (Anki)
+F | Lamina IV forms the gelatinous substance | Lamina II does. (Anki)
+T | The posterior white column is wholly gracile and cuneate fibres | (Anki)
+F | Propriospinal fibres lie at the cord surface | They lie adjacent to the central grey. (Anki)
+
+# Spinal cord | Concerning afferent pathways (Anki deck): | 1
+T | First-order sensory cell bodies lie outside the CNS | Except mesencephalic V. (Anki)
+F | Lower motor neurons are the corticospinal cortical cells | Upper motor neurons are; LMNs are anterior horn cells. (Anki)
+T | Indirect cortex-to-cord routes include corticopontocerebellar pathways | (Anki)
+F | Itch and tickle travel in the posterior columns | In the anterolateral columns. (Anki)
+
+# Posterior columns | Concerning the posterior columns (Anki deck): | 1
+T | Lowest-segment fibres lie nearest the midline | (Anki)
+F | Upper limb fibres form the gracile tract | They form the cuneate tract. (Anki)
+T | Gracile and cuneate axons decussate immediately to form the medial lemniscus | (Anki)
+F | Third-order posterior column neurons project to SmII | To SmI. (Anki)
+
+# Posterior columns | Concerning posterior column tests (Anki deck): | 1
+T | Romberg's sign tests lower limb position sense | (Anki)
+F | Cerebellar ataxia worsens markedly with eyes shut | Little difference; sensory ataxia worsens. (Anki)
+T | Normal two-point discrimination on the finger pads is 3 mm | (Anki)
+F | Stereognosis does not need the cortex | It requires an intact cortex. (Anki)
+
+# Anterolateral tract | Concerning the anterolateral tract (Anki deck): | 1
+T | It lies in front of the denticulate ligament attachment | (Anki)
+F | C fibres carry fast pain | They carry slow pain; A-delta carry fast pain. (Anki)
+T | Incoming pain fibres form Lissauer's tract | (Anki)
+F | The tract arises mainly from laminae II and III | From laminae I and V. (Anki)
+
+# Anterolateral tract | Concerning the anterolateral tract (Anki deck): | 1
+T | Its fibres cross in front of the central canal | (Anki)
+F | Cervical fibres lie most laterally | Sacral lie most laterally; cervical deepest. (Anki)
+T | Crude touch fibres lie medially and cross less obliquely | (Anki)
+F | About 90% of fibres pass directly to the thalamus | Only about 10%; 90% synapse in the reticular formation. (Anki)
+
+# Pain | Concerning pain modulation (Anki deck): | 1
+T | Ia fibres from mechanoreceptors can inhibit anterolateral cells | (Anki)
+F | Endogenous opioid peptides cross the blood–brain barrier | They do not, so cannot be given intravenously. (Anki)
+T | Deep pain is tested by squeezing the Achilles tendon | (Anki)
+F | Cordotomy relief usually lasts many years | Rarely more than a few months (2 years at most). (Anki)
+
+# Cordotomy | Concerning cordotomy (Anki deck): | 1
+T | The knife is inserted in front of the denticulate ligament | (Anki)
+F | The cut is made at the level of desired analgesia | Several segments above it. (Anki)
+T | Clarke's column lies in lamina VII | (Anki)
+F | Clarke's column extends throughout the cervical cord | It does not extend above T1. (Anki)
+
+# Spinocerebellar tracts | Concerning spinocerebellar tracts (Anki deck): | 1
+T | The posterior spinocerebellar tract stays on its own side | (Anki)
+F | The anterior spinocerebellar tract enters by the inferior peduncle | By the superior peduncle via the midbrain. (Anki)
+T | Cervical proprioception reaches the cerebellum via the accessory cuneate nucleus | (Anki)
+F | The anterior spinocerebellar tract arises mainly from thoracic segments | Mainly lumbar and sacral. (Anki)
+
+# Corticospinal tract | Concerning the lateral corticospinal tract (Anki deck): | 1
+T | It lies behind the denticulate ligament attachment | (Anki)
+F | Leg fibres cross higher than arm fibres | Arm fibres cross slightly higher. (Anki)
+T | 98% of fibres end on interneurons in laminae VII and VIII | (Anki)
+F | About 25% of fibres end in cervical and T1 segments | About 55%. (Anki)
+
+# Extrapyramidal tracts | Concerning extrapyramidal tracts (Anki deck): | 1
+T | The anterior corticospinal tract goes no lower than the upper thoracic cord | (Anki)
+F | The lateral reticulospinal tract is inhibitory | It is facilitatory; the medial (pontine) is inhibitory. (Anki)
+T | The vestibulospinal tract mainly affects trunk and girdle muscles | (Anki)
+F | The medial reticulospinal tract descends in the lateral column | In the anterior column. (Anki)
+
+# Motor lesions | Concerning motor neuron lesions (Anki deck): | 1
+T | LMN lesions give flaccid paralysis with reduced reflexes | (Anki)
+F | A pure pyramidal lesion causes spasticity | It causes flaccid paralysis. (Anki)
+T | Spasticity reflects concomitant extrapyramidal involvement | (Anki)
+F | A single hemispheric lesion commonly affects both sides | Parasagittal meningioma on both leg areas is the exception. (Anki)
+
+# Spinal arteries | Concerning spinal arteries (Anki deck): | 1
+T | The anterior spinal artery forms from both vertebral branches | (Anki)
+F | The anterior spinal artery supplies the posterior columns | Everything anterior to the posterior grey columns. (Anki)
+T | The posterior spinal artery arises from PICA or vertebral | (Anki)
+F | The posterior spinal arteries are single on each side | Usually double. (Anki)
+
+# Radicular arteries | Concerning radicular arteries (Anki deck): | 1
+T | In the embryo every segment has radicular vessels on both sides | (Anki)
+F | Radicular feeder vessels are constant in number | Highly variable. (Anki)
+T | Adamkiewicz is commonly said to be at T10 or T11 | (Anki)
+F | Sacral sparing occurs because sacral fibres lie deepest | They lie nearest the surface, supplied by pial vessels. (Anki)
+
+# Spinal veins | Concerning spinal veins (Anki deck): | 1
+T | Posterior spinal veins are double, straddling the posterior roots | (Anki)
+F | Spinal veins are end veins with no anastomoses | They anastomose freely. (Anki)
+T | Spinal veins communicate with medullary veins at the foramen magnum | (Anki)
+T | Spinal veins drain along nerve roots to the vertebral plexuses | (Anki)
+
+# Cord injury | Concerning cord injuries (Anki deck): | 1
+T | Paralysis after transection becomes spastic after a few weeks | (Anki)
+F | Lesions above T6 preserve effective cough | Lesions above T10 abolish effective cough. (Anki)
+T | Perianal sensation tests conduction through the whole cord | (Anki)
+F | Brown-Séquard causes contralateral loss of touch | Ipsilateral touch and proprioception loss. (Anki)
+
+# Cord injury | Concerning cord syndromes (Anki deck): | 1
+T | Central cord syndrome follows sudden cervical hyperextension | (Anki)
+F | Central cord syndrome causes spastic upper limbs | Flaccid (LMN) upper limbs. (Anki)
+T | Anterior spinal artery syndrome spares the posterior columns | (Anki)
+F | In central cord syndrome sacral corticospinal fibres are most affected | Sacral fibres are superficial and spared. (Anki)
+
+# Development | Concerning the sulcus limitans (Anki deck): | 1
+T | The alar lamina contains sensory cells | (Anki)
+F | Somatic cells lie nearest the sulcus limitans | Autonomic cells lie nearest it. (Anki)
+T | Branchial cells lie between autonomic and somatic cells | (Anki)
+F | Branchial and general visceral groups are the same | Branchial ('special visceral') must not be confused with visceral. (Anki)
+
+# Brainstem columns | Concerning brainstem columns (Anki deck): | 1
+T | Somatic motor nuclei (III, IV, VI, XII) lie near the midline | (Anki)
+F | Branchial motor nuclei lie medial to somatic nuclei | Slightly more lateral. (Anki)
+T | Afferent groups are visceral, branchial, somatic from medial to lateral | (Anki)
+F | Each afferent column consists of several separate nuclei | Each is a single nuclear mass. (Anki)
+
+# Brainstem columns | Concerning brainstem nuclei (Anki deck): | 1
+T | The special sensory column (VIII nuclei) has no cord counterpart | (Anki)
+F | The dorsal vagal nucleus is considered mixed by recent authorities | They regard it as purely motor. (Anki)
+T | The nucleus ambiguus is laminated craniocaudally | (Anki)
+T | In the fourth ventricle afferent cells lie lateral and efferent medial | (Anki)
+
+# Limbic system | Concerning the limbic system (Anki deck): | 1
+T | Amygdala, hippocampus, fimbria, fornix and mamillary body are limbic | (Anki)
+F | Lateral migration of the Edinger–Westphal nucleus alters the basic plan | It migrates medially, cranial to the somatic nucleus. (Anki)
+T | The tractus solitarius receives taste in its upper part | (Anki)
+T | The main sensory V nucleus in the pons serves touch | (Anki)

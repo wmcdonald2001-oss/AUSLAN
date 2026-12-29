@@ -1,0 +1,126 @@
+## cns
+# General plan | Concerning the general plan of the CNS (Anki deck): | 1
+T | The diencephalon's main parts are the thalamus and hypothalamus | Its cavity is the third ventricle. (Anki)
+F | The hindbrain consists of the midbrain, pons and medulla | Pons, medulla and cerebellum; the midbrain is separate. (Anki)
+T | The medulla becomes the spinal cord where the first cervical roots emerge | (Anki)
+F | CSF leaves the ventricles through foramina in the third ventricle | Its only exit is the roof of the fourth ventricle. (Anki)
+
+# Cerebral hemispheres | Concerning the cerebral hemispheres (Anki deck): | 1
+T | The dominant hemisphere is usually slightly larger | Usually the left in right-handers. (Anki)
+F | Below the falx the hemispheres are joined by the fornix | By the corpus callosum. (Anki)
+T | The temporal pole is boldly convex, conforming to the middle fossa | (Anki)
+F | The orbital surface of the frontal lobe is convex | It is slightly concave. (Anki)
+
+# Lobes | Concerning the lobes (Anki deck): | 1
+T | The lobes are named after the adjacent cranial bones | (Anki)
+F | The parietal lobe lies in front of the central sulcus | Behind it, above the lateral sulcus. (Anki)
+T | The occipital lobe lies below and behind the parieto-occipital sulcus | (Anki)
+F | The anterior and ascending rami of the lateral sulcus penetrate the middle frontal gyrus | They penetrate the inferior frontal gyrus. (Anki)
+
+# Lateral surface | Concerning the lateral surface (Anki deck): | 1
+T | The insula is almost completely surrounded by the circular sulcus | (Anki)
+F | The central sulcus indents the superior border just in front of the midpoint | Just behind the midpoint. (Anki)
+T | The central sulcus is the only long sulcus to reach the medial surface | (Anki)
+F | The central sulcus usually runs directly into the lateral sulcus | It usually does not, a useful identifying point. (Anki)
+
+# Lateral surface | Concerning the parietal lobe (Anki deck): | 1
+T | The supramarginal gyrus closes the end of the lateral sulcus | (Anki)
+F | The angular gyrus closes the end of the lateral sulcus | It closes the superior temporal sulcus. (Anki)
+T | The preoccipital notch is indented by dura over the transverse sinus | (Anki)
+F | The occipital boundary line slopes at 60° to the inferior border | At 45°. (Anki)
+
+# Medial surface | Concerning the medial surface (Anki deck): | 1
+T | The cingulate gyrus lies above the corpus callosum | (Anki)
+F | The central sulcus on the medial surface lies in the precuneus | It lies in the paracentral lobule. (Anki)
+T | The precuneus lies between the parieto-occipital sulcus and paracentral lobule | (Anki)
+F | The cuneus is limited inferiorly by the parieto-occipital sulcus | By the calcarine sulcus. (Anki)
+
+# Medial surface | Concerning the calcarine sulcus (Anki deck): | 1
+T | The parieto-occipital and calcarine sulci form a Y on its side | (Anki)
+F | The stem of the Y is the parieto-occipital sulcus | The stem is the anterior calcarine sulcus. (Anki)
+T | The lingual gyrus lies below the posterior calcarine sulcus | (Anki)
+F | The old 'posterior calcarine sulcus' lay in front of the cuneus | It was the part below the cuneus. (Anki)
+
+# Inferior surface | Concerning the inferior surface (Anki deck): | 1
+T | The olfactory bulb lies on the gyrus rectus | (Anki)
+F | The collateral sulcus lies lateral to the occipitotemporal sulcus | Occipitotemporal is lateral, collateral medial. (Anki)
+T | The parahippocampal gyrus recurves anteriorly to form the uncus | (Anki)
+F | The parahippocampal gyrus extends into the occipital lobe | It is confined to the temporal lobe. (Anki)
+
+# Inferior surface | Concerning the interpeduncular area (Anki deck): | 1
+T | The tuber cinereum lies behind the chiasma | (Anki)
+F | The posterior perforated substance lies in front of the mamillary bodies | Behind them, between the peduncles. (Anki)
+T | The anterior perforated substance lies lateral to the chiasma | (Anki)
+F | The optic tracts diverge low, below the temporal lobe | High up, under cover of the temporal lobe. (Anki)
+
+# Basal nuclei | Concerning the basal nuclei (Anki deck): | 1
+T | The thalamus is the largest mass of cells in each hemisphere | (Anki)
+F | The putamen is the inner part of the lentiform nucleus | The putamen is outer; globus pallidus inner. (Anki)
+T | The amygdala is often placed in the limbic system | (Anki)
+F | The corpus striatum is the caudate and globus pallidus | Caudate and putamen. (Anki)
+
+# Basal nuclei | Concerning the caudate nucleus (Anki deck): | 1
+T | The caudate tail joins the amygdaloid body | (Anki)
+F | Only the head of the caudate projects into the lateral ventricle | Its whole convexity projects into the ventricle. (Anki)
+T | The caudate curls round the internal capsule like a hand holding flowers | (Anki)
+F | The globus pallidus is the large lateral part of the lentiform | The putamen is large and lateral; pallidus small and medial. (Anki)
+
+# Basal nuclei | Concerning the basal nuclei (Anki deck): | 1
+T | Caudate–putamen bridges through the anterior limb give the striated look | (Anki)
+F | The claustrum lies medial to the putamen | Lateral to it; its significance is unknown. (Anki)
+T | The amygdala lies in the roof of the inferior horn | (Anki)
+F | The striatum is the output side of the basal nuclei | It is the input side; the pallidum is output. (Anki)
+
+# Basal nuclei | Concerning pallidal output (Anki deck): | 1
+T | The basal nuclei influence the rate, range and coordination of movement | (Anki)
+F | The ansa lenticularis passes dorsal to the subthalamic nucleus | Ventral; the ansa fascicularis passes dorsal. (Anki)
+T | The subthalamic fasciculus links the pallidus and subthalamic nucleus | (Anki)
+F | Parkinsonism shows increased dopamine in the nigrostriatal pathway | Decreased dopamine. (Anki)
+
+# White matter | Concerning cerebral white matter (Anki deck): | 1
+T | Association (arcuate) fibres stay in their own hemisphere | (Anki)
+F | The habenular commissure contains projection fibres | It contains commissural fibres. (Anki)
+T | The lentiform nucleus lies lateral to the internal capsule | (Anki)
+F | Corpus callosum fibres run parallel to the corona radiata without crossing | They intersect it. (Anki)
+
+# Internal capsule | Concerning the internal capsule (Anki deck): | 1
+T | The caudate separates the capsule from the lateral ventricle | (Anki)
+F | The capsule is bent into a medial concavity by the globus pallidus | A lateral concavity. (Anki)
+T | The anterior limb lies between caudate head and lentiform | (Anki)
+F | Frontopontine fibres occupy the lateral third of the peduncle base | The medial third. (Anki)
+
+# Internal capsule | Concerning the internal capsule (Anki deck): | 1
+T | The genu carries corticonuclear fibres | (Anki)
+F | Corticospinal fibres occupy the posterior third of the posterior limb | The anterior two-thirds. (Anki)
+T | In the posterior limb the order is arm, hand, trunk, leg, perineum front to back | (Anki)
+F | In the peduncle head fibres lie laterally | Medially; perineum laterally. (Anki)
+
+# Internal capsule | Concerning capsular lesions (Anki deck): | 1
+T | Striate artery haemorrhage commonly occurs in the posterior limb | (Anki)
+F | A capsular lesion produces flaccid paralysis with lost reflexes | Spastic with increased stretch reflexes (UMN). (Anki)
+T | Left capsular lesions with right hemiplegia may cause loss of speech | (Anki)
+F | Corticospinal fibres form the largest capsular group | Corticopontine fibres (about 20 million). (Anki)
+
+# Corpus callosum | Concerning the corpus callosum (Anki deck): | 1
+T | It contains about 100 million fibres | (Anki)
+F | It becomes thinner as it is traced back | Increasingly thicker. (Anki)
+T | It begins at the anterior commissure as the rostrum | (Anki)
+F | The forceps minor runs from the splenium | From the genu; forceps major from the splenium. (Anki)
+
+# Corpus callosum | Concerning callosal fibres (Anki deck): | 1
+T | Callosal fibres roof the anterior horn and body of the lateral ventricle | (Anki)
+F | The tapetum forms the medial wall of the posterior horn | The lateral wall of inferior and posterior horns. (Anki)
+T | Ms and Sm letters show predominant motor or sensory association | (Anki)
+F | MsI corresponds to Brodmann areas 3, 1, 2 | 4 and 6; SmI is 3, 1, 2. (Anki)
+
+# Cortical areas | Concerning cortical areas (Anki deck): | 1
+T | MsII, the supplementary motor area, is on the medial frontal surface | (Anki)
+F | SmII is the uppermost part of the postcentral gyrus | The lowest part (areas 40, 43). (Anki)
+T | MsI receives its main input from cerebellum and thalamus | (Anki)
+F | MsII receives most fibres from the cerebellum | From the basal nuclei; it concerns posture. (Anki)
+
+# Cortical areas | Concerning the motor homunculus (Anki deck): | 1
+T | The face is represented the right way up | (Anki)
+F | The leg area lies lowest on the precentral gyrus | The face lies lowest. (Anki)
+T | The leg and perineum extend into the paracentral lobule | (Anki)
+F | The hand area is small | It is very large. (Anki)
